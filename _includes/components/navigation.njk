@@ -5,9 +5,11 @@
   {% if page_style == 'landing' %}
   <a class="navcta" href="tel:+12402038879">240-203-8879</a>
   {% else %}
+  {% set practicePath = 'pages/our-practice/' %}
+  {% set practiceLabel = 'Nuestra práctica' if siteLang == 'es' else 'Our Practice' %}
   <div class="navlinks">
     <a href="{{ (localeHome ~ 'pages/treatment/') | url }}">{{ siteText.nav_specialties }}</a>
-    <a href="{{ (localeHome ~ 'pages/about/') | url }}" {% if page.url == localeHome ~ 'pages/about/' %}aria-current="page"{% endif %}>{{ 'Nuestra práctica' if siteLang == 'es' else 'Our practice' }}</a>
+    <a href="{{ (localeHome ~ practicePath) | url }}" {% if page.url == localeHome ~ practicePath %}aria-current="page"{% endif %}>{{ practiceLabel }}</a>
   </div>
   {% for alternate in page.url | siteLocaleLinks %}
   <a class="nav-language" href="{{ alternate.url | url }}" lang="{{ alternate.lang }}" hreflang="{{ alternate.lang }}">{{ alternate.label }}</a>
@@ -33,7 +35,7 @@
       <div class="site-menu-column">
         <p>Grey Wellness</p>
         {% set practiceLinks = [
-          ['pages/about/', siteText.nav_about],
+          [practicePath, practiceLabel],
           ['rates/', siteText.nav_investment],
           ['blog/', siteText.nav_blog],
           ['free-tools/', siteText.nav_tools],

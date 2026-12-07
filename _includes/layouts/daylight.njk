@@ -53,7 +53,7 @@
   </section>
 
   <section id="about" class="morning">
-    <img src="{{ '/assets/img/monica-homepage.webp' | url }}" alt="{{ _t.home_portrait_img_alt }}" width="900" height="1200" loading="lazy">
+    <img src="{{ '/assets/img/headshot.webp' | url }}" alt="{{ _t.home_portrait_img_alt }}" width="960" height="978" loading="lazy">
     <div>
       <p class="eyebrow">{{ home.therapist }}</p>
       <h2>Mónica Grey</h2>
@@ -70,21 +70,6 @@
     </div>
   </section>
 
-  <section class="dawn values">
-    <div>
-      <p class="eyebrow">{{ _t.home_values_eyebrow }}</p>
-      <h2>{{ _t.home_values_heading }}</h2>
-    </div>
-    <div class="values-copy">
-      <h3>{{ _t.home_values_card_title }}</h3>
-      <p>{{ _t.home_values_p1 }}</p>
-      <p>{{ _t.home_values_p2 }}</p>
-      <p>{{ _t.home_values_p3 }}</p>
-      <p>{{ _t.home_values_p4 }}</p>
-      <p>{{ _t.home_values_p5 }}</p>
-    </div>
-  </section>
-
   <section id="contact" class="sunrise">
     <p class="eyebrow">{{ home.consultation }}</p>
     <h2>{{ home.contact_heading }}<br><em>{{ home.contact_heading_em }}</em></h2>
@@ -92,5 +77,14 @@
     <a class="pill" href="{{ contact }}">{{ home.request }} <span aria-hidden="true">↗</span></a>
   </section>
 </div>
+
+<section id="faq" class="home-faq" aria-labelledby="home-faq-heading">
+  <div class="site-frame">
+    {% set embeddedFaq = true %}
+    {% set faqHeading = _t.nav_faq %}
+    {% include 'components/faq.njk' %}
+  </div>
+</section>
+
 <script src="{{ '/assets/js/daylight.js' | url }}" defer></script>
 {% endblock %}

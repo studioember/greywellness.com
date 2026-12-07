@@ -8,6 +8,7 @@ date_hidden: true
 layout: layouts/base.njk
 hidden_from_nav: true
 no_prose: true
+templateEngineOverride: njk,md
 ---
 
 <div class="not-prose">
@@ -114,6 +115,8 @@ no_prose: true
       <p>También soy alguien que genuinamente ama socializar, aun cuando me describo como introvertida. Pasar tiempo con amigos, descubrir nueva comida, celebrar juntos, conectarnos a través de nuestra cultura, salir en pequeñas aventuras. La comunidad no es algo de lo que solo hablo en sesiones de terapia. Es algo que vivo.</p>
     </div>
   </div>
+
+  {% include 'components/practice-values.njk' %}
 
   <!-- CTA -->
   <div class="rounded-2xl bg-foreground text-background px-8 py-10 my-4 flex flex-col sm:flex-row items-center justify-between gap-6">

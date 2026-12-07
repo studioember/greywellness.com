@@ -15,6 +15,7 @@ const fragments = [];
 for (const path of (await walk(root)).filter(p => p.endsWith('.html'))) {
   const url = origin + path.slice(root.length).replace(/index\.html$/, '');
   const html = await readFile(path, 'utf8');
+  assert.doesNotMatch(html, /googletagmanager\.com|google-analytics\.com|\bgtag\s*\(|\bdataLayer\b|googleadservices\.com|doubleclick\.net/i, `No Google Analytics or Ads tracking: ${url}`);
   if (url === origin + '/') continue; // Locale redirect, intentionally excluded from sitemap.
   const head = html.split('</head>')[0];
   const meta = tags(head, 'meta');

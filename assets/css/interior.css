@@ -6,6 +6,15 @@
     --dawn-end: #f9eddf;
     --frame-max: 70rem;
     --horizon-sky: linear-gradient(115deg, #28212d 16%, #423449 60%, #715466);
+    --horizon-blend: linear-gradient(
+      to bottom,
+      transparent,
+      color-mix(in srgb, var(--dawn-start) 8%, transparent) 38%,
+      color-mix(in srgb, var(--dawn-start) 30%, transparent) 60%,
+      color-mix(in srgb, var(--dawn-start) 75%, transparent) 80%,
+      color-mix(in srgb, var(--dawn-start) 94%, transparent) 92%,
+      var(--dawn-start)
+    );
     --horizon-ink: #fff5e8;
     --horizon-accent: #ebccd9;
     --horizon-top: clamp(7.5rem, 10.5vw, 10rem);
@@ -38,7 +47,7 @@
   .site-frame-wide { width: 100%; }
 
   .horizon-hero {
-    --hero-fade: clamp(2.8rem, 8vw, 6rem);
+    --hero-fade: clamp(5rem, 13vw, 10rem);
     position: relative;
     isolation: isolate;
     margin-bottom: clamp(1.75rem, 4.5vw, 3.75rem);
@@ -60,8 +69,8 @@
     position: absolute;
     z-index: -1;
     inset: auto 0 0;
-    height: var(--hero-fade);
-    background: linear-gradient(transparent, var(--dawn-start));
+    height: calc(var(--hero-fade) + 3rem);
+    background: var(--horizon-blend);
     content: "";
     pointer-events: none;
   }
@@ -86,6 +95,13 @@
   .page-header.horizon-hero { grid-template-columns: minmax(0, 1fr); gap: clamp(.8rem, 2vw, 1.4rem); }
   .page-header.horizon-hero h1 { font-size: clamp(3.2rem, 8vw, 7rem); }
   .page-header.horizon-hero p { max-width: 54ch; }
+
+  .page-header-title-only {
+    margin-bottom: clamp(1rem, 2.5vw, 2rem);
+    padding-bottom: var(--hero-fade);
+  }
+
+  .page-header-title-only::after { height: 100%; }
 
   .chapter-hero.horizon-hero.has-photo {
     padding-block: var(--horizon-top) calc(var(--hero-fade) + clamp(1.5rem, 2.5vw, 2rem));
@@ -245,7 +261,7 @@
   .service-directory a:hover :is(h2, .directory-action),
   .tool-row:is(a):hover h3 { text-decoration: underline; text-underline-offset: .17em; }
   .directory-action { color: hsl(var(--primary)); font-weight: 800; white-space: nowrap; }
-  .service-directory h2, .method-row h2, .tool-row h3, .faq-section h2 {
+  .service-directory h2, .method-row h2, .tool-row h3, .faq-section :is(h2, h3) {
     font-size: clamp(1.65rem, 3.25vw, 3rem);
     font-weight: 400;
     line-height: 1.1;
@@ -339,7 +355,7 @@
     z-index: -1;
     inset: 0 0 auto;
     height: 27rem;
-    background: linear-gradient(transparent 72%, var(--dawn-start)), var(--horizon-sky);
+    background: var(--horizon-blend), var(--horizon-sky);
     content: "";
   }
   .cbti-flyer .page {

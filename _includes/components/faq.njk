@@ -1,6 +1,7 @@
 {% set _faq_lang = lang | default('en') %}
 {% set _faq = faq[_faq_lang] %}
 
+{% if not embeddedFaq %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -23,14 +24,23 @@
   ]
 }
 </script>
+{% endif %}
 
 <div class="not-prose">
+  {% if embeddedFaq %}
+  <div class="home-faq-header">
+    <h2 id="home-faq-heading">{{ faqHeading }}</h2>
+    <p>{{ _faq.intro }}</p>
+  </div>
+  {% else %}
   <p class="chapter-intro text-muted text-lg leading-relaxed">{{ _faq.intro }}</p>
+  {% endif %}
 
-  <div class="mt-12 space-y-8">
+  <div class="{{ 'home-faq-sections' if embeddedFaq else 'mt-12 space-y-8' }}">
     {% for section in _faq.sections %}
     <section class="faq-section" id="{{ section.id }}" aria-labelledby="faq-{{ section.id }}-heading">
-      <h2 id="faq-{{ section.id }}-heading" class="text-2xl font-bold text-foreground mb-4">{{ section.title }}</h2>
+      {% set sectionHeading = 'h3' if embeddedFaq else 'h2' %}
+      <{{ sectionHeading }} id="faq-{{ section.id }}-heading" class="text-2xl font-bold text-foreground mb-4">{{ section.title }}</{{ sectionHeading }}>
       <div class="faq-questions">
         {% for item in section.questions %}
         <details class="group">
@@ -58,7 +68,7 @@
     {% endfor %}
   </div>
 
-  <div class="mt-12">
-    <a href="{{ ('/' ~ _faq_lang ~ '/pages/contact/') | url }}" class="inline-block px-6 py-3.5 text-sm font-semibold tracking-wide uppercase bg-primary text-primary-foreground rounded-md hover:opacity-90 transition-opacity">{{ _faq.cta }}</a>
+  <div class="{{ 'home-faq-footer' if embeddedFaq else 'mt-12' }}">
+    <a href="{{ ('/' ~ _faq_lang ~ '/pages/contact/') | url }}" class="{{ 'pill' if embeddedFaq else 'inline-block px-6 py-3.5 text-sm font-semibold tracking-wide uppercase bg-primary text-primary-foreground rounded-md hover:opacity-90 transition-opacity' }}">{{ _faq.cta }}</a>
   </div>
 </div>

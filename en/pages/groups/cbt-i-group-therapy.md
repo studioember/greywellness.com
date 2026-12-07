@@ -329,24 +329,3 @@ topics:
 
   </div>
 </div>
-
-<script>
-  (() => {
-    const flyer = document.querySelector('.cbti-flyer');
-    if (!flyer || typeof gtag === 'undefined') return;
-
-    flyer.querySelector('.card-cal-link')?.addEventListener('click', () => {
-      gtag('event', 'add_to_calendar', {
-        event_category: 'cbti_group_therapy',
-        event_label: 'CBT-I Group Therapy – April 22'
-      });
-    });
-
-    flyer.querySelector('.cta-email-btn')?.addEventListener('click', () => {
-      gtag('event', 'contact_click', {
-        event_category: 'cbti_group_therapy',
-        event_label: 'Email Registration'
-      });
-    });
-  })();
-</script>

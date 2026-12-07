@@ -87,19 +87,6 @@
       })();
     </script>
 
-    {% if not privacy_page %}
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18020466610"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-4B4KP12KBL');
-      gtag('config', 'AW-18020466610');
-    </script>
-
-    {% endif %}
-
     <!-- Style Sheets -->
     <link rel="stylesheet" href="{{ '/assets/css/generated/tailwind.css' | url }}">
     <link rel="stylesheet" href="{{ '/assets/css/theme/theme.css' | url }}">
@@ -125,7 +112,8 @@
       <div class="site-frame{% if full_width %} site-frame-wide{% endif %}">
       {% endif %}
       {% if title and title_hidden != true %}
-      <header class="page-header horizon-hero">
+      {% set titleOnly = (not description or description_hidden == true) and date_hidden == true %}
+      <header class="page-header horizon-hero{% if titleOnly %} page-header-title-only{% endif %}">
         <h1>{{ title }}</h1>
         {% if description and description_hidden != true %}
         <p>{{ description }}</p>

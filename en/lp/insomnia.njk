@@ -80,8 +80,7 @@ service_type: "Cognitive Behavioral Therapy for Insomnia (CBT-I)"
         {% set lpFields = [
           { label: "Name", placeholder: "Your full name", type: "text", entry: "entry.1227396429", required: true },
           { label: "Email", placeholder: "you@example.com", type: "email", entry: "entry.530090678", required: true },
-          { label: "Phone", placeholder: "(555) 555-5555", type: "tel", entry: "entry.1797015219", required: true },
-          { label: "What's keeping you up at night?", placeholder: "Tell me a little about your sleep struggles (optional)", type: "textarea", entry: "entry.965605968", help: "Share what you'd like help with and a few days and times that work for a consultation.", required: false }
+          { label: "Phone", placeholder: "(555) 555-5555", type: "tel", entry: "entry.1797015219", required: true }
         ] %}
         {{ googleForm(
           formResponseId="1FAIpQLSch3XOLgnmjGqzqAhU-N6z-JEa6gAB-QYBP7JQFpcoTLmAi7g",
@@ -89,11 +88,7 @@ service_type: "Cognitive Behavioral Therapy for Insomnia (CBT-I)"
           uid="lp-insomnia-en",
           submitLabel="Request Free Consultation",
           successTitle="You're all set!",
-          successBody="Thank you for reaching out. I'll be in touch within 1–2 business days to schedule your free consultation.",
-          gaEventName="lp_form_submitted",
-          gaEventCategory="landing_page",
-          gaEventLabel="insomnia_en",
-          adsConversion="7580866268"
+          successBody="Thank you for reaching out. I'll be in touch within 1–2 business days to schedule your free consultation."
         ) }}
 
         <p class="text-xs text-muted text-center mt-4">No spam. No pressure. Just a conversation.</p>

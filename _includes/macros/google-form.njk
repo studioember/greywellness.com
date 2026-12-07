@@ -1,4 +1,4 @@
-{% macro googleForm(formResponseId, fields, uid="gf", submitLabel="Submit", successTitle="You're on the list!", successBody="We'll be in touch.", gaEventName="", gaEventCategory="contact", gaEventLabel="", adsConversion="") %}
+{% macro googleForm(formResponseId, fields, uid="gf", submitLabel="Submit", successTitle="You're on the list!", successBody="We'll be in touch.") %}
 <form id="gf-{{ uid }}-form" class="consultation-form w-full max-w-lg mx-auto space-y-4">
 {% for field in fields %}{% set fieldId = "gf-" + uid + "-" + loop.index0 %}
 <div>
@@ -62,15 +62,6 @@
       success.classList.remove('hidden');
       if (typeof confetti === 'function') {
         confetti({ particleCount: 120, spread: 80, origin: { y: 0.6 } });
-      }
-      if (typeof gtag === 'function' && '{{ gaEventName }}') {
-        gtag('event', '{{ gaEventName }}', {
-          event_category: '{{ gaEventCategory }}',
-          event_label: '{{ gaEventLabel }}'
-        });
-      }
-      if (typeof gtag === 'function' && '{{ adsConversion }}') {
-        gtag('event', 'conversion', { send_to: '{{ adsConversion }}' });
       }
     });
   })();
