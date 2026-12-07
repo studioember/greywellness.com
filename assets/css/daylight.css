@@ -189,5 +189,5 @@
   outline-offset: 3px;
 }
 
-.home-faq-footer { margin-top: 2rem; }
+.home-faq-footer { margin-top: 2rem; text-align: center; }
 .home-faq-footer .pill { background: #483546; color: #fff6eb; }
