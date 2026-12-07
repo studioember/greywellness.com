@@ -148,9 +148,14 @@
 }
 .site-main h1 { font-weight: 400; letter-spacing: -.05em; }
 .site-main :where(h2, h3) { letter-spacing: -.025em; }
-.site-main :where(a, button, summary, input, select, textarea):focus-visible {
+.site-main :where(a, button, summary, input, select, textarea, [tabindex="0"]):focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 4px;
+}
+
+[data-diary-form] input[type="checkbox"]:focus-visible + span {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
 }
 
 .page-header {

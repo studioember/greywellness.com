@@ -27,7 +27,7 @@
     <section>
       <h2>{{ 'La práctica' if siteLang == 'es' else 'The practice' }}</h2>
       <a href="{{ (localeHome ~ 'pages/about/') | url }}">{{ siteText.footer_about }}</a>
-      <a href="{{ (localeHome ~ 'pages/treatment/') | url }}">{{ siteText.footer_services }}</a>
+      <a href="{{ (localeHome ~ '#specialties') | url }}">{{ siteText.footer_services }}</a>
       <a href="{{ (localeHome ~ 'pages/faq/') | url }}">{{ siteText.nav_faq }}</a>
       <a href="{{ (localeHome ~ 'for-providers/') | url }}">{{ 'Para profesionales' if siteLang == 'es' else 'For Providers' }}</a>
     </section>

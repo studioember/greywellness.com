@@ -46,7 +46,7 @@ date_hidden: true
       <p><span class="font-semibold text-foreground">{{ "Hazlo por la mañana:" if isSpanish else "Complete it in the morning:" }}</span> {{ "Calcula los tiempos en lugar de mirar el reloj durante la noche. Tus estimaciones no tienen que ser perfectas para ayudarte a notar patrones." if isSpanish else "Estimate the times instead of watching the clock during the night. Your estimates do not have to be perfect to help you notice patterns." }}</p>
     </div>
 
-    <div class="mb-7 overflow-x-auto" aria-label="{{ 'Días completados' if isSpanish else 'Completed diary days' }}">
+    <div class="mb-7 overflow-x-auto" role="region" tabindex="0" aria-label="{{ 'Días completados' if isSpanish else 'Completed diary days' }}">
       <div class="flex min-w-max gap-2" data-diary-days></div>
     </div>
 
@@ -148,10 +148,10 @@ date_hidden: true
 
   <section class="mb-14" data-summary-section>
     <div class="mb-5 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-      <div><p class="text-xs font-bold uppercase tracking-widest text-primary">{{ "Tu Semana" if isSpanish else "Your Week" }}</p><h2 class="mt-2 text-2xl font-bold text-foreground">{{ "Resumen de siete mañanas" if isSpanish else "Seven-morning summary" }}</h2></div>
+      <div><p class="text-xs font-bold uppercase tracking-widest text-primary">{{ "Tu Semana" if isSpanish else "Your Week" }}</p><h2 id="diary-summary-heading" class="mt-2 text-2xl font-bold text-foreground">{{ "Resumen de siete mañanas" if isSpanish else "Seven-morning summary" }}</h2></div>
       <button type="button" class="text-left text-sm font-semibold text-primary hover:underline sm:text-right" data-clear-diary>{{ "Borrar todas mis respuestas" if isSpanish else "Clear all my entries" }}</button>
     </div>
-    <div class="overflow-x-auto rounded-xl border border-border">
+    <div role="region" tabindex="0" aria-labelledby="diary-summary-heading" class="overflow-x-auto rounded-xl border border-border">
       <table class="w-full min-w-[1100px] border-collapse bg-card text-left text-sm">
         <thead class="bg-primary/10 text-foreground"><tr><th class="p-3">{{ "Fecha" if isSpanish else "Date" }}</th><th class="p-3">{{ "En cama" if isSpanish else "In bed" }}</th><th class="p-3">{{ "Intento de dormir" if isSpanish else "Attempted sleep" }}</th><th class="p-3">{{ "Para dormirte" if isSpanish else "Falling asleep" }}</th><th class="p-3">{{ "Despiertx en la noche" if isSpanish else "Awake at night" }}</th><th class="p-3">{{ "Despertar final" if isSpanish else "Final awakening" }}</th><th class="p-3">{{ "Fuera de cama" if isSpanish else "Out of bed" }}</th><th class="p-3">{{ "Siestas" if isSpanish else "Naps" }}</th><th class="p-3">{{ "Sueño total" if isSpanish else "Total sleep" }}</th><th class="p-3">{{ "Eficiencia" if isSpanish else "Efficiency" }}</th><th class="p-3">{{ "Factores" if isSpanish else "Factors" }}</th></tr></thead>
         <tbody data-summary-body></tbody>

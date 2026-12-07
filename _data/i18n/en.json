@@ -6,7 +6,6 @@
   "nav_faq": "FAQ",
   "nav_blog": "Blog",
   "nav_tools": "Free Tools",
-  "nav_services_what_we_treat": "What We Treat",
   "nav_services_how_we_work": "How We Work",
   "nav_services_groups": "Groups",
   "nav_specialties_sleep": "Sleep & Insomnia",
@@ -94,6 +93,22 @@
   "service_availability": "Virtual therapy for adults throughout Maryland, Virginia, and Washington, DC, in English and Spanish.",
   "service_availability_link": "View session rates",
   "daylight_home": {
+    "faq_link": "Read the full FAQ",
+    "faq_questions": [
+      {
+        "question": "Can I use my insurance for therapy?",
+        "answer": "We accept some insurance plans for clients in Maryland. If you’re in Virginia or Washington, DC, sessions are self-pay. Get in touch if you’d like us to confirm whether we accept your plan."
+      },
+      {
+        "question": "Can I meet with my therapist from home?",
+        "answer": "Yes. All sessions are online, and you can meet from home or another private space. You’ll need to be in Maryland, Virginia, or Washington, DC during your session."
+      },
+      {
+        "question": "What’s the first step if I’m interested in therapy?",
+        "answer": "Start with a free 15-minute consultation. It’s a chance to ask questions and see if working together feels right for you.",
+        "contact_label": "Request a free consultation"
+      }
+    ],
     "eyebrow": "Therapy for adults · English & Spanish",
     "headline": "What keeps you",
     "headline_em": "up at night?",

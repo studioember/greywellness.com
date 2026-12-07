@@ -6,7 +6,6 @@
   "nav_faq": "Preguntas Frecuentes",
   "nav_blog": "Blog",
   "nav_tools": "Recursos Gratuitos",
-  "nav_services_what_we_treat": "Lo Que Tratamos",
   "nav_services_how_we_work": "Cómo Trabajamos",
   "nav_services_groups": "Grupos",
   "nav_specialties_sleep": "Sueño e Insomnio",
@@ -94,6 +93,22 @@
   "service_availability": "Terapia virtual para personas adultas en todo Maryland, Virginia y Washington, DC, en español e inglés.",
   "service_availability_link": "Consulta las tarifas de las sesiones",
   "daylight_home": {
+    "faq_link": "Ver todas las preguntas frecuentes",
+    "faq_questions": [
+      {
+        "question": "¿Puedo usar mi seguro para pagar la terapia?",
+        "answer": "Aceptamos algunos planes de seguro para personas en Maryland. Si estás en Virginia o Washington, DC, las sesiones son de pago particular. Contáctanos si quieres confirmar si aceptamos tu plan."
+      },
+      {
+        "question": "¿Puedo tener mis sesiones de terapia desde casa?",
+        "answer": "Sí. Todas las sesiones son en línea y puedes conectarte desde casa o desde otro espacio privado. Durante la sesión, debes estar en Maryland, Virginia o Washington, DC."
+      },
+      {
+        "question": "¿Cuál es el primer paso si me interesa empezar terapia?",
+        "answer": "Puedes empezar con una consulta gratuita de 15 minutos. Es un espacio para hacer preguntas y ver si te sentirías a gusto trabajando con nuestro equipo.",
+        "contact_label": "Solicita una consulta gratuita"
+      }
+    ],
     "eyebrow": "Terapia para personas adultas · Español e inglés",
     "headline": "¿Qué te quita",
     "headline_em": "el sueño?",

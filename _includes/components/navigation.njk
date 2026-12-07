@@ -8,7 +8,7 @@
   {% set practicePath = 'pages/our-practice/' %}
   {% set practiceLabel = 'Nuestra práctica' if siteLang == 'es' else 'Our Practice' %}
   <div class="navlinks">
-    <a href="{{ (localeHome ~ 'pages/treatment/') | url }}">{{ siteText.nav_specialties }}</a>
+    <a href="{{ (localeHome ~ '#specialties') | url }}">{{ siteText.nav_specialties }}</a>
     <a href="{{ (localeHome ~ practicePath) | url }}" {% if page.url == localeHome ~ practicePath %}aria-current="page"{% endif %}>{{ practiceLabel }}</a>
   </div>
   {% for alternate in page.url | siteLocaleLinks %}
@@ -21,7 +21,6 @@
       <div class="site-menu-column">
         <p>{{ siteText.nav_specialties }}</p>
         {% set specialtyLinks = [
-          ['pages/treatment/', siteText.nav_services_what_we_treat],
           ['pages/sleep/', siteText.nav_specialties_sleep],
           ['pages/anxiety/', siteText.nav_specialties_anxiety],
           ['pages/trauma/', siteText.nav_specialties_trauma],

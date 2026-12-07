@@ -33,7 +33,6 @@
     <div>
       <p class="eyebrow">{{ _t.nav_specialties }}</p>
       <h2>{{ home.services_heading }}<br><em>{{ home.services_heading_em }}</em></h2>
-      <a class="home-services-link" href="{{ (localeHome ~ 'pages/treatment/') | url }}">{{ _t.nav_services_what_we_treat }} <span aria-hidden="true">↗</span></a>
     </div>
     <div class="services">
       {% set services = [
@@ -80,9 +79,20 @@
 
 <section id="faq" class="home-faq" aria-labelledby="home-faq-heading">
   <div class="site-frame">
-    {% set embeddedFaq = true %}
-    {% set faqHeading = _t.nav_faq %}
-    {% include 'components/faq.njk' %}
+    <h2 id="home-faq-heading">{{ _t.nav_faq }}</h2>
+    <div>
+      <div class="faq-questions">
+        {% for item in home.faq_questions %}
+        <details>
+          <summary>{{ item.question }}</summary>
+          <p>{{ item.answer }}{% if item.contact_label %} <a href="{{ contact }}">{{ item.contact_label }}</a>.{% endif %}</p>
+        </details>
+        {% endfor %}
+      </div>
+      <div class="home-faq-footer">
+        <a class="pill" href="{{ (localeHome ~ 'pages/faq/') | url }}">{{ home.faq_link }} <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
   </div>
 </section>
 
