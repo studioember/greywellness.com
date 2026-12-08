@@ -33,10 +33,11 @@
     <div>
       <p class="eyebrow">{{ _t.nav_specialties }}</p>
       <h2>{{ home.services_heading }}<br><em>{{ home.services_heading_em }}</em></h2>
+      <p class="services-intro">{{ home.services_intro }}</p>
     </div>
     <div class="services">
       {% set services = [
-        ['sleep', _t.nav_specialties_sleep, home.sleep],
+        ['sleep', home.sleep_heading, home.sleep],
         ['anxiety', _t.nav_specialties_anxiety, home.anxiety],
         ['trauma', _t.nav_specialties_trauma, home.trauma]
       ] %}
