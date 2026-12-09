@@ -1,0 +1,15 @@
+{% set practiceText = i18n[lang | default('en')] %}
+<section class="method-row my-8" aria-labelledby="practice-values-heading">
+  <div>
+    <p class="chapter-kicker mb-3">{{ practiceText.home_values_eyebrow }}</p>
+    <h2 id="practice-values-heading" class="text-foreground">{{ practiceText.home_values_heading }}</h2>
+  </div>
+  <div class="space-y-4 text-muted leading-relaxed">
+    <h3 class="text-2xl text-foreground">{{ practiceText.home_values_card_title }}</h3>
+    <p>{{ practiceText.home_values_p1 }}</p>
+    <p>{{ practiceText.home_values_p2 }}</p>
+    <p>{{ practiceText.home_values_p3 }}</p>
+    <p>{{ practiceText.home_values_p4 }}</p>
+    <p>{{ practiceText.home_values_p5 }}</p>
+  </div>
+</section>

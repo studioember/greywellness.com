@@ -8,13 +8,22 @@ date_hidden: true
 layout: layouts/base.njk
 hidden_from_nav: true
 no_prose: true
+templateEngineOverride: njk,md
 ---
 
 <div class="not-prose">
 
   <!-- Hero -->
-  <div class="flex flex-col md:flex-row items-center gap-10 py-12">
-    <picture class="block h-52 w-52 shrink-0 rounded-full overflow-hidden shadow-lg">
+  <div class="profile-hero chapter-hero horizon-hero">
+    <div>
+      <p class="chapter-kicker mb-3">Psicoterapeuta</p>
+      <h1 class="profile-heading mb-3">Mónica Grey</h1>
+      <p class="profile-credentials">MS, LCPC, NCC</p>
+      <p class="chapter-lead mt-5">Terapeuta. Viajera. Mamá gatuna.</p>
+      <p class="chapter-lead mt-4">Terapia virtual bilingüe en español e inglés para personas adultas que navegan el insomnio, el trauma, la ansiedad y la vida entre culturas en Virginia, Maryland y Washington, DC.</p>
+      <a href="{{ '/es/pages/contact/' | url }}" class="mt-6 horizon-button">Reserva una Consulta Gratuita</a>
+    </div>
+    <picture class="profile-portrait">
       <source srcset="{{ '/assets/img/headshot.webp' | url }}" type="image/webp">
       <img
         src="{{ '/assets/img/headshot.jpg' | url }}"
@@ -24,13 +33,6 @@ no_prose: true
         height="208"
       />
     </picture>
-    <div>
-      <p class="text-xs font-bold uppercase tracking-widest text-primary mb-2">Psicoterapeuta</p>
-      <h1 class="text-4xl font-bold text-foreground mb-3">Mónica Grey, MS, LCPC, NCC</h1>
-      <p class="text-lg text-muted leading-relaxed">Terapeuta. Viajera. Mamá gatuna.</p>
-      <p class="mt-4 text-muted leading-relaxed">Terapia virtual bilingüe en español e inglés para personas adultas que navegan el insomnio, el trauma, la ansiedad y la vida entre culturas en Virginia, Maryland y Washington, DC.</p>
-      <a href="{{ '/es/pages/contact/' | url }}" class="mt-6 inline-block px-6 py-3 rounded-md bg-primary text-primary-foreground text-sm font-bold uppercase tracking-wide hover:opacity-90 transition-opacity">Reserva una Consulta Gratuita</a>
-    </div>
   </div>
 
   <hr class="border-border my-2" />
@@ -113,6 +115,8 @@ no_prose: true
       <p>También soy alguien que genuinamente ama socializar, aun cuando me describo como introvertida. Pasar tiempo con amigos, descubrir nueva comida, celebrar juntos, conectarnos a través de nuestra cultura, salir en pequeñas aventuras. La comunidad no es algo de lo que solo hablo en sesiones de terapia. Es algo que vivo.</p>
     </div>
   </div>
+
+  {% include 'components/practice-values.njk' %}
 
   <!-- CTA -->
   <div class="rounded-2xl bg-foreground text-background px-8 py-10 my-4 flex flex-col sm:flex-row items-center justify-between gap-6">

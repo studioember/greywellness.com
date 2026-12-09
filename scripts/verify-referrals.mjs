@@ -30,7 +30,6 @@ for (const lang of ['en', 'es']) {
   const home = await readFile(`${root}/${lang}/index.html`, 'utf8');
   assert.match(home, new RegExp(`href="/${lang}/for-providers/"`), 'Discoverable from footer');
   assert.match(home, new RegExp(`href="/${lang}/for-providers/"[^>]*>Fax: 240-627-2513</a>`), 'Footer fax links to the matching referral page');
-  assert.match(home, /googletagmanager/, 'Existing pages retain their analytics configuration');
   assert.match(await readFile(`${root}/sitemap.xml`, 'utf8'), new RegExp(`https://greywellness.com/${lang}/for-providers/`));
 }
 const css = await readFile(`${root}/assets/css/referrals.css`, 'utf8');

@@ -13,8 +13,16 @@ no_prose: true
 <div class="not-prose">
 
   <!-- Hero -->
-  <div class="flex flex-col md:flex-row items-center gap-10 py-12">
-    <picture class="block h-52 w-52 shrink-0 rounded-full overflow-hidden shadow-lg">
+  <div class="profile-hero chapter-hero horizon-hero">
+    <div>
+      <p class="chapter-kicker mb-3">Psychotherapist</p>
+      <h1 class="profile-heading mb-3">Mónica Grey</h1>
+      <p class="profile-credentials">MS, LCPC, NCC</p>
+      <p class="chapter-lead mt-5">Therapist. Traveler. Cat mom.</p>
+      <p class="chapter-lead mt-4">Bilingual virtual therapy in English and Spanish for adults navigating insomnia, trauma, anxiety, and life between cultures in Virginia, Maryland, and Washington, DC.</p>
+      <a href="{{ '/' + (lang | default('en')) + '/pages/contact/' | url }}" class="mt-6 horizon-button">Book a Free Consultation</a>
+    </div>
+    <picture class="profile-portrait">
       <source srcset="{{ '/assets/img/headshot.webp' | url }}" type="image/webp">
       <img
         src="{{ '/assets/img/headshot.jpg' | url }}"
@@ -24,13 +32,6 @@ no_prose: true
         height="208"
       />
     </picture>
-    <div>
-      <p class="text-xs font-bold uppercase tracking-widest text-primary mb-2">Psychotherapist</p>
-      <h1 class="text-4xl font-bold text-foreground mb-3">Mónica Grey, MS, LCPC, NCC</h1>
-      <p class="text-lg text-muted leading-relaxed">Therapist. Traveler. Cat mom.</p>
-      <p class="mt-4 text-muted leading-relaxed">Bilingual virtual therapy in English and Spanish for adults navigating insomnia, trauma, anxiety, and life between cultures in Virginia, Maryland, and Washington, DC.</p>
-      <a href="{{ '/' + (lang | default('en')) + '/pages/contact/' | url }}" class="mt-6 inline-block px-6 py-3 rounded-md bg-primary text-primary-foreground text-sm font-bold uppercase tracking-wide hover:opacity-90 transition-opacity">Book a Free Consultation</a>
-    </div>
   </div>
 
   <hr class="border-border my-2" />
@@ -114,6 +115,8 @@ no_prose: true
       <p>I am also someone who genuinely loves people. Spending time with friends, discovering new food, celebrating together, connecting through our culture, going on little adventures: that is where I recharge. Community is not something I just talk about in the therapy room. It is something I live.</p>
     </div>
   </div>
+
+  {% include 'components/practice-values.njk' %}
 
   <!-- CTA -->
   <div class="rounded-2xl bg-foreground text-background px-8 py-10 my-4 flex flex-col sm:flex-row items-center justify-between gap-6">

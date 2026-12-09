@@ -1,12 +1,11 @@
 {
-  "nav_about": "Conoce a Mónica",
+  "nav_about": "Conoce a tu terapeuta",
   "nav_services": "Servicios",
   "nav_specialties": "Especialidades",
   "nav_investment": "Tarifas",
   "nav_faq": "Preguntas Frecuentes",
   "nav_blog": "Blog",
   "nav_tools": "Recursos Gratuitos",
-  "nav_services_what_we_treat": "Lo Que Tratamos",
   "nav_services_how_we_work": "Cómo Trabajamos",
   "nav_services_groups": "Grupos",
   "nav_specialties_sleep": "Sueño e Insomnio",
@@ -15,7 +14,7 @@
   "nav_contact": "Contacto",
   "nav_client_portal": "Portal del Cliente",
   "nav_login": "Iniciar sesión",
-  "footer_about": "Conoce a Mónica",
+  "footer_about": "Conoce a tu terapeuta",
   "footer_services": "Servicios",
   "footer_tools": "Recursos Gratuitos",
   "footer_tagline": "Bienestar holístico basado en el equilibrio, la intención y el bienestar duradero.",
@@ -58,7 +57,7 @@
   "home_about_heading": "Has trabajado duro para construir tu vida. Mereces estar presente para disfrutarla.",
   "home_about_body": "Imagínate despertar con más energía para las personas y las metas que te importan. Imagínate pasar el día con una mente más tranquila y sentir que lo que ocurrió en el pasado ya no controla tu presente. Quizás estás listx para algo más que simplemente sobrevivir el día. Soy Mónica Grey, MS, LCPC, NCC y ayudo a personas adultas motivadas a entender los patrones que las mantienen estancadas y trabajar hacia un mejor descanso, más calma y una vida que se sienta verdaderamente suya.",
   "home_about_ncc": "Consejera Certificada Nacionalmente (NCC)",
-  "home_about_cta": "Conoce a Mónica",
+  "home_about_cta": "Conoce a tu terapeuta",
   "home_services_eyebrow": "Áreas de Apoyo",
   "home_services_heading": "No tienes que resolver esto solo.",
   "home_services_subtitle": "Ya sea que no puedas dormir, te sientas atrapada en lo que pasó, o tu mente no deje de correr, el apoyo está aquí. Sesiones en inglés y español.",
@@ -84,7 +83,7 @@
 
   "home_cta_heading": "Algo te trajo aquí hoy.",
   "home_cta_subtitle": "Curiosidad, agotamiento, valentía, o quizás las tres cosas. Sea lo que sea, nos alegra que estés aquí. No tienes que tenerlo todo resuelto para comunicarte.",
-  "home_cta_schedule": "Programa tu consulta gratuita",
+  "home_cta_schedule": "Escríbenos para una consulta gratuita",
   "home_schema_offer_catalog": "Servicios de Terapia",
   "home_schema_cbti_name": "Terapia Cognitivo-Conductual para el Insomnio (TCC-I)",
   "home_schema_cbti_desc": "Tratamiento de referencia basado en evidencia para reentrena tu mente y cuerpo hacia un sueño más profundo y reparador, a menudo en 6–8 semanas.",
@@ -92,5 +91,45 @@
   "home_schema_anxiety_desc": "Terapia para adultos cuya ansiedad, trauma o estrés dificulta el sueño.",
   "home_schema_job_title": "Terapeuta Licenciada",
   "service_availability": "Terapia virtual para personas adultas en todo Maryland, Virginia y Washington, DC, en español e inglés.",
-  "service_availability_link": "Consulta las tarifas de las sesiones"
+  "service_availability_link": "Consulta las tarifas de las sesiones",
+  "daylight_home": {
+    "faq_link": "Ver todas las preguntas frecuentes",
+    "faq_questions": [
+      {
+        "question": "¿Puedo usar mi seguro para pagar la terapia?",
+        "answer": "Aceptamos algunos planes de seguro para personas en Maryland. Si estás en Virginia o Washington, DC, las sesiones son de pago particular. Contáctanos si quieres confirmar si aceptamos tu plan."
+      },
+      {
+        "question": "¿Puedo tener mis sesiones de terapia desde casa?",
+        "answer": "Sí. Todas las sesiones son en línea y puedes conectarte desde casa o desde otro espacio privado. Durante la sesión, debes estar en Maryland, Virginia o Washington, DC."
+      },
+      {
+        "question": "¿Cuál es el primer paso si me interesa empezar terapia?",
+        "answer": "Puedes empezar con una consulta gratuita de 15 minutos. Es un espacio para hacer preguntas y ver si te sentirías a gusto trabajando con nuestro equipo.",
+        "contact_label": "Solicita una consulta gratuita"
+      }
+    ],
+    "eyebrow": "Terapia para personas adultas · Español e inglés",
+    "headline": "¿Qué te quita",
+    "headline_em": "el sueño?",
+    "lead": "Tal vez sea una preocupación a la que le das vueltas, un recuerdo que vuelve a sentirse cercano o una noche más pendiente del reloj. En Grey Wellness, la terapia empieza con una conversación sobre lo que te preocupa durante el día y cómo descansas por la noche.",
+    "talk": "Habla con nuestro equipo",
+    "explore": "Explora los servicios",
+    "service_area": "Terapia virtual · MD, VA y DC",
+    "services_heading": "Sueño, cultura",
+    "services_heading_em": "y salud mental",
+    "services_intro": "Tal vez terminas el día sin energía después de cuidar a tus hijos, pero cuando por fin hay silencio en casa, la mente sigue activa. O quizá las pesadillas recurrentes hacen que te dé miedo acostarte. En Grey Wellness abordamos el sueño y la salud mental en conjunto. Hablamos de cómo tu cultura, tu familia y lo que has vivido influyen en tu descanso y en el apoyo que necesitas.",
+    "sleep_heading": "Insomnio y pesadillas",
+    "sleep": "Si te cuesta conciliar el sueño, volver a dormir después de despertarte o tienes pesadillas recurrentes, podemos hablar de lo que pasa por la noche y de cómo te afecta durante el día. Si tienes insomnio, podemos explorar si la terapia cognitivo-conductual para el insomnio (TCC-I) es adecuada para ti.",
+    "anxiety": "Quizá al acostarte repasas conversaciones o te quedas pensando en el trabajo, la familia o las personas que cuentan contigo. Exploraremos cómo te afectan esas preocupaciones de día y de noche, y qué tipo de apoyo tiene sentido en tu vida.",
+    "trauma": "Después de una experiencia difícil, puede costarte relajarte cuando todo queda en silencio. Si las pesadillas, los recuerdos que te angustian o despertarte en alerta afectan tu descanso, podemos hablar de por dónde te sentirías a gusto empezando.",
+    "therapist": "Conoce a tu terapeuta",
+    "credentials": "MS, LCPC, NCC · Fundadora de Grey Wellness",
+    "about": "Cuando nos conozcamos, te preguntaré qué te trae a terapia y qué esperas que cambie. También te preguntaré por tu sueño. Saber cómo descansas me ayuda a entender qué te exige un día cualquiera y a orientar nuestro trabajo hacia lo que te importa.",
+    "consultation": "Consulta gratuita de 15 minutos",
+    "contact_heading": "¿Cómo te gustaría",
+    "contact_heading_em": "sentirte cada día?",
+    "contact": "Tal vez quieras despertar con más energía, sentirte con más calma con alguien que quieres o afrontar un día difícil con un poco más de estabilidad. Cuéntanos qué te importa en una consulta gratuita. Responderemos tus preguntas y hablaremos sobre los próximos pasos.",
+    "request": "Solicita una consulta gratuita"
+  }
 }
