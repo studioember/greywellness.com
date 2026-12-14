@@ -93,6 +93,10 @@
   "service_availability": "Virtual therapy for adults throughout Maryland, Virginia, Washington, DC, and Florida, in English and Spanish.",
   "service_availability_link": "View session rates",
   "daylight_home": {
+    "scene": {
+      "pause": "Pause animation",
+      "play": "Play animation"
+    },
     "faq_link": "Read the full FAQ",
     "faq_questions": [
       {

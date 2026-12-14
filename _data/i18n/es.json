@@ -93,6 +93,10 @@
   "service_availability": "Terapia virtual para personas adultas en todo Maryland, Virginia, Washington, DC y Florida, en español e inglés.",
   "service_availability_link": "Consulta las tarifas de las sesiones",
   "daylight_home": {
+    "scene": {
+      "pause": "Pausar animación",
+      "play": "Reproducir animación"
+    },
     "faq_link": "Ver todas las preguntas frecuentes",
     "faq_questions": [
       {

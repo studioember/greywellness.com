@@ -49,17 +49,44 @@
 .daylight h1,.daylight h2,.daylight h3 { font-family:Georgia,'Times New Roman',serif; font-weight:400; letter-spacing:-.055em; margin:0; line-height:1.03; }
 .daylight em { font-weight:400; }
 .night { position:relative; display:flex; align-items:center; min-height:96svh; overflow:hidden; background:transparent; color:#fcf5e9; padding:140px 8vw 112px; }
-.night-photo { position:absolute; z-index:-3; inset:-28% 0 0; background:url('/assets/img/og-image.jpg') center / cover; transform:scaleX(-1); }
-.night::before { content:''; position:absolute; inset:0; z-index:-2; background:linear-gradient(90deg,#211a25f5,#2b202bda 29%,#30253680 54%,transparent 85%),linear-gradient(0deg,#251b29bb,transparent 23%); }
-/* Feather the room and its vignette together, leaving the content crisp. */
-.night-photo,.night::before {
-  mask-image:linear-gradient(to bottom,black 68%,rgba(0,0,0,.95) 77%,rgba(0,0,0,.65) 88%,transparent 100%);
+.night-scene,.night::before {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  z-index:-2;
+  mask-image:linear-gradient(black calc(100% - 124px),transparent calc(100% - 28px));
 }
-.hero-copy { max-width:760px; }
+.night-scene { background:linear-gradient(#19182f,#905977 59%,#2b233e 80%); }
+.night::before {
+  content:'';
+  z-index:-1;
+  background:linear-gradient(90deg,#1e182beb,#251b32cc 27%,#261b3388 49%,transparent 64%);
+}
+.hero-copy { max-width:min(48vw,760px); }
+.scene-motion:not([hidden]) {
+  position:absolute;
+  right:8vw;
+  bottom:108px;
+  display:grid;
+  place-items:center;
+  width:44px;
+  height:44px;
+  border-radius:50%;
+  background:#241d3373;
+  border:1px solid #fff5e842;
+  cursor:pointer;
+}
+.scene-motion:hover { background:#241d33cc; }
+.scene-motion:focus-visible { outline:2px solid white; outline-offset:2px; }
+.scene-motion svg { width:17px; height:17px; fill:none; stroke:currentColor; stroke-linecap:round; stroke-linejoin:round; }
+.scene-motion .pause-icon { stroke-width:3; }
+.scene-motion .play-icon { fill:currentColor; }
+.scene-motion.paused .pause-icon,.scene-motion:not(.paused) .play-icon { display:none; }
 .eyebrow,.horizon,.credentials { font-size:.75rem; letter-spacing:.16em; text-transform:uppercase; font-weight:700; }
 .eyebrow { display:flex; align-items:center; gap:12px; margin:0 0 26px; }
-.daylight h1 { font-size:clamp(3.2rem,7.7vw,8rem); }
-.daylight h1:lang(es) { font-size:clamp(1.85rem,6.4vw,6.5rem); }
+.daylight h1 { font-size:min(7.55vw,7.8rem); }
+.daylight h1:lang(es) { font-size:min(6.15vw,6rem); }
 .night em { color:#e7cadc; }
 .lead,.sunrise>p:not(.eyebrow) { max-width:440px; font-size:clamp(1rem,1.3vw,1.22rem); line-height:1.6; margin:24px 0 30px; }
 .pill { display:inline-flex; gap:20px; align-items:center; padding:14px 22px; border-radius:40px; color:#32212b; background:#edb39c; font-weight:700; }
@@ -81,9 +108,18 @@
 .sunrise .eyebrow { justify-content:center; }
 .sunrise>p:not(.eyebrow) { margin:24px auto; }
 .sunrise .pill { background:#483546; color:#fff6eb; }
+@media(max-width:900px) {
+  /* Reserve the lake and sky below the copy at the scene's scale. */
+  .night { min-height:96svh; padding:112px 6vw calc(176px + min(63vw,373px)); align-items:flex-start; }
+  .night::before { background:linear-gradient(#221c3544,#241a3388 38%,transparent 65%); }
+  .night .hero-copy { max-width:38rem; }
+  .daylight h1 { font-size:clamp(2.5rem,10.7vw,4.8rem); }
+  .daylight h1:lang(es) { font-size:clamp(1.65rem,8.7vw,3.6rem); }
+  .night .eyebrow { margin-bottom:16px; font-size:.66rem; letter-spacing:.12em; }
+  .night .lead { margin:18px 0 22px; }
+  .scene-motion:not([hidden]) { right:6vw; bottom:88px; }
+}
 @media(max-width:700px) {
-  .night { min-height:92svh; padding-inline:6vw; }
-  .night::before { background:linear-gradient(90deg,#251c29f5,#302436db 74%,#302436a0); }
   .dawn,.morning { grid-template-columns:1fr; gap:38px; }
   .horizon { left:6vw; right:6vw; letter-spacing:.05em; flex-wrap:wrap; gap:6px 12px; }
   .horizon-full { display:none; }
@@ -95,18 +131,18 @@
   .sky-orb { top:auto; left:auto; right:4vw; bottom:5%; transform:none; }
   .sky::before { content:""; position:absolute; left:4vw; top:105svh; width:52px; aspect-ratio:1; border-radius:50%; background:#f4e8ff; mask-image:radial-gradient(circle at 72% 34%,transparent 48%,black 50%); }
 }
-/* The moonlit room warms as the reader approaches the dawn section. */
+/* The lake warms as the reader approaches the dawn section. */
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
     .night { view-timeline-name: --night; }
-    .night-photo {
+    .night-scene {
       animation: first-light linear both;
       animation-timeline: --night;
       animation-range: exit 0% exit 100%;
     }
     @keyframes first-light {
-      from { filter:brightness(1) sepia(0); transform:scaleX(-1); }
-      to { filter:brightness(1.38) sepia(.5); transform:scaleX(-1); }
+      from { filter:brightness(1) sepia(0); }
+      to { filter:brightness(1.38) sepia(.5); }
     }
   }
 }
@@ -121,9 +157,6 @@
   gap: 1rem;
 }
 .service-link:hover h3 { text-decoration: underline; text-underline-offset: .15em; }
-@media (max-width: 700px) {
-  .night .hero-copy { max-width: min(100%, 34rem); }
-}
 
 .home-faq {
   --faq-rule: #6a4c5b45;
