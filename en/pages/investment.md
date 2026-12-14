@@ -2,8 +2,8 @@
 title: "Session Rates"
 title_hidden: false
 description_hidden: true
-meta_title: "Therapy Rates in Maryland, Virginia & DC | Grey Wellness"
-description: "Session rates for bilingual virtual therapy in Maryland, Virginia, and Washington, DC. View evaluation, individual and group therapy fees, and reduced-fee options."
+meta_title: "Therapy Rates in Maryland, Virginia, Washington, DC & Florida | Grey Wellness"
+description: "Session rates for bilingual virtual therapy in Maryland, Virginia, Washington, DC, and Florida. View evaluation, individual and group therapy fees, and reduced-fee options."
 date: "git Last Modified"
 date_hidden: true
 permalink: /en/rates/
@@ -11,7 +11,7 @@ layout: layouts/base.njk
 templateEngineOverride: njk,md
 ---
 
-<p class="chapter-intro text-lg">Virtual therapy for adults throughout Maryland, Virginia, and Washington, DC, in English and Spanish. Below are the session fees at Grey Wellness.</p>
+<p class="chapter-intro text-lg">Virtual therapy for adults throughout Maryland, Virginia, Washington, DC, and Florida, in English and Spanish. Below are the session fees at Grey Wellness.</p>
 
 ## Session fees
 
@@ -31,13 +31,13 @@ templateEngineOverride: njk,md
 
 A limited number of reduced-fee spots are available on a case-by-case basis. If cost is a concern, please ask during your free consultation so we can discuss the options available.
 
-<div id="contact-form" class="not-prose text-foreground mt-12">
-  <div class="text-center mb-8">
-    <p class="text-primary text-sm font-semibold tracking-widest uppercase mb-3">Ready to get started?</p>
+<div id="contact-form" class="not-prose mt-12 {{ consultationLayout.grid }}">
+  <div class="min-w-0">
+    <p class="mb-3 text-xs font-bold uppercase tracking-widest text-primary">Ready to get started?</p>
     <h2 class="text-2xl md:text-3xl font-bold text-foreground mb-4">Questions about session fees?</h2>
-    <p class="text-muted max-w-xl mx-auto">Fill out the form below and we'll be in touch within 1–2 business days.</p>
+    <p class="leading-relaxed text-muted">Fill out the form and we'll be in touch within 1–2 business days.</p>
   </div>
-  <div class="entry-panel max-w-lg mx-auto">
+  <div class="{{ consultationLayout.panel }}">
     {% from 'macros/google-form.njk' import googleForm %}
     {% set contactFields = [
       { label: "Name", placeholder: "Your full name", type: "text", entry: "entry.1227396429", required: true },

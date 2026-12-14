@@ -2,7 +2,7 @@
 title: Quién Soy
 title_hidden: true
 meta_title: "Quién Soy | Mónica Grey, MS, LCPC, NCC | Terapeuta TCC-I | Grey Wellness"
-description: "Conoce a Mónica Grey, terapeuta bilingüe de TCC-I, ansiedad y trauma para personas adultas en Maryland, Virginia y Washington, DC. Atención virtual en español e inglés."
+description: "Conoce a Mónica Grey, terapeuta bilingüe de TCC-I, ansiedad y trauma para personas adultas en Maryland, Virginia, Washington, DC y Florida. Atención virtual en español e inglés."
 date: "git Last Modified"
 date_hidden: true
 layout: layouts/base.njk
@@ -20,7 +20,7 @@ templateEngineOverride: njk,md
       <h1 class="profile-heading mb-3">Mónica Grey</h1>
       <p class="profile-credentials">MS, LCPC, NCC</p>
       <p class="chapter-lead mt-5">Terapeuta. Viajera. Mamá gatuna.</p>
-      <p class="chapter-lead mt-4">Terapia virtual bilingüe en español e inglés para personas adultas que navegan el insomnio, el trauma, la ansiedad y la vida entre culturas en Virginia, Maryland y Washington, DC.</p>
+      <p class="chapter-lead mt-4">Terapia virtual bilingüe en español e inglés para personas adultas que navegan el insomnio, el trauma, la ansiedad y la vida entre culturas en Virginia, Maryland, Washington, DC y Florida.</p>
       <a href="{{ '/es/pages/contact/' | url }}" class="mt-6 horizon-button">Reserva una Consulta Gratuita</a>
     </div>
     <picture class="profile-portrait">
@@ -80,7 +80,7 @@ templateEngineOverride: njk,md
       </div>
       <div class="rounded-xl border border-border bg-card px-6 py-5">
         <p class="text-2xl mb-3">📍</p>
-        <p class="font-semibold text-foreground text-sm">Licenciada en Virginia, Maryland y Washington, DC</p>
+        <p class="font-semibold text-foreground text-sm">Licenciada en Virginia, Maryland, Washington, DC y Florida</p>
         <p class="text-muted text-sm mt-0.5">Psicoterapia virtual para personas adultas</p>
       </div>
     </div>
@@ -90,18 +90,6 @@ templateEngineOverride: njk,md
   <div class="py-8">
     <p class="text-xs font-bold uppercase tracking-widest text-primary mb-3">Por Qué el Sueño</p>
     <p class="text-muted leading-relaxed">El sueño es una pasión, no solo una especialidad. Genuinamente creo que el mundo sería un lugar mejor si todos durmieran mejor. El descanso no es un lujo. Es la base sobre la que se construye todo lo demás, y esa creencia da forma a todo sobre la manera en que trabajo.</p>
-  </div>
-
-  <!-- Mi Estilo -->
-  <div class="py-12">
-    <p class="text-xs font-bold uppercase tracking-widest text-primary mb-4">Mi Estilo</p>
-    <h2 class="text-2xl font-bold text-foreground mb-6">Qué esperar en nuestras sesiones.</h2>
-    <div class="space-y-4 text-muted leading-relaxed">
-      <p>¿Honestamente? Yo también me pongo un poco nerviosa en la primera llamada. Conocer a alguien nuevo por primera vez es vulnerable para ambas partes. Lo que traigo a esa llamada es lo mismo que traigo a cada sesión: curiosidad genuina por ti, calidez y un compromiso real de que nuestro tiempo juntos valga la pena.</p>
-      <p>Mi estilo es estructurado y orientado a objetivos, porque quiero que siempre estemos trabajando hacia lo que más te importa. Pero estructurado no significa frío. Hay espacio para la risa, la honestidad, las partes difíciles. He llorado con clientes antes, porque a veces lo que las personas traen a esa sala es pesado y yo también soy humana. Si me preguntas algo personal, lo compartiré. Pero no compartiré de más, y nunca haré que la sesión sea sobre mí. Este es tu espacio. Estás llegando con tanta vulnerabilidad, y quiero que eso se sienta como una conversación, no un interrogatorio.</p>
-      <p>Siempre voy a validar cómo te sientes, y también te responsabilizaré con gentileza. Mi trabajo no es simplemente estar de acuerdo con todo, sino ayudarte a ver los patrones que no te han estado sirviendo y trabajar hacia algo diferente. Esa parte requiere valentía, y voy a estar ahí contigo.</p>
-      <p>Me tomo tiempo libre durante el año para viajar, descansar y recargarme. Cuido mi propio bienestar porque eso es lo que me permite estar completamente presente para ti.</p>
-    </div>
   </div>
 
   <!-- Fuera del Consultorio -->
@@ -115,8 +103,6 @@ templateEngineOverride: njk,md
       <p>También soy alguien que genuinamente ama socializar, aun cuando me describo como introvertida. Pasar tiempo con amigos, descubrir nueva comida, celebrar juntos, conectarnos a través de nuestra cultura, salir en pequeñas aventuras. La comunidad no es algo de lo que solo hablo en sesiones de terapia. Es algo que vivo.</p>
     </div>
   </div>
-
-  {% include 'components/practice-values.njk' %}
 
   <!-- CTA -->
   <div class="rounded-2xl bg-foreground text-background px-8 py-10 my-4 flex flex-col sm:flex-row items-center justify-between gap-6">

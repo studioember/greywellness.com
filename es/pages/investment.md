@@ -2,8 +2,8 @@
 title: "Tarifas de las sesiones"
 title_hidden: false
 description_hidden: true
-meta_title: "Tarifas de terapia en Maryland, Virginia y Washington, DC | Grey Wellness"
-description: "Tarifas de terapia virtual bilingüe en Maryland, Virginia y Washington, DC. Consulta los honorarios de evaluación, psicoterapia individual, grupos y las opciones de tarifa reducida."
+meta_title: "Tarifas de terapia en Maryland, Virginia, Washington, DC y Florida | Grey Wellness"
+description: "Tarifas de terapia virtual bilingüe en Maryland, Virginia, Washington, DC y Florida. Consulta los honorarios de evaluación, psicoterapia individual, grupos y las opciones de tarifa reducida."
 date: "git Last Modified"
 date_hidden: true
 permalink: /es/rates/
@@ -11,7 +11,7 @@ layout: layouts/base.njk
 templateEngineOverride: njk,md
 ---
 
-<p class="chapter-intro text-lg">Terapia virtual para personas adultas en todo Maryland, Virginia y Washington, DC, en español e inglés. A continuación encontrarás los honorarios de las sesiones en Grey Wellness.</p>
+<p class="chapter-intro text-lg">Terapia virtual para personas adultas en todo Maryland, Virginia, Washington, DC y Florida, en español e inglés. A continuación encontrarás los honorarios de las sesiones en Grey Wellness.</p>
 
 ## Honorarios por sesión
 
@@ -31,13 +31,13 @@ templateEngineOverride: njk,md
 
 Disponemos de un número limitado de plazas con tarifa reducida, según cada caso. Si el costo te preocupa, coméntalo durante tu consulta gratuita para conversar sobre las opciones disponibles.
 
-<div id="contact-form" class="not-prose text-foreground mt-12">
-  <div class="text-center mb-8">
-    <p class="text-primary text-sm font-semibold tracking-widest uppercase mb-3">¿Lista para empezar?</p>
+<div id="contact-form" class="not-prose mt-12 {{ consultationLayout.grid }}">
+  <div class="min-w-0">
+    <p class="mb-3 text-xs font-bold uppercase tracking-widest text-primary">¿Lista para empezar?</p>
     <h2 class="text-2xl md:text-3xl font-bold text-foreground mb-4">Conversemos.</h2>
-    <p class="text-muted max-w-xl mx-auto">Completa el formulario y nos pondremos en contacto en 1–2 días hábiles.</p>
+    <p class="leading-relaxed text-muted">Completa el formulario y nos pondremos en contacto en 1–2 días hábiles.</p>
   </div>
-  <div class="entry-panel max-w-lg mx-auto">
+  <div class="{{ consultationLayout.panel }}">
     {% from 'macros/google-form.njk' import googleForm %}
     {% set contactFields = [
       { label: "Nombre", placeholder: "Su nombre completo", type: "text", entry: "entry.1227396429", required: true },

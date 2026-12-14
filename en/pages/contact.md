@@ -1,8 +1,8 @@
 ---
 title: Contact
 title_hidden: false
-meta_title: "Therapy Consultation in Virginia, Maryland & DC | Grey Wellness"
-description: "Book a free 15-minute consultation for bilingual virtual therapy in Maryland, Virginia, and Washington, DC. Discuss your goals with Mónica Grey in English or Spanish."
+meta_title: "Therapy Consultation in Virginia, Maryland, Washington, DC & Florida | Grey Wellness"
+description: "Book a free 15-minute consultation for bilingual virtual therapy in Maryland, Virginia, Washington, DC, and Florida. Discuss your goals with Mónica Grey in English or Spanish."
 description_hidden: true
 date: "git Last Modified"
 date_hidden: true
@@ -10,10 +10,10 @@ layout: layouts/base.njk
 templateEngineOverride: njk,md
 ---
 
-<div class="contact-layout">
+<div class="{{ consultationLayout.grid }}">
 <div class="contact-story">
 
-Virtual therapy for adults in Maryland, Virginia, and Washington, DC, in English and Spanish.
+Virtual therapy for adults in Maryland, Virginia, Washington, DC, and Florida, in English and Spanish.
 
 
 ## Free Consultation
@@ -35,7 +35,7 @@ There is no pressure to make a decision on the call. I genuinely encourage you t
     When you feel ready, fill out the form below and we will be in touch within 1–2 business days.
   </p>
 
-<div id="contact-form" class="entry-panel">
+<div id="contact-form" class="not-prose {{ consultationLayout.panel }}">
 {% from 'macros/google-form.njk' import googleForm %}
 {% set contactFields = [
   { label: "Name", placeholder: "Your full name", type: "text", entry: "entry.1227396429", required: true },

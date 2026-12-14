@@ -1,16 +1,5 @@
 {% extends 'layouts/base.njk' %}
 
-{% block navigation %}
-<script>
-  document.documentElement.classList.add('logo-pending');
-  document.addEventListener('DOMContentLoaded', () => document.documentElement.classList.remove('logo-pending'), { once: true });
-</script>
-<div class="logo-opening" aria-hidden="true">
-  <img class="opening-lockup" src="{{ '/assets/img/grey-wellness-horizontal-purple.png' | url }}" width="1080" height="540" alt="" fetchpriority="high">
-</div>
-{% include 'components/navigation.njk' %}
-{% endblock %}
-
 {% block content %}
 {% set _t = siteText %}
 {% set home = _t.daylight_home %}
@@ -26,7 +15,11 @@
       <p class="lead">{{ home.lead }}</p>
       <a class="pill" href="{{ contact }}">{{ home.talk }} <span aria-hidden="true">↗</span></a>
     </div>
-    <div class="horizon"><a href="#specialties"><span aria-hidden="true">↓ &nbsp;</span>{{ home.explore }}</a><span>{{ home.service_area }}</span></div>
+    <div class="horizon">
+      <a href="#specialties"><span aria-hidden="true">↓</span><span class="horizon-full">{{ home.explore }}</span><span class="horizon-short">{{ home.explore_short }}</span></a>
+      <span class="horizon-full">{{ home.service_area }}</span>
+      <span class="horizon-short">{{ home.service_area_short }}</span>
+    </div>
   </section>
 
   <section id="specialties" class="dawn">
@@ -37,7 +30,7 @@
     </div>
     <div class="services">
       {% set services = [
-        ['sleep', home.sleep_heading, home.sleep],
+        ['sleep', _t.nav_specialties_sleep, home.sleep],
         ['anxiety', _t.nav_specialties_anxiety, home.anxiety],
         ['trauma', _t.nav_specialties_trauma, home.trauma]
       ] %}
@@ -49,6 +42,10 @@
         <p>{{ service[2] }}</p>
       </article>
       {% endfor %}
+      <article>
+        <h3>{{ home.culture_heading }}</h3>
+        <p>{{ home.culture }}</p>
+      </article>
     </div>
   </section>
 
@@ -60,12 +57,7 @@
       <p class="credentials">{{ home.credentials }}</p>
       <p>{{ home.about }}</p>
       <p>{{ _t.service_availability }}</p>
-      <ul class="home-credentials" aria-label="{{ _t.home_authority_label }}">
-        <li>{{ _t.home_authority_hopkins }}</li>
-        <li>{{ _t.home_authority_stanford }}</li>
-        <li>{{ _t.home_about_ncc }}</li>
-        <li>{{ _t.home_authority_licensed }}</li>
-      </ul>
+      <p class="therapist-identity">{{ home.therapist_identity }}</p>
       <a href="{{ (localeHome ~ 'pages/about/') | url }}">{{ _t.home_about_cta }} <span aria-hidden="true">↗</span></a>
     </div>
   </section>

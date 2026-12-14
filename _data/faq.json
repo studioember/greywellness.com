@@ -1,6 +1,6 @@
 {
   "en": {
-    "intro": "Find answers about insurance and coverage, our treatment approaches, virtual sessions, and getting started with therapy in Maryland, Virginia, and Washington, DC.",
+    "intro": "Find answers about insurance and coverage, our treatment approaches, virtual sessions, and getting started with therapy in Maryland, Virginia, Washington, DC, and Florida.",
     "cta": "Book a free consultation",
     "sections": [
       {
@@ -48,8 +48,8 @@
             ],
             "resources": [
               {
-                "path": "/pages/process/",
-                "label": "Explore how we work"
+                "path": "/pages/our-practice/#culture",
+                "label": "Read about our approach to culture and care"
               }
             ]
           },
@@ -78,7 +78,7 @@
           {
             "question": "Are sessions virtual or in person?",
             "paragraphs": [
-              "All therapy sessions are virtual; we do not offer in-person appointments. We work with adults who are physically located in Maryland, Virginia, or Washington, DC at the time of their session. Sessions are available in English and Spanish."
+              "All therapy sessions are virtual; we do not offer in-person appointments. We work with adults who are physically located in Maryland, Virginia, Washington, DC, or Florida at the time of their session. Sessions are available in English and Spanish."
             ]
           }
         ]
@@ -110,7 +110,7 @@
     ]
   },
   "es": {
-    "intro": "Encuentra respuestas sobre seguros y cobertura, nuestros enfoques de tratamiento, las sesiones virtuales y cómo comenzar terapia en Maryland, Virginia y Washington, DC.",
+    "intro": "Encuentra respuestas sobre seguros y cobertura, nuestros enfoques de tratamiento, las sesiones virtuales y cómo comenzar terapia en Maryland, Virginia, Washington, DC y Florida.",
     "cta": "Reserva una consulta gratuita",
     "sections": [
       {
@@ -158,8 +158,8 @@
             ],
             "resources": [
               {
-                "path": "/pages/process/",
-                "label": "Conoce cómo trabajamos"
+                "path": "/pages/our-practice/#culture",
+                "label": "Conoce nuestra perspectiva sobre la cultura y la terapia"
               }
             ]
           },
@@ -188,7 +188,7 @@
           {
             "question": "¿Las sesiones son virtuales o presenciales?",
             "paragraphs": [
-              "Todas las sesiones de terapia son virtuales; no ofrecemos citas presenciales. Trabajamos con personas adultas que se encuentren físicamente en Maryland, Virginia o Washington, DC al momento de su sesión. Las sesiones están disponibles en español e inglés."
+              "Todas las sesiones de terapia son virtuales; no ofrecemos citas presenciales. Trabajamos con personas adultas que se encuentren físicamente en Maryland, Virginia, Washington, DC o Florida al momento de su sesión. Las sesiones están disponibles en español e inglés."
             ]
           }
         ]

@@ -8,8 +8,8 @@
     <h1>{{ title }}</h1>
     <p class="referral-intro referral-screen-only">{{ _r.intro }}</p>
     <div class="referral-print-controls">
-      <button type="button" class="referral-button" data-print-referral hidden>{{ _r.print }}</button>
-      <p>{{ _r.print_help }}</p>
+      <a class="referral-button" href="{{ _r.form_path | url }}" download>{{ _r.form_download }}</a>
+      <p>{{ _r.form_help }}</p>
     </div>
     <p class="referral-print-url">{{ site.url }}/{{ _lang }}/for-providers/</p>
   </header>
@@ -46,7 +46,6 @@
     <p><a href="{{ site.url }}">{{ site.url }}</a></p>
   </div>
 </article>
-<script src="{{ '/assets/js/referrals.js' | url }}" defer></script>
 {% endblock %}
 
 {# Keep the public page free of the standard footer's remote badge script

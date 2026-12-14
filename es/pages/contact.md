@@ -1,8 +1,8 @@
 ---
 title: Contacto
 title_hidden: false
-meta_title: "Consulta de terapia en Virginia, Maryland y Washington, DC | Grey Wellness"
-description: "Reserva una consulta gratuita de 15 minutos para terapia virtual en Maryland, Virginia y Washington, DC. Conversa sobre tus metas con Mónica Grey en español o inglés."
+meta_title: "Consulta de terapia en Virginia, Maryland, Washington, DC y Florida | Grey Wellness"
+description: "Reserva una consulta gratuita de 15 minutos para terapia virtual en Maryland, Virginia, Washington, DC y Florida. Conversa sobre tus metas con Mónica Grey en español o inglés."
 description_hidden: true
 date: "git Last Modified"
 date_hidden: true
@@ -10,10 +10,10 @@ layout: layouts/base.njk
 templateEngineOverride: njk,md
 ---
 
-<div class="contact-layout">
+<div class="{{ consultationLayout.grid }}">
 <div class="contact-story">
 
-Terapia virtual para personas adultas en Maryland, Virginia y Washington, DC, en español e inglés.
+Terapia virtual para personas adultas en Maryland, Virginia, Washington, DC y Florida, en español e inglés.
 
 
 ## Consulta Gratuita
@@ -35,7 +35,7 @@ No hay presión para tomar una decisión en la llamada. Genuinamente te animo a 
     Cuando te sientas listo, completa el formulario a continuación y nos pondremos en contacto contigo en 1–2 días hábiles.
   </p>
 
-<div id="contact-form" class="entry-panel">
+<div id="contact-form" class="not-prose {{ consultationLayout.panel }}">
 {% from 'macros/google-form.njk' import googleForm %}
 {% set contactFields = [
   { label: "Nombre", placeholder: "Su nombre completo", type: "text", entry: "entry.1227396429", required: true },

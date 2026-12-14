@@ -14,7 +14,10 @@ templateEngineOverride: njk,md
 <div class="chapter-hero horizon-hero has-photo hero-groups">
   <img src="{{ '/assets/img/services/groups.jpg' | url }}" alt="" fetchpriority="high">
   <div class="relative max-w-2xl">
-    <p class="chapter-kicker mb-4">Grupos</p>
+    <div class="chapter-meta">
+      <span class="chapter-kicker">Terapia grupal</span>
+      <span class="chapter-label">Terapia virtual en Virginia, Maryland, Washington, DC y Florida</span>
+    </div>
     <h1 class="mb-6">
       Terapia Grupal
     </h1>
@@ -63,12 +66,13 @@ templateEngineOverride: njk,md
 
 {% else %}
 
-<div id="contact-form" class="not-prose mt-10 entry-panel">
-  <div class="text-center mb-6">
+<div id="contact-form" class="not-prose mt-12 {{ consultationLayout.grid }}">
+  <div class="min-w-0">
     <span class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-primary/15 text-3xl mb-5">🌿</span>
     <h2 class="text-2xl font-bold text-foreground mb-3">No hay grupos en este momento.</h2>
-    <p class="text-muted leading-relaxed max-w-md mx-auto">Ofrecemos nuevos grupos periódicamente. Deja tu información abajo y nos comunicamos contigo cuando haya algo disponible.</p>
+    <p class="text-muted leading-relaxed max-w-md mx-auto">Ofrecemos nuevos grupos periódicamente. Deja tu información y nos comunicamos contigo cuando haya algo disponible.</p>
   </div>
+  <div class="{{ consultationLayout.panel }}">
   {% from 'macros/google-form.njk' import googleForm %}
   {% set waitlistFields = [
     { label: "Nombre y apellido", placeholder: "Su nombre completo", type: "text", entry: "entry.1808749521", required: true },
@@ -83,6 +87,7 @@ templateEngineOverride: njk,md
     successTitle="¡Ya estás en la lista!",
     successBody="Te avisaremos en cuanto haya un nuevo grupo disponible."
   ) }}
+  </div>
 </div>
 
 {% endif %}

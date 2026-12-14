@@ -1,15 +1,5 @@
 .site-home { background: var(--night); }
 .daylight { font-family: Nunito, system-ui, sans-serif; }
-.logo-opening { display:none; }
-@media (prefers-reduced-motion:no-preference) {
-  .logo-pending .logo-opening, .logo-opening.is-playing {
-    position:fixed; inset:0; z-index:30; display:grid; place-items:center;
-    pointer-events:none; background:#29212d;
-    -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px);
-  }
-  .opening-lockup { width:min(80vw,510px); height:auto; filter:brightness(0) invert(94%) sepia(9%); }
-  .logo-opening.is-playing ~ .glass .signature img { visibility:hidden; }
-}
 .daylight a { text-decoration: none; }
 .daylight {
   --day:0;
@@ -69,10 +59,13 @@
 .eyebrow,.horizon,.credentials { font-size:.75rem; letter-spacing:.16em; text-transform:uppercase; font-weight:700; }
 .eyebrow { display:flex; align-items:center; gap:12px; margin:0 0 26px; }
 .daylight h1 { font-size:clamp(3.2rem,7.7vw,8rem); }
+.daylight h1:lang(es) { font-size:clamp(1.85rem,6.4vw,6.5rem); }
 .night em { color:#e7cadc; }
 .lead,.sunrise>p:not(.eyebrow) { max-width:440px; font-size:clamp(1rem,1.3vw,1.22rem); line-height:1.6; margin:24px 0 30px; }
 .pill { display:inline-flex; gap:20px; align-items:center; padding:14px 22px; border-radius:40px; color:#32212b; background:#edb39c; font-weight:700; }
 .pill:hover { background:#fff5e8; box-shadow:0 0 0 2px #b69aae; }
+.horizon a { display:inline-flex; align-items:center; gap:.45em; white-space:nowrap; }
+.horizon-short { display:none; }
 .horizon { position:absolute; bottom:24px; left:8vw; right:8vw; padding-top:15px; color:#312435; border-top:1px solid #45354d55; display:flex; justify-content:space-between; gap:16px; font-size:.65rem; }
 .dawn,.morning,.sunrise { scroll-margin-top:84px; padding:clamp(80px,10vw,160px) 8vw; }
 .dawn,.morning { display:grid; grid-template-columns:1fr 1fr; gap:8vw; align-items:start; }
@@ -92,7 +85,9 @@
   .night { min-height:92svh; padding-inline:6vw; }
   .night::before { background:linear-gradient(90deg,#251c29f5,#302436db 74%,#302436a0); }
   .dawn,.morning { grid-template-columns:1fr; gap:38px; }
-  .horizon { left:6vw; right:6vw; letter-spacing:.07em; }
+  .horizon { left:6vw; right:6vw; letter-spacing:.05em; flex-wrap:wrap; gap:6px 12px; }
+  .horizon-full { display:none; }
+  .horizon-short { display:inline; }
 }
 @media(prefers-reduced-motion:reduce) {
   html { scroll-behavior:auto; }
@@ -191,3 +186,5 @@
 
 .home-faq-footer { margin-top: 2rem; text-align: center; }
 .home-faq-footer .pill { background: #483546; color: #fff6eb; }
+
+.morning .therapist-identity:not(.eyebrow,.credentials) { margin-top:1.4rem; padding-top:.8rem; border-top:1px solid #57455352; }

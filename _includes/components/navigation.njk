@@ -24,8 +24,7 @@
           ['pages/sleep/', siteText.nav_specialties_sleep],
           ['pages/anxiety/', siteText.nav_specialties_anxiety],
           ['pages/trauma/', siteText.nav_specialties_trauma],
-          ['pages/groups/', siteText.nav_services_groups],
-          ['pages/process/', siteText.nav_services_how_we_work]
+          ['pages/groups/', siteText.nav_services_groups]
         ] %}
         {% for link in specialtyLinks %}
         <a href="{{ (localeHome ~ link[0]) | url }}" {% if page.url == localeHome ~ link[0] %}aria-current="page"{% endif %}>{{ link[1] }}</a>
@@ -36,10 +35,8 @@
         {% set practiceLinks = [
           [practicePath, practiceLabel],
           ['rates/', siteText.nav_investment],
-          ['blog/', siteText.nav_blog],
           ['free-tools/', siteText.nav_tools],
-          ['pages/faq/', siteText.nav_faq],
-          ['pages/contact/', siteText.nav_contact]
+          ['pages/faq/', siteText.nav_faq]
         ] %}
         {% for link in practiceLinks %}
         <a href="{{ (localeHome ~ link[0]) | url }}" {% if page.url == localeHome ~ link[0] %}aria-current="page"{% endif %}>{{ link[1] }}</a>
