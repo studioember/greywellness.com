@@ -1,18 +1,19 @@
 {
   "en": {
     "eyebrow": "Grey Wellness · For healthcare professionals",
-    "intro": "Refer adults for bilingual virtual therapy focused on insomnia, anxiety, and trauma. We welcome appropriate referrals from primary care clinicians, sleep specialists, psychiatrists, therapists, and other healthcare professionals.",
-    "print": "Print referral guide / Save as PDF",
-    "print_help": "The print version includes the referral instructions and contact information. You can also use your browser’s Print menu.",
+    "intro": "Refer adults for bilingual virtual therapy focused on insomnia, recurring nightmares, anxiety, and trauma. We welcome appropriate referrals from primary care clinicians, sleep specialists, psychiatrists, therapists, and other healthcare professionals.",
+    "form_path": "/assets/downloads/grey-wellness-provider-referral.pdf",
+    "form_download": "Download referral form (PDF)",
+    "form_help": "Fill it in on your computer or print a blank copy, then fax the completed form.",
     "clinician_heading": "Clinical care & eligibility",
     "clinician": "Mónica Grey, MS, LCPC, NCC.",
     "eligibility": [
-      "Adults seeking Cognitive Behavioral Therapy for Insomnia (CBT-I), anxiety therapy, or trauma-informed care, including Cognitive Processing Therapy (CPT) when appropriate.",
-      "Virtual sessions in English and Spanish. Patients must be physically located in Maryland, Virginia, or Washington, DC at the time of the session.",
-      "Insurance is accepted only for Maryland clients, subject to confirmation of the specific plan and benefits. Virginia and Washington, DC sessions are self-pay."
+      "Adults seeking Cognitive Behavioral Therapy for Insomnia (CBT-I), Cognitive Behavioral Therapy for Nightmares (CBT-N), Cognitive Behavioral Therapy (CBT) for anxiety, or trauma-informed care, including Cognitive Processing Therapy (CPT) when appropriate.",
+      "Virtual sessions in English and Spanish. Patients must be physically located in Maryland, Virginia, Washington, DC, or Florida at the time of the session.",
+      "Grey Wellness is a private-pay practice. Mónica can provide a superbill on request."
     ],
     "bio": "About Mónica",
-    "rates": "Rates & insurance information",
+    "rates": "View session rates",
     "patient_heading": "Patient-initiated contact",
     "patient": "Share this guide with the patient. They can call 240-203-8879 to ask about a free 15-minute consultation, current availability, fees, and whether the practice may be a fit. A professional referral is not required.",
     "call": "Call 240-203-8879",
@@ -49,18 +50,19 @@
   },
   "es": {
     "eyebrow": "Grey Wellness · Para profesionales de la salud",
-    "intro": "Refiera a personas adultas para terapia virtual bilingüe enfocada en el insomnio, la ansiedad y el trauma. Recibimos referidos de atención primaria, medicina del sueño, psiquiatría, psicoterapia y otros profesionales de la salud.",
-    "print": "Imprimir guía / Guardar como PDF",
-    "print_help": "La versión impresa incluye las instrucciones y la información de contacto. También puede usar la opción Imprimir de su navegador.",
+    "intro": "Refiera a personas adultas para terapia virtual bilingüe enfocada en el insomnio, las pesadillas recurrentes, la ansiedad y el trauma. Recibimos referidos de atención primaria, medicina del sueño, psiquiatría, psicoterapia y otros profesionales de la salud.",
+    "form_path": "/assets/downloads/grey-wellness-formulario-de-referido.pdf",
+    "form_download": "Descargar formulario de referido (PDF)",
+    "form_help": "Complételo en su computadora o imprima una copia en blanco y envíe el formulario por fax.",
     "clinician_heading": "Atención clínica y requisitos",
     "clinician": "Mónica Grey, MS, LCPC, NCC.",
     "eligibility": [
-      "Personas adultas que buscan Terapia Cognitivo Conductual para el Insomnio (TCC-I), terapia para la ansiedad o atención informada en trauma, incluida la Terapia de Procesamiento Cognitivo (TPC) cuando sea apropiada.",
-      "Sesiones virtuales en español e inglés. La persona debe encontrarse físicamente en Maryland, Virginia o Washington, DC al momento de la sesión.",
-      "Aceptamos seguros únicamente para clientes en Maryland, previa confirmación del plan y sus beneficios. Las sesiones en Virginia y Washington, DC son de pago particular."
+      "Personas adultas que buscan terapia cognitivo-conductual para el insomnio (TCC-I), terapia cognitivo-conductual para las pesadillas (CBT-N), terapia cognitivo-conductual (TCC) para la ansiedad o atención informada en trauma, incluida la terapia de procesamiento cognitivo (TPC) cuando corresponda.",
+      "Sesiones virtuales en español e inglés. La persona debe encontrarse físicamente en Maryland, Virginia, Washington, DC o Florida al momento de la sesión.",
+      "Grey Wellness es una práctica de pago particular. Mónica puede proporcionar una factura detallada (superbill) a solicitud de la persona."
     ],
     "bio": "Conozca a Mónica",
-    "rates": "Tarifas e información sobre seguros",
+    "rates": "Ver tarifas de las sesiones",
     "patient_heading": "Contacto iniciado por la persona",
     "patient": "Comparta esta guía con la persona interesada. Puede llamar al 240-203-8879 para preguntar por una consulta gratuita de 15 minutos, la disponibilidad, los honorarios y si los servicios se ajustan a sus necesidades. No se requiere un referido profesional.",
     "call": "Llamar al 240-203-8879",

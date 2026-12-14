@@ -2,7 +2,7 @@
 title: About
 title_hidden: true
 meta_title: "About Mónica Grey, MS, LCPC, NCC | CBT-I Therapist | Grey Wellness"
-description: "Meet Mónica Grey, a bilingual therapist offering CBT-I, anxiety, and trauma care to adults throughout Maryland, Virginia, and Washington, DC in English and Spanish."
+description: "Meet Mónica Grey, a bilingual therapist offering CBT-I, anxiety, and trauma care to adults throughout Maryland, Virginia, Washington, DC, and Florida in English and Spanish."
 date: "git Last Modified"
 date_hidden: true
 layout: layouts/base.njk
@@ -13,8 +13,16 @@ no_prose: true
 <div class="not-prose">
 
   <!-- Hero -->
-  <div class="flex flex-col md:flex-row items-center gap-10 py-12">
-    <picture class="block h-52 w-52 shrink-0 rounded-full overflow-hidden shadow-lg">
+  <div class="profile-hero chapter-hero horizon-hero">
+    <div>
+      <p class="chapter-kicker mb-3">Psychotherapist</p>
+      <h1 class="profile-heading mb-3">Mónica Grey</h1>
+      <p class="profile-credentials">MS, LCPC, NCC</p>
+      <p class="chapter-lead mt-5">Therapist. Traveler. Cat mom.</p>
+      <p class="chapter-lead mt-4">Bilingual virtual therapy in English and Spanish for adults navigating insomnia, trauma, anxiety, and life between cultures in Virginia, Maryland, Washington, DC, and Florida.</p>
+      <a href="{{ '/' + (lang | default('en')) + '/pages/contact/' | url }}" class="mt-6 horizon-button">Book a Free Consultation</a>
+    </div>
+    <picture class="profile-portrait">
       <source srcset="{{ '/assets/img/headshot.webp' | url }}" type="image/webp">
       <img
         src="{{ '/assets/img/headshot.jpg' | url }}"
@@ -24,13 +32,6 @@ no_prose: true
         height="208"
       />
     </picture>
-    <div>
-      <p class="text-xs font-bold uppercase tracking-widest text-primary mb-2">Psychotherapist</p>
-      <h1 class="text-4xl font-bold text-foreground mb-3">Mónica Grey, MS, LCPC, NCC</h1>
-      <p class="text-lg text-muted leading-relaxed">Therapist. Traveler. Cat mom.</p>
-      <p class="mt-4 text-muted leading-relaxed">Bilingual virtual therapy in English and Spanish for adults navigating insomnia, trauma, anxiety, and life between cultures in Virginia, Maryland, and Washington, DC.</p>
-      <a href="{{ '/' + (lang | default('en')) + '/pages/contact/' | url }}" class="mt-6 inline-block px-6 py-3 rounded-md bg-primary text-primary-foreground text-sm font-bold uppercase tracking-wide hover:opacity-90 transition-opacity">Book a Free Consultation</a>
-    </div>
   </div>
 
   <hr class="border-border my-2" />
@@ -78,7 +79,7 @@ no_prose: true
       </div>
       <div class="rounded-xl border border-border bg-card px-6 py-5">
         <p class="text-2xl mb-3">📍</p>
-        <p class="font-semibold text-foreground text-sm">Licensed in Virginia, Maryland & DC</p>
+        <p class="font-semibold text-foreground text-sm">Licensed in Virginia, Maryland, Washington, DC & Florida</p>
         <p class="text-muted text-sm mt-0.5">Virtual psychotherapy for adults</p>
       </div>
     </div>
@@ -88,19 +89,6 @@ no_prose: true
   <div class="py-8">
     <p class="text-xs font-bold uppercase tracking-widest text-primary mb-3">Why Sleep</p>
     <p class="text-muted leading-relaxed">Sleep is a passion, not just a specialty. I genuinely believe the world would be a better place if everybody slept better. Rest is not a luxury. It is the foundation everything else is built on, and that belief shapes everything about the way I work.</p>
-  </div>
-
-  <!-- What to Expect -->
-  <div class="py-12">
-    <p class="text-xs font-bold uppercase tracking-widest text-primary mb-4">My Style</p>
-    <h2 class="text-2xl font-bold text-foreground mb-6">What to expect in our sessions.</h2>
-    <div class="space-y-4 text-muted leading-relaxed">
-      <p>Honestly? I get a little nervous too on our consultation call. Meeting someone new for the first time is vulnerable on both sides. What I bring to that call is the same thing I bring to every session: genuine curiosity about you, warmth, and a real commitment to making our time together worthwhile.</p>
-      <p>My style is structured and goal-oriented, because I want us to always be working toward what matters most to you. But structured does not mean cold. There is room for laughter, for honesty, for the messy parts. I have cried with clients before, because sometimes what people carry into that room is heavy and I am human too. If you ask me something personal, I will share. But I will not overshare, and I will never make the session about me. This is your space. You are showing up with so much vulnerability, and I want that to feel like a conversation, not an interrogation.</p>
-      <p>I will always validate how you feel, and I will also gently hold you accountable. My job is not to simply agree with everything, but to help you look at the patterns that have not been serving you and work toward something different. That part takes courage, and I will be right there with you.</p>
-      <p>I also take time off throughout the year to travel, rest, and recharge. I believe a therapist who takes care of herself shows up better for her clients, and I want to always show up fully for you.</p>
-      <p>And yes, you can expect my accent. I am proud of it. In all my years as a therapist, it has never been a barrier to the work we do together. Sometimes I will pause and ask how to say a word in English, and I think that is just fine. It is part of who I am, and I bring all of who I am into this work.</p>
-    </div>
   </div>
 
   <!-- Outside the Office -->

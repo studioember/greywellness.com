@@ -1,0 +1,4 @@
+{
+  "grid": "grid gap-10 rounded-2xl border border-border bg-card px-7 py-10 shadow-sm md:grid-cols-[0.85fr_1.15fr] md:px-10 md:py-12",
+  "panel": "rounded-xl border border-border bg-background p-6"
+}

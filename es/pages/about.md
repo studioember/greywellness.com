@@ -2,19 +2,28 @@
 title: Quién Soy
 title_hidden: true
 meta_title: "Quién Soy | Mónica Grey, MS, LCPC, NCC | Terapeuta TCC-I | Grey Wellness"
-description: "Conoce a Mónica Grey, terapeuta bilingüe de TCC-I, ansiedad y trauma para personas adultas en Maryland, Virginia y Washington, DC. Atención virtual en español e inglés."
+description: "Conoce a Mónica Grey, terapeuta bilingüe de TCC-I, ansiedad y trauma para personas adultas en Maryland, Virginia, Washington, DC y Florida. Atención virtual en español e inglés."
 date: "git Last Modified"
 date_hidden: true
 layout: layouts/base.njk
 hidden_from_nav: true
 no_prose: true
+templateEngineOverride: njk,md
 ---
 
 <div class="not-prose">
 
   <!-- Hero -->
-  <div class="flex flex-col md:flex-row items-center gap-10 py-12">
-    <picture class="block h-52 w-52 shrink-0 rounded-full overflow-hidden shadow-lg">
+  <div class="profile-hero chapter-hero horizon-hero">
+    <div>
+      <p class="chapter-kicker mb-3">Psicoterapeuta</p>
+      <h1 class="profile-heading mb-3">Mónica Grey</h1>
+      <p class="profile-credentials">MS, LCPC, NCC</p>
+      <p class="chapter-lead mt-5">Terapeuta. Viajera. Mamá gatuna.</p>
+      <p class="chapter-lead mt-4">Terapia virtual bilingüe en español e inglés para personas adultas que navegan el insomnio, el trauma, la ansiedad y la vida entre culturas en Virginia, Maryland, Washington, DC y Florida.</p>
+      <a href="{{ '/es/pages/contact/' | url }}" class="mt-6 horizon-button">Reserva una Consulta Gratuita</a>
+    </div>
+    <picture class="profile-portrait">
       <source srcset="{{ '/assets/img/headshot.webp' | url }}" type="image/webp">
       <img
         src="{{ '/assets/img/headshot.jpg' | url }}"
@@ -24,13 +33,6 @@ no_prose: true
         height="208"
       />
     </picture>
-    <div>
-      <p class="text-xs font-bold uppercase tracking-widest text-primary mb-2">Psicoterapeuta</p>
-      <h1 class="text-4xl font-bold text-foreground mb-3">Mónica Grey, MS, LCPC, NCC</h1>
-      <p class="text-lg text-muted leading-relaxed">Terapeuta. Viajera. Mamá gatuna.</p>
-      <p class="mt-4 text-muted leading-relaxed">Terapia virtual bilingüe en español e inglés para personas adultas que navegan el insomnio, el trauma, la ansiedad y la vida entre culturas en Virginia, Maryland y Washington, DC.</p>
-      <a href="{{ '/es/pages/contact/' | url }}" class="mt-6 inline-block px-6 py-3 rounded-md bg-primary text-primary-foreground text-sm font-bold uppercase tracking-wide hover:opacity-90 transition-opacity">Reserva una Consulta Gratuita</a>
-    </div>
   </div>
 
   <hr class="border-border my-2" />
@@ -78,7 +80,7 @@ no_prose: true
       </div>
       <div class="rounded-xl border border-border bg-card px-6 py-5">
         <p class="text-2xl mb-3">📍</p>
-        <p class="font-semibold text-foreground text-sm">Licenciada en Virginia, Maryland y Washington, DC</p>
+        <p class="font-semibold text-foreground text-sm">Licenciada en Virginia, Maryland, Washington, DC y Florida</p>
         <p class="text-muted text-sm mt-0.5">Psicoterapia virtual para personas adultas</p>
       </div>
     </div>
@@ -88,18 +90,6 @@ no_prose: true
   <div class="py-8">
     <p class="text-xs font-bold uppercase tracking-widest text-primary mb-3">Por Qué el Sueño</p>
     <p class="text-muted leading-relaxed">El sueño es una pasión, no solo una especialidad. Genuinamente creo que el mundo sería un lugar mejor si todos durmieran mejor. El descanso no es un lujo. Es la base sobre la que se construye todo lo demás, y esa creencia da forma a todo sobre la manera en que trabajo.</p>
-  </div>
-
-  <!-- Mi Estilo -->
-  <div class="py-12">
-    <p class="text-xs font-bold uppercase tracking-widest text-primary mb-4">Mi Estilo</p>
-    <h2 class="text-2xl font-bold text-foreground mb-6">Qué esperar en nuestras sesiones.</h2>
-    <div class="space-y-4 text-muted leading-relaxed">
-      <p>¿Honestamente? Yo también me pongo un poco nerviosa en la primera llamada. Conocer a alguien nuevo por primera vez es vulnerable para ambas partes. Lo que traigo a esa llamada es lo mismo que traigo a cada sesión: curiosidad genuina por ti, calidez y un compromiso real de que nuestro tiempo juntos valga la pena.</p>
-      <p>Mi estilo es estructurado y orientado a objetivos, porque quiero que siempre estemos trabajando hacia lo que más te importa. Pero estructurado no significa frío. Hay espacio para la risa, la honestidad, las partes difíciles. He llorado con clientes antes, porque a veces lo que las personas traen a esa sala es pesado y yo también soy humana. Si me preguntas algo personal, lo compartiré. Pero no compartiré de más, y nunca haré que la sesión sea sobre mí. Este es tu espacio. Estás llegando con tanta vulnerabilidad, y quiero que eso se sienta como una conversación, no un interrogatorio.</p>
-      <p>Siempre voy a validar cómo te sientes, y también te responsabilizaré con gentileza. Mi trabajo no es simplemente estar de acuerdo con todo, sino ayudarte a ver los patrones que no te han estado sirviendo y trabajar hacia algo diferente. Esa parte requiere valentía, y voy a estar ahí contigo.</p>
-      <p>Me tomo tiempo libre durante el año para viajar, descansar y recargarme. Cuido mi propio bienestar porque eso es lo que me permite estar completamente presente para ti.</p>
-    </div>
   </div>
 
   <!-- Fuera del Consultorio -->

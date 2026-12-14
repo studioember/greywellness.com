@@ -1,4 +1,7 @@
 # Google Analytics & Ads Conversion Setup
+
+> Historical setup. The current site removes Google Analytics and Google Ads tags, including form and registration conversion events. The instructions below describe the previous configuration.
+
 ### Contact Form → "contact_form_submitted" Conversion
 
 This guide is specific to the Grey Wellness site. Both tracking tags are **already installed** in `_includes/layouts/base.njk`:
