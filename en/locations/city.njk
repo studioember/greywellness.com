@@ -1,0 +1,14 @@
+---
+layout: layouts/location.njk
+pagination:
+  data: locations
+  size: 1
+  alias: area
+  addAllPagesToCollections: true
+permalink: "/en/locations/{{ area.slug }}/"
+title_hidden: true
+eleventyComputed:
+  title: "{{ area.en.focus }} in {{ area.name }}"
+  description: "{{ area.en.lead }}"
+  service_type: "{{ area.en.focus }}"
+---

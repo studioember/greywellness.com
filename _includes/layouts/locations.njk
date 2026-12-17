@@ -1,0 +1,34 @@
+{% extends 'layouts/base.njk' %}
+{% block content %}
+{% set es = siteLang == 'es' %}
+<div class="care-page">
+  <div class="prose reading-copy">
+    <h2>{{ '¿Y si mi ciudad no aparece aquí?' if es else 'What if my town isn’t listed?' }}</h2>
+    <p>{% if es %}Puedes tener tus sesiones por video desde cualquier lugar de Maryland, Virginia, Washington, DC o Florida. Lo que cuenta es dónde te encuentras durante la sesión. Grey Wellness solo ofrece atención virtual. Estas guías reúnen preguntas sobre la terapia y recursos que puedes consultar en tu comunidad.
+    {% else %}You can join by video from anywhere in Maryland, Virginia, Washington, DC, or Florida. What matters is where you are during the session. Grey Wellness is a virtual practice. These guides pair common questions about therapy with resources you can use in your community.{% endif %}</p>
+    <p>{{ rates[siteLang].paymentPolicy }}</p>
+    <a href="{{ (localeHome ~ 'rates/') | url }}">{{ siteText.service_availability_link }} →</a>
+  </div>
+
+  {% for region in site.areasServed %}
+  <section class="mt-12 mb-12">
+    <h2 class="text-2xl md:text-3xl mb-6">{{ region.name }}</h2>
+    <ul class="grid gap-6 md:grid-cols-2">
+      {% for place in locations %}
+      {% if place.state == region.name %}
+      <li class="care-item">
+        <a class="font-semibold text-primary underline underline-offset-4" href="{{ (localeHome ~ 'locations/' ~ place.slug ~ '/') | url }}">{{ place.name }} →</a>
+        <p class="mt-2 text-muted">{{ place[siteLang].question }}</p>
+      </li>
+      {% endif %}
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+
+  <aside class="dawn-callout">
+    <h2 class="text-2xl md:text-3xl mb-4">{{ '¿Quieres hablar con Mónica?' if es else 'Want to talk with Mónica?' }}</h2>
+    <a class="font-semibold text-primary underline underline-offset-4" href="{{ (localeHome ~ 'pages/contact/#contact-form') | url }}">{{ 'Solicita una consulta gratuita' if es else 'Request a free consultation' }}</a>
+  </aside>
+</div>
+{% endblock %}

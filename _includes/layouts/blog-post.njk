@@ -103,6 +103,17 @@
   <div>
     <h2>{{ _t.blog_cta_heading }}</h2>
     <p class="opacity-70 mt-1 text-sm">{{ _t.blog_cta_subtitle }}</p>
+    {% if category in ['Insomnia', 'Insomnio', 'Trauma', 'Anxiety', 'Ansiedad'] %}
+    <div class="mt-4 flex flex-wrap gap-4">
+      <a class="font-semibold text-primary underline underline-offset-4" href="{{ (localeHome ~ 'pages/sleep/') | url }}">{{ 'Terapia para el insomnio y las pesadillas' if _lang == 'es' else 'Insomnia and nightmare treatment' }}</a>
+      {% if category == 'Trauma' %}
+      <a class="font-semibold text-primary underline underline-offset-4" href="{{ (localeHome ~ 'pages/trauma/') | url }}">{{ 'Terapia para el trauma' if _lang == 'es' else 'Trauma therapy' }}</a>
+      {% elif category in ['Anxiety', 'Ansiedad'] %}
+      <a class="font-semibold text-primary underline underline-offset-4" href="{{ (localeHome ~ 'pages/anxiety/') | url }}">{{ 'Terapia para la ansiedad' if _lang == 'es' else 'Anxiety therapy' }}</a>
+      {% endif %}
+      <a class="font-semibold text-primary underline underline-offset-4" href="{{ (localeHome ~ 'locations/') | url }}">{{ _t.nav_locations }}</a>
+    </div>
+    {% endif %}
   </div>
   <a href="{{ _contactUrl }}" class="inline-block px-5 py-3 text-center rounded-full bg-primary text-primary-foreground text-sm font-bold uppercase tracking-wide hover:opacity-90 transition-opacity">{{ _t.blog_cta_button }}</a>
 </div>
