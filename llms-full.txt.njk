@@ -29,8 +29,7 @@ Source: {{ site.url }}/{{ language }}/pages/faq/
 {% for section in faq[language].sections %}
 {% for item in section.questions %}
 **{{ item.question }}**
-{% if item.paymentPolicy %}{{ rates[language].paymentPolicy }}{% endif %}
-{% for paragraph in item.paragraphs %}
+{% for paragraph in ([rates[language].paymentPolicy] if item.paymentPolicy else item.paragraphs) %}
 {{ paragraph }}
 {% endfor %}
 {% endfor %}

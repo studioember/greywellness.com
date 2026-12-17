@@ -116,8 +116,7 @@
     "faq_questions": [
       {
         "question": "Can I use my insurance for therapy?",
-        "paymentPolicy": true,
-        "answer": "Contact us to check whether we accept your plan."
+        "paymentPolicy": true
       },
       {
         "question": "Can I meet with my therapist from home?",

@@ -178,11 +178,13 @@ for (const [lang, other] of [['en', 'es'], ['es', 'en']]) {
   const faq = pages.get(base + 'pages/faq/').schemas.find(s => s['@type'] === 'FAQPage');
   assert.match(faq.mainEntity.find(q => nightmares.test(q.name))?.acceptedAnswer.text, /CBT-N/);
   const policy = rateData[lang].paymentPolicy;
-  assert.match(policy, lang === 'en' ? /accepts insurance in Maryland/ : /acepta seguros en Maryland/);
+  assert.match(policy, lang === 'en' ? /select insurance plans in Maryland/ : /algunos planes de seguro médico en Maryland/);
+  assert.match(policy, lang === 'en' ? /current participation and active coverage/ : /participando en tu plan y que tu cobertura está activa/);
+  assert.match(policy, lang === 'en' ? /Verification of benefits does not guarantee payment/ : /verificación de beneficios no garantiza el pago/);
   assert.match(policy, lang === 'en'
-    ? /Virginia, Florida, and Washington, DC are private-pay/
-    : /Virginia, Florida y Washington, DC son de pago particular/);
-  assert.ok(faq.mainEntity.some(q => q.acceptedAnswer.text.includes(policy)), `FAQ payment policy: ${lang}`);
+    ? /Virginia, Washington, DC, and Florida are private pay/
+    : /Virginia, Washington, DC y Florida son de pago particular/);
+  assert.ok(faq.mainEntity.some(q => q.acceptedAnswer.text === policy), `FAQ payment policy: ${lang}`);
   assert.equal(rates.schemas.find(s => s.makesOffer).description, policy);
   assert.ok(rates.meta.find(t => t.name === 'description').content.includes(policy));
   for (const path of ['', 'pages/faq/', 'rates/', 'for-providers/']) {

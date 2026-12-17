@@ -1,7 +1,7 @@
 {
   "currency": "USD",
   "en": {
-    "paymentPolicy": "Grey Wellness accepts insurance in Maryland, subject to plan confirmation. Sessions in Virginia, Florida, and Washington, DC are private-pay.",
+    "paymentPolicy": "Grey Wellness participates with select insurance plans in Maryland. Please contact the practice to confirm current participation and active coverage. Verification of benefits does not guarantee payment. Services in Virginia, Washington, DC, and Florida are private pay.",
     "consultation": "Free consultation",
     "evaluation": "New client evaluation",
     "individual": "Individual psychotherapy",
@@ -10,7 +10,7 @@
     "rate": "Rate"
   },
   "es": {
-    "paymentPolicy": "Grey Wellness acepta seguros en Maryland, previa confirmación del plan. Las sesiones en Virginia, Florida y Washington, DC son de pago particular.",
+    "paymentPolicy": "Grey Wellness participa en algunos planes de seguro médico en Maryland. Comunícate con Grey Wellness para confirmar que seguimos participando en tu plan y que tu cobertura está activa. La verificación de beneficios no garantiza el pago. Los servicios en Virginia, Washington, DC y Florida son de pago particular.",
     "consultation": "Consulta gratuita",
     "evaluation": "Evaluación inicial",
     "individual": "Psicoterapia individual",

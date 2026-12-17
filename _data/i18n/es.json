@@ -116,8 +116,7 @@
     "faq_questions": [
       {
         "question": "¿Puedo usar mi seguro para pagar la terapia?",
-        "paymentPolicy": true,
-        "answer": "Contáctanos para confirmar si aceptamos tu plan."
+        "paymentPolicy": true
       },
       {
         "question": "¿Puedo tener mis sesiones de terapia desde casa?",

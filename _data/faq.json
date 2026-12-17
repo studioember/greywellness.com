@@ -10,9 +10,6 @@
           {
             "question": "Do you accept insurance in Maryland, Virginia, Florida, or Washington, DC?",
             "paymentPolicy": true,
-            "paragraphs": [
-              "In Maryland, we accept Carelon Behavioral Health, CareFirst BlueCross BlueShield, Oscar (Optum), United Healthcare (Optum), Oxford (Optum), Cigna, and Aetna. Contact us to confirm whether your specific plan is accepted."
-            ],
             "resources": [
               {
                 "path": "/rates/",
@@ -132,9 +129,6 @@
           {
             "question": "¿Aceptan seguros en Maryland, Virginia, Florida o Washington, DC?",
             "paymentPolicy": true,
-            "paragraphs": [
-              "En Maryland aceptamos Carelon Behavioral Health, CareFirst BlueCross BlueShield, Oscar (Optum), United Healthcare (Optum), Oxford (Optum), Cigna y Aetna. Contáctanos para confirmar si aceptamos tu plan específico."
-            ],
             "resources": [
               {
                 "path": "/rates/",
