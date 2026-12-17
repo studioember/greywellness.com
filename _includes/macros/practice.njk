@@ -1,0 +1,51 @@
+{% macro therapist(detailed=false) %}
+{
+  "@type": "Person",
+  "@id": "{{ site.url }}/#monica-grey",
+  "name": "Mónica Grey",
+  "honorificSuffix": "MS, LCPC, NCC",
+  "url": "{{ site.url }}{{ localeHome }}pages/about/",
+  "jobTitle": {{ siteText.home_schema_job_title | dump | safe }},
+  "image": "{{ site.url }}/assets/img/headshot.webp",
+  "sameAs": [
+    "https://www.psychologytoday.com/profile/1256952",
+    "https://www.therapyden.com/therapist/monica-grey"
+  ],
+  "worksFor": { "@type": "MedicalOrganization", "@id": "{{ site.url }}/#practice", "name": "Grey Wellness" }{% if detailed %},
+  "knowsLanguage": {{ site.languages | dump | safe }},
+  "alumniOf": [
+    { "@type": "EducationalOrganization", "name": "Universidad Cooperativa de Colombia" },
+    { "@type": "EducationalOrganization", "name": "Johns Hopkins University" }
+  ],
+  "hasCredential": [
+    { "@type": "EducationalOccupationalCredential", "name": {{ siteText.counseling_degree | dump | safe }} },
+    { "@type": "EducationalOccupationalCredential", "name": "LCPC" },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": {{ siteText.counselor_certification | dump | safe }},
+      "alternateName": "NCC",
+      "recognizedBy": { "@type": "Organization", "name": "National Board for Certified Counselors" }
+    }
+  ],
+  "memberOf": { "@type": "Organization", "name": "Society of Behavioral Sleep Medicine" }{% endif %}
+}
+{% endmacro %}
+
+{% macro contactPoint(kind) %}
+{% set referral = kind == 'referrals' %}
+{
+  "@type": "ContactPoint",
+  "@id": "{{ site.url }}/#{{ kind }}",
+  "contactType": {{ (referrals[siteLang].provider_heading if referral else siteText.consultation_label) | dump | safe }},
+  "url": "{{ site.url }}{{ localeHome }}{{ 'for-providers/' if referral else 'pages/contact/' }}",
+  "telephone": "{{ site.telephone }}",
+  {% if referral %}
+  "faxNumber": {{ referrals[siteLang].fax | dump | safe }},
+  "description": {{ referrals[siteLang].provider | dump | safe }},
+  {% else %}
+  "email": "{{ site.email }}",
+  {% endif %}
+  "availableLanguage": {{ site.languages | dump | safe }},
+  "areaServed": {{ site.areasServed | dump | safe }}
+}
+{% endmacro %}

@@ -1,6 +1,7 @@
 {% extends 'layouts/base.njk' %}
 
 {% block content %}
+{% from 'macros/practice.njk' import therapist with context %}
 {% set _lang = lang | default('en') %}
 {% set _t = i18n[_lang] %}
 {% set _blogUrl = '/' + _lang + '/blog/' %}
@@ -23,14 +24,9 @@
   "datePublished": "{{ page.date | dateISO }}",
   "dateModified": "{{ page.date | dateISO }}",
   "articleSection": {{ (category or "Insomnia & Sleep") | dump | safe }},
-  "author": {
-    "@type": "Person",
-    "name": {{ (author or "Mónica Grey, MS, LCPC, NCC") | dump | safe }},
-    "jobTitle": "CBT-I Therapist & Licensed Clinical Professional Counselor",
-    "url": "{{ site.url }}/{{ _lang }}/pages/about/",
-    "sameAs": "https://www.psychologytoday.com/profile/1256952"
-  },
+  "author": {% if not author or author == site.author %}{{ therapist() }}{% else %}{ "@type": "Person", "name": {{ author | dump | safe }} }{% endif %},
   "publisher": {
+    "@id": "{{ site.url }}/#practice",
     "@type": "MedicalOrganization",
     "name": "Grey Wellness",
     "url": "{{ site.url }}",

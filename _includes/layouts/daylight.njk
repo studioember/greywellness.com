@@ -84,7 +84,7 @@
         {% for item in home.faq_questions %}
         <details>
           <summary>{{ item.question }}</summary>
-          <p>{{ item.answer }}{% if item.contact_label %} <a href="{{ contact }}">{{ item.contact_label }}</a>.{% endif %}</p>
+          <p>{% if item.paymentPolicy %}{{ rates[siteLang].paymentPolicy }} {% endif %}{{ item.answer }}{% if item.contact_label %} <a href="{{ contact }}">{{ item.contact_label }}</a>.{% endif %}</p>
         </details>
         {% endfor %}
       </div>

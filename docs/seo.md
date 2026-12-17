@@ -1,5 +1,17 @@
 # SEO and answer-engine review
 
+## Maintaining bilingual structured data
+
+- The homepage and therapist profiles share the same person identifier as Mónica’s blog bylines and the founder on each service. Update the profile details in `_includes/macros/practice.njk` and the corresponding biography when credentials change.
+- Consultation and referral contact points use `_data/site.json` for phone and email and `_data/referrals.json` for the referral fax and instructions. Only the consultation contact point lists email.
+- Edit session prices and durations once in `_data/rates.json`. Both visible tables and their USD offers use those records. The localized `paymentPolicy` entries also supply the homepage, FAQ, referral guide, rates page and AI context files. The policy describes insurance acceptance by location without guaranteeing plan coverage.
+- Sleep treatment names and descriptions live in `_data/i18n/`. Anxiety and trauma use each page’s `therapy_name` for its treatment heading and medical page markup.
+- Breadcrumbs follow localized routes. Blog articles link through their own category archive. The locale homepages and non-indexable pages omit the trail.
+
+Run `yarn build` to verify the generated profiles, contacts, fees, treatment links, and breadcrumbs along with the existing sitemap and form checks.
+
+## Earlier review
+
 Reviewed October 30, 2026. This is a source and generated-output audit, not a measurement of search rankings or AI citations.
 
 ## Changes in this PR

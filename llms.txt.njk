@@ -4,13 +4,16 @@ eleventyExcludeFromCollections: true
 ---
 # Grey Wellness
 
-> Grey Wellness provides bilingual virtual therapy for adults in Maryland, Virginia, Washington, DC (District of Columbia), and Florida. Mónica Grey, MS, LCPC, NCC offers care for insomnia, anxiety, and trauma in English and Spanish.
+> Grey Wellness provides bilingual virtual therapy for adults in Maryland, Virginia, Washington, DC (District of Columbia), and Florida. Mónica Grey, MS, LCPC, NCC offers care for insomnia, recurring nightmares, anxiety, and trauma in English and Spanish.
 
 ## Practice facts
 - Sessions are virtual; no in-person appointments are offered.
 - Clients must be physically located in Maryland, Virginia, Washington, DC, or Florida at the time of their session.
-- Insurance is accepted only for Maryland clients, subject to plan confirmation. Virginia and Washington, DC sessions are self-pay.
-- Treatment approaches include Cognitive Behavioral Therapy for Insomnia (CBT-I), CBT, trauma-informed care including Cognitive Processing Therapy (CPT), and mindfulness-based approaches. Treatment is individualized.
+{% for language in site.languages -%}
+- {{ rates[language].paymentPolicy }}
+{% endfor -%}
+- Sleep treatment includes {{ i18n.en.sleep_treatments['cbt-i'].name }} and {{ i18n.en.sleep_treatments['cbt-n'].name }}. Care can address either concern or both.
+- Other approaches include CBT, trauma-informed care including Cognitive Processing Therapy (CPT), and mindfulness-based approaches. Treatment is individualized.
 - Phone: +1-240-203-8879
 - Email: contact@greywellness.com
 
@@ -19,7 +22,8 @@ eleventyExcludeFromCollections: true
 - [Inicio (español)]({{ site.url }}/es/)
 {% for language in site.languages %}
 - [About Mónica Grey ({{ language }})]({{ site.url }}/{{ language }}/pages/about/)
-- [Sleep and insomnia therapy ({{ language }})]({{ site.url }}/{{ language }}/pages/sleep/)
+- [{{ 'Terapia para el insomnio' if language == 'es' else 'Insomnia therapy' }}]({{ site.url }}/{{ language }}/pages/sleep/)
+- [{{ i18n[language].sleep_treatments['cbt-n'].name }}]({{ site.url }}/{{ language }}/pages/sleep/#cbt-n)
 - [Anxiety therapy ({{ language }})]({{ site.url }}/{{ language }}/pages/anxiety/)
 - [Trauma therapy ({{ language }})]({{ site.url }}/{{ language }}/pages/trauma/)
 - [FAQ and insurance ({{ language }})]({{ site.url }}/{{ language }}/pages/faq/)

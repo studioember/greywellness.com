@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import assert from 'node:assert/strict';
 const root = 'output/site';
 const origin = 'https://greywellness.com';
+const rateData = JSON.parse(await readFile('_data/rates.json', 'utf8'));
 async function walk(dir) {
   const files = await readdir(dir, { withFileTypes: true });
   return (await Promise.all(files.map(f => f.isDirectory() ? walk(join(dir, f.name)) : join(dir, f.name)))).flat();
@@ -34,8 +35,10 @@ for (const path of (await walk(root)).filter(p => p.endsWith('.html'))) {
   const image = meta.find(t => t.property === 'og:image')?.content;
   assert.ok(image?.startsWith(origin + '/'), `Social image: ${url}`);
   await access(root + new URL(image).pathname);
+  const schemas = [];
   for (const match of html.matchAll(/<script\s+type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
     const schema = JSON.parse(match[1]);
+    schemas.push(...(schema['@graph'] ?? [schema]));
     const check = value => {
       if (!value || typeof value !== 'object') return;
       if (value.areaServed) assert.ok(value.areaServed.some(a => a.name === 'District of Columbia'), `DC missing in schema: ${url}`);
@@ -56,12 +59,32 @@ for (const path of (await walk(root)).filter(p => p.endsWith('.html'))) {
       fragments.push({ from: url, to: origin + path.replace(/index\.html$/, ''), id: decodeURIComponent(resolved.hash.slice(1)) });
     }
   }
-  pages.set(url, { alternates, lang, noindex, ids });
+  pages.set(url, { alternates, lang, noindex, ids, schemas, meta });
 }
 for (const { from, to, id } of fragments) {
   assert.ok(pages.get(to)?.ids.has(id), `Missing fragment ${to}#${id} linked from ${from}`);
 }
-for (const [url, { alternates, lang }] of pages) {
+for (const [url, { alternates, lang, schemas, noindex }] of pages) {
+  const home = `${origin}/${lang}/`;
+  const trail = schemas.find(s => s['@type'] === 'BreadcrumbList')?.itemListElement;
+  if (!noindex && url !== home) {
+    assert.equal(trail?.[0].item, home, `Breadcrumb root: ${url}`);
+    assert.equal(trail.at(-1).item, url, `Breadcrumb destination: ${url}`);
+    for (const [index, crumb] of trail.entries()) {
+      assert.equal(crumb.position, index + 1);
+      assert.ok(crumb.name.trim() && pages.get(crumb.item)?.lang === lang, `Invalid breadcrumb: ${url}`);
+    }
+  }
+  const article = schemas.find(s => s['@type'] === 'BlogPosting');
+  if (article) {
+    assert.equal(trail[1].item, home + 'blog/');
+    assert.equal(trail[2].name, article.articleSection);
+    assert.equal(article.publisher['@id'], origin + '/#practice');
+    if (article.author.name === 'Mónica Grey') {
+      assert.equal(article.author['@id'], origin + '/#monica-grey');
+      assert.equal(article.author.url, home + 'pages/about/');
+    }
+  }
   for (const alt of alternates) {
     assert.ok(pages.has(alt.href), `Missing alternate: ${alt.href}`);
     if (alt.hreflang !== 'x-default') {
@@ -91,15 +114,97 @@ for (const [en, es] of [
   assert.equal(pages.get(`${origin}/en/blog/${en}/`).alternates.find(a => a.hreflang === 'es')?.href, `${origin}/es/blog/${es}/`);
 }
 for (const [lang, other] of [['en', 'es'], ['es', 'en']]) {
-  assert.equal(pages.get(`${origin}/${lang}/`).alternates.find(a => a.hreflang === other)?.href, `${origin}/${other}/`);
+  const base = `${origin}/${lang}/`;
+  const home = pages.get(base);
+  assert.equal(home.alternates.find(a => a.hreflang === other)?.href, `${origin}/${other}/`);
+  const sleepUrl = base + 'pages/sleep/';
+  const sleep = pages.get(sleepUrl);
+  const nightmares = lang === 'en' ? /nightmares?/i : /pesadillas/i;
+  for (const page of [home, sleep]) {
+    assert.match(page.meta.find(t => t.name === 'description').content, nightmares);
+    assert.match(page.meta.find(t => t.property === 'og:title').content, nightmares);
+  }
+  const practice = home.schemas.find(s => s['@type'] === 'MedicalOrganization');
+  const catalog = practice.hasOfferCatalog;
+  const profile = pages.get(base + 'pages/about/').schemas.find(s => s['@type'] === 'ProfilePage');
+  assert.equal(profile.inLanguage, lang);
+  assert.equal(profile.mainEntity['@id'], origin + '/#monica-grey');
+  assert.equal(profile.mainEntity.worksFor['@id'], practice['@id']);
+  assert.deepEqual(profile.mainEntity, practice.founder);
+  for (const path of ['pages/contact/', 'for-providers/']) {
+    const point = pages.get(base + path).schemas.find(s => s.contactPoint).contactPoint;
+    assert.equal(point.url, base + path);
+    assert.deepEqual(point, practice.contactPoint.find(c => c.url === point.url));
+    assert.deepEqual(point.availableLanguage, ['en', 'es']);
+    assert.equal(point.telephone, practice.telephone);
+    if (path === 'for-providers/') {
+      assert.ok(point.faxNumber && !point.email, 'Referrals use phone and fax');
+    } else {
+      assert.equal(point.email, practice.email);
+    }
+  }
+  for (const topic of ['anxiety', 'trauma']) {
+    const url = base + 'pages/' + topic + '/';
+    const { schemas } = pages.get(url);
+    const page = schemas.find(s => s['@type'] === 'MedicalWebPage');
+    const service = schemas.find(s => s['@type'] === 'Service');
+    assert.equal(page.inLanguage, lang);
+    assert.equal(page.mainEntity['@id'], service['@id']);
+    assert.equal(service.provider.founder['@id'], practice.founder['@id']);
+    assert.equal(catalog.itemListElement.find(o => o.itemOffered.url === url)?.itemOffered.name, service.name);
+    assert.match(page.about.name, topic === 'trauma' ? /CPT/ : lang === 'en' ? /CBT/ : /TCC/);
+  }
+  const rates = pages.get(base + 'rates/');
+  const offers = rates.schemas.find(s => s.makesOffer).makesOffer;
+  const ratesHtml = await readFile(`${root}/${lang}/rates/index.html`, 'utf8');
+  const rows = [...ratesHtml.matchAll(/<div\s+id="([^"]+)"[^>]*>\s*<dt\b([\s\S]*?)<\/dt>\s*<dd[^>]*>\s*\$(\d+)\s*<\/dd>/g)];
+  assert.ok(rows.length > 0 && rows.length === offers.length, `One offer per fee: ${lang}`);
+  for (const [, id, label, price] of rows) {
+    const offer = offers.find(o => o.url === base + 'rates/#' + id);
+    assert.equal(offer.price, Number(price), id);
+    assert.equal(offer.priceCurrency, 'USD');
+    assert.ok(label.includes(offer.itemOffered.serviceType), id);
+  }
+  const medicalPage = sleep.schemas.find(s => s['@type'] === 'MedicalWebPage');
+  for (const [anchor, topic] of [['cbt-i', /insomni/i], ['cbt-n', nightmares]]) {
+    const url = sleepUrl + '#' + anchor;
+    const service = sleep.schemas.find(s => s['@type'] === 'Service' && s.url === url);
+    assert.ok(service && sleep.ids.has(anchor), `Missing sleep service or section: ${url}`);
+    assert.match(service.name, topic);
+    assert.deepEqual(catalog.itemListElement.find(o => o.itemOffered.url === url)?.itemOffered, service);
+    const condition = medicalPage.about.find(c => topic.test(c.name));
+    assert.equal(condition?.possibleTreatment.name, service.name, url);
+  }
+  const faq = pages.get(base + 'pages/faq/').schemas.find(s => s['@type'] === 'FAQPage');
+  assert.match(faq.mainEntity.find(q => nightmares.test(q.name))?.acceptedAnswer.text, /CBT-N/);
+  const policy = rateData[lang].paymentPolicy;
+  assert.match(policy, lang === 'en' ? /accepts insurance in Maryland/ : /acepta seguros en Maryland/);
+  assert.match(policy, lang === 'en'
+    ? /Virginia, Florida, and Washington, DC are private-pay/
+    : /Virginia, Florida y Washington, DC son de pago particular/);
+  assert.ok(faq.mainEntity.some(q => q.acceptedAnswer.text.includes(policy)), `FAQ payment policy: ${lang}`);
+  assert.equal(rates.schemas.find(s => s.makesOffer).description, policy);
+  assert.ok(rates.meta.find(t => t.name === 'description').content.includes(policy));
+  for (const path of ['', 'pages/faq/', 'rates/', 'for-providers/']) {
+    const html = await readFile(`${root}/${lang}/${path}index.html`, 'utf8');
+    const body = html.split('</head>')[1].replace(/<script\b[\s\S]*?<\/script>/g, '');
+    assert.ok(body.includes(policy), `Missing payment policy on ${base}${path}`);
+    assert.doesNotMatch(body, /is a private-pay practice|es una práctica de pago particular/);
+  }
 }
 for (const file of ['llms.txt', 'llms-full.txt']) {
   const content = await readFile(`${root}/${file}`, 'utf8');
   assert.ok(content.includes('Washington, DC'));
+  assert.match(content, /CBT-N/);
+  for (const lang of ['en', 'es']) {
+    assert.ok(content.includes(`${origin}/${lang}/pages/sleep/#cbt-n`), file);
+    assert.ok(content.includes(rateData[lang].paymentPolicy), `Missing ${lang} payment policy in ${file}`);
+  }
   for (const match of content.matchAll(/https:\/\/greywellness\.com\/[^\s)]+/g)) {
-    const path = new URL(match[0]).pathname;
+    const { pathname: path, hash } = new URL(match[0]);
+    if (hash) assert.ok(pages.get(origin + path)?.ids.has(hash.slice(1)), match[0]);
     await access(root + path + (path.endsWith('/') ? 'index.html' : ''));
   }
 }
 assert.match(await readFile(root + '/robots.txt', 'utf8'), /Sitemap: https:\/\/greywellness\.com\/sitemap.xml/);
-console.log(`SEO checks passed for ${pages.size} pages: metadata, H1s, JSON-LD, DC service areas, local targets, reciprocal translations, sitemap, and AI context links.`);
+console.log(`SEO checks passed for ${pages.size} pages: metadata, H1s, JSON-LD, bilingual sleep treatments, DC service areas, local targets, reciprocal translations, sitemap, and AI context links.`);

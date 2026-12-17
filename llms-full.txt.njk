@@ -6,11 +6,16 @@ eleventyExcludeFromCollections: true
 
 Grey Wellness provides virtual therapy for adults physically located in Maryland, Virginia, Washington, DC (District of Columbia), or Florida, in English and Spanish. Mónica Grey, MS, LCPC, NCC is licensed to provide therapy in these jurisdictions. Sessions are virtual; no in-person appointments are offered.
 
-Insurance is accepted only in Maryland, subject to plan confirmation. Sessions in Virginia and Washington, DC are self-pay.
+{{ rates.en.paymentPolicy }}
 
 ## Official sources
 - Practice overview: {{ site.url }}/llms.txt
 - Therapist biography: {{ site.url }}/en/pages/about/
+{% for language in site.languages -%}
+{% for anchor, treatment in i18n[language].sleep_treatments -%}
+- {{ treatment.name }}: {{ site.url }}/{{ language }}/pages/sleep/#{{ anchor }}
+{% endfor -%}
+{% endfor -%}
 - Current fees: {{ site.url }}/en/rates/
 - Contact and free 15-minute consultation: {{ site.url }}/en/pages/contact/
 - Phone: +1-240-203-8879
@@ -24,6 +29,7 @@ Source: {{ site.url }}/{{ language }}/pages/faq/
 {% for section in faq[language].sections %}
 {% for item in section.questions %}
 **{{ item.question }}**
+{% if item.paymentPolicy %}{{ rates[language].paymentPolicy }}{% endif %}
 {% for paragraph in item.paragraphs %}
 {{ paragraph }}
 {% endfor %}

@@ -1,56 +1,15 @@
 ---
-title: Sleep & Insomnia Therapy
+title: "Insomnia and Nightmare Treatment"
 title_hidden: true
-meta_title: "CBT-I in Virginia, Maryland, Washington, DC & Florida | Grey Wellness"
-description: "Virtual CBT-I for insomnia in Maryland, Virginia, Washington, DC, and Florida with Mónica Grey. Bilingual, evidence-based sleep therapy for adults in English and Spanish."
+meta_title: "Insomnia & Nightmare Treatment (CBT-I & CBT-N) | Grey Wellness"
+description: "Online CBT-I for insomnia and CBT-N for recurring nightmares. Therapy for adults in English and Spanish across Maryland, Virginia, Washington, DC, and Florida."
 date: "git Last Modified"
 date_hidden: true
 layout: layouts/base.njk
 hidden_from_nav: true
 no_prose: true
-service_type: "Cognitive Behavioral Therapy for Insomnia (CBT-I)"
+sleep_therapy: true
 ---
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "MedicalWebPage",
-      "@id": "{{ site.url }}{{ page.url }}",
-      "url": "{{ site.url }}{{ page.url }}",
-      "name": "CBT-I Insomnia Therapy in Virginia, Maryland, Washington, DC, and Florida | Grey Wellness",
-      "description": "Virtual CBT-I for adults throughout Maryland, Virginia, Washington, DC, and Florida, in English and Spanish.",
-      "inLanguage": "en-US",
-      "about": [
-        {
-          "@type": "MedicalCondition",
-          "name": "Chronic Insomnia",
-          "code": {
-            "@type": "MedicalCode",
-            "code": "F51.01",
-            "codingSystem": "ICD-10"
-          },
-          "possibleTreatment": {
-            "@type": "MedicalTherapy",
-            "name": "Cognitive Behavioral Therapy for Insomnia (CBT-I)",
-            "recognizingAuthority": {
-              "@type": "Organization",
-              "name": "American Academy of Sleep Medicine"
-            }
-          }
-        }
-      ],
-      "provider": {
-        "@type": "MedicalOrganization",
-        "name": "Grey Wellness",
-        "url": "{{ site.url }}",
-        "telephone": "+1-240-203-8879"
-      }
-    }
-  ]
-}
-</script>
 
 <div class="not-prose care-page">
 
@@ -114,14 +73,14 @@ service_type: "Cognitive Behavioral Therapy for Insomnia (CBT-I)"
   <section id="what-is-cbti" class="care-section">
     <h2 class="text-2xl md:text-3xl font-bold text-foreground mb-6">How we can help</h2>
     <div class="grid grid-cols-1 gap-5 md:grid-cols-2">
-      <article class="rounded-xl bg-card border border-border px-6 py-5">
+      <article id="cbt-i" class="rounded-xl bg-card border border-border px-6 py-5">
         <p class="text-sm font-semibold text-primary mb-2">Insomnia and COMISA</p>
-        <h3 class="text-xl font-bold text-foreground mb-3">Cognitive Behavioral Therapy for Insomnia (CBT-I)</h3>
+        <h3 class="text-xl font-bold text-foreground mb-3">{{ i18n[lang].sleep_treatments['cbt-i'].name }}</h3>
         <p class="text-muted leading-relaxed">CBT-I helps you identify thoughts and habits that keep insomnia going and practice changes that support sleep. If you also have obstructive sleep apnea (COMISA), CBT-I can address the insomnia alongside the care you receive for sleep apnea. You may start to notice changes in the first few weeks. The timing varies from person to person.</p>
       </article>
-      <article class="rounded-xl bg-card border border-border px-6 py-5">
+      <article id="cbt-n" class="rounded-xl bg-card border border-border px-6 py-5">
         <p class="text-sm font-semibold text-primary mb-2">Recurring nightmares</p>
-        <h3 class="text-xl font-bold text-foreground mb-3">Cognitive Behavioral Therapy for Nightmares (CBT-N)</h3>
+        <h3 class="text-xl font-bold text-foreground mb-3">{{ i18n[lang].sleep_treatments['cbt-n'].name }}</h3>
         <p class="text-muted leading-relaxed">In CBT-N, we look at what may have started the nightmares and what might be keeping them going. We practice ways to change how you respond to them, with the goal of making them less frequent or less upsetting.</p>
         <p class="text-muted leading-relaxed mt-3">If your nightmares are connected to trauma, Grey Wellness also offers <a class="underline" href="{{ '/en/pages/trauma/' | url }}">trauma therapy</a>.</p>
       </article>

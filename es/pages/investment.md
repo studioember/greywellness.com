@@ -3,7 +3,8 @@ title: "Tarifas de las sesiones"
 title_hidden: false
 description_hidden: true
 meta_title: "Tarifas de terapia en Maryland, Virginia, Washington, DC y Florida | Grey Wellness"
-description: "Tarifas de terapia virtual bilingüe en Maryland, Virginia, Washington, DC y Florida. Consulta los honorarios de evaluación, psicoterapia individual, grupos y las opciones de tarifa reducida."
+eleventyComputed:
+  description: "Tarifas de terapia virtual. {{ rates[lang].paymentPolicy }}"
 date: "git Last Modified"
 date_hidden: true
 permalink: /es/rates/
@@ -15,17 +16,7 @@ templateEngineOverride: njk,md
 
 ## Honorarios por sesión
 
-<div class="not-prose rate-list text-foreground my-6">
-<p class="text-right text-sm text-muted mb-2">Tarifa</p>
-<dl>
-<div class="flex items-center justify-between gap-6 border-b border-border py-5"><dt class="font-medium"><a href="#contact-form" class="text-primary underline">Consulta gratuita</a><span class="block mt-1 text-sm font-normal text-muted">15 min</span></dt><dd class="shrink-0 text-xl font-semibold">$0</dd></div>
-<div class="flex items-center justify-between gap-6 border-b border-border py-5"><dt class="font-medium">Evaluación inicial<span class="block mt-1 text-sm font-normal text-muted">90 min</span></dt><dd class="shrink-0 text-xl font-semibold">$230</dd></div>
-<div class="flex items-center justify-between gap-6 border-b border-border py-5"><dt class="font-medium">Psicoterapia individual<span class="block mt-1 text-sm font-normal text-muted">60 min</span></dt><dd class="shrink-0 text-xl font-semibold">$190</dd></div>
-<div class="flex items-center justify-between gap-6 border-b border-border py-5"><dt class="font-medium">Psicoterapia individual<span class="block mt-1 text-sm font-normal text-muted">45 min</span></dt><dd class="shrink-0 text-xl font-semibold">$160</dd></div>
-<div class="flex items-center justify-between gap-6 border-b border-border py-5"><dt class="font-medium">Psicoterapia individual<span class="block mt-1 text-sm font-normal text-muted">30 min</span></dt><dd class="shrink-0 text-xl font-semibold">$120</dd></div>
-<div class="flex items-center justify-between gap-6 border-b border-border py-5"><dt class="font-medium"><a href="/es/pages/groups/" class="text-primary underline">Terapia de grupo</a><span class="block mt-1 text-sm font-normal text-muted">Por sesión</span></dt><dd class="shrink-0 text-xl font-semibold">$75</dd></div>
-</dl>
-</div>
+{% include 'components/session-rates.njk' %}
 
 ## Opciones de tarifa reducida
 
