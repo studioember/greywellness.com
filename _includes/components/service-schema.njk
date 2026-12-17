@@ -1,26 +1,51 @@
-{% if service_type %}
-{% set _service_lang = lang | default('en') %}
+{% if service_type or sleep_therapy %}
+{% from 'macros/service.njk' import service with context %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "@id": {{ (site.url ~ page.url ~ "#service") | dump | safe }},
-  "name": {{ service_type | dump | safe }},
-  "serviceType": {{ service_type | dump | safe }},
-  "url": {{ (site.url ~ page.url) | dump | safe }},
-  "description": {{ (description ~ " " ~ i18n[_service_lang].service_availability) | dump | safe }},
-  "provider": {
-    "@type": "MedicalOrganization",
-    "@id": {{ (site.url ~ "/#practice") | dump | safe }},
-    "name": {{ site.name | dump | safe }},
-    "url": {{ site.url | dump | safe }}
-  },
-  "areaServed": {{ site.areasServed | dump | safe }},
-  "availableChannel": {
-    "@type": "ServiceChannel",
-    "serviceUrl": {{ (site.url ~ "/" ~ _service_lang ~ "/pages/contact/") | dump | safe }},
-    "availableLanguage": ["English", "Spanish"]
-  }
+  "@graph": [
+    {% if sleep_therapy or therapy_name %}
+    {
+      "@type": "MedicalWebPage",
+      "@id": {{ _page_url | dump | safe }},
+      "url": {{ _page_url | dump | safe }},
+      "name": {{ _page_title | dump | safe }},
+      "description": {{ _page_desc | dump | safe }},
+      "inLanguage": {{ siteLang | dump | safe }},
+      "provider": { "@id": "{{ site.url }}/#practice" },
+      {% if therapy_name %}
+      "mainEntity": { "@id": "{{ _page_url }}#service" },
+      "about": { "@type": "MedicalTherapy", "name": {{ therapy_name | dump | safe }} }
+      {% else %}
+      "mainEntity": [
+        {% for anchor, treatment in siteText.sleep_treatments %}
+        { "@id": {{ (_page_url ~ "#" ~ anchor) | dump | safe }} }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ],
+      "about": [
+        {% for anchor, treatment in siteText.sleep_treatments %}
+        {
+          "@type": "MedicalCondition",
+          "name": {{ treatment.condition | dump | safe }},
+          "possibleTreatment": {
+            "@type": "MedicalTherapy",
+            "name": {{ treatment.name | dump | safe }},
+            "url": {{ (_page_url ~ "#" ~ anchor) | dump | safe }}
+          }
+        }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+      {% endif %}
+    },
+    {% endif %}
+    {% if sleep_therapy %}
+    {% for anchor, treatment in siteText.sleep_treatments %}
+    {{ service(treatment.name, treatment.description, _page_url, anchor) }}{% if not loop.last %},{% endif %}
+    {% endfor %}
+    {% else %}
+    {{ service(service_type, _page_desc, _page_url) }}
+    {% endif %}
+  ]
 }
 </script>
 {% endif %}

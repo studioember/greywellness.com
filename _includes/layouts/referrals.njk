@@ -16,7 +16,10 @@
   <section class="referral-clinical">
     <h2>{{ _r.clinician_heading }}</h2>
     <p><strong>{{ _r.clinician }}</strong></p>
-    <ul>{% for item in _r.eligibility %}<li>{{ item }}</li>{% endfor %}</ul>
+    <ul>
+      {% for item in _r.eligibility %}<li>{{ item }}</li>{% endfor %}
+      <li>{{ rates[_lang].paymentPolicy }} {{ _r.superbill }}</li>
+    </ul>
     <p class="referral-screen-links"><a href="{{ ('/' ~ _lang ~ '/pages/about/') | url }}">{{ _r.bio }}</a> · <a href="{{ ('/' ~ _lang ~ '/rates/') | url }}">{{ _r.rates }}</a></p>
   </section>
   <div class="referral-options">
@@ -24,8 +27,8 @@
       <h2>{{ _r.patient_heading }}</h2>
       <p class="referral-screen-only">{{ _r.patient }}</p>
       <p class="referral-print-only">{{ _r.patient_print }}</p>
-      <a href="tel:+12402038879" class="referral-call">{{ _r.call }}</a>
-      <p><a href="mailto:contact@greywellness.com">contact@greywellness.com</a></p>
+      <a href="tel:{{ site.telephone }}" class="referral-call">{{ _r.call }}</a>
+      <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
     </section>
     <section class="referral-card">
       <h2>{{ _r.provider_heading }}</h2>

@@ -1,0 +1,26 @@
+{% if page.url == localeHome ~ 'pages/about/' %}
+{% from 'macros/practice.njk' import therapist with context %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "{{ _page_url }}",
+  "url": "{{ _page_url }}",
+  "name": {{ _page_title | dump | safe }},
+  "description": {{ _page_desc | dump | safe }},
+  "inLanguage": "{{ siteLang }}",
+  "mainEntity": {{ therapist(true) }}
+}
+</script>
+{% elif page.url == localeHome ~ 'pages/contact/' or page.url == localeHome ~ 'for-providers/' %}
+{% from 'macros/practice.njk' import contactPoint with context %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalOrganization",
+  "@id": "{{ site.url }}/#practice",
+  "name": {{ site.name | dump | safe }},
+  "contactPoint": {{ contactPoint('referrals' if page.url == localeHome ~ 'for-providers/' else 'consultation') }}
+}
+</script>
+{% endif %}

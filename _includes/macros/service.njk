@@ -1,0 +1,23 @@
+{% macro service(name, summary, url, anchor="") %}
+{
+  "@type": "Service",
+  "@id": {{ (url ~ "#" ~ (anchor or "service")) | dump | safe }},
+  "name": {{ name | dump | safe }},
+  "serviceType": {{ name | dump | safe }},
+  "url": {{ (url ~ "#" ~ anchor if anchor else url) | dump | safe }},
+  "description": {{ summary | dump | safe }},
+  "provider": {
+    "@type": "MedicalOrganization",
+    "@id": {{ (site.url ~ "/#practice") | dump | safe }},
+    "founder": { "@type": "Person", "@id": "{{ site.url }}/#monica-grey", "name": "Mónica Grey", "url": "{{ site.url }}{{ localeHome }}pages/about/" },
+    "name": {{ site.name | dump | safe }},
+    "url": {{ site.url | dump | safe }}
+  },
+  "areaServed": {{ site.areasServed | dump | safe }},
+  "availableChannel": {
+    "@type": "ServiceChannel",
+    "serviceUrl": {{ (site.url ~ "/" ~ siteLang ~ "/pages/contact/") | dump | safe }},
+    "availableLanguage": {{ site.languages | dump | safe }}
+  }
+}
+{% endmacro %}

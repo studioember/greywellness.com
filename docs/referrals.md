@@ -2,7 +2,7 @@
 
 ## Approved design and implementation plan
 
-A separate PR from updated origin/main. Bilingual /en/for-providers/ and /es/for-providers/ pages use the existing site styling and a one-page print-friendly referral guide. Lead with adult CBT-I, anxiety, and trauma care in Maryland, Virginia, and Washington, DC. Insurance is Maryland-only; Virginia and DC are self-pay, as confirmed by the owner.
+A separate PR from updated origin/main. Bilingual /en/for-providers/ and /es/for-providers/ pages use the existing site styling and a one-page print-friendly referral guide. Lead with adult CBT-I, anxiety, and trauma care in Maryland, Virginia, Florida, and Washington, DC. Use the informed consent wording in `_data/rates.json` for participation in select Maryland insurance plans and private pay in Virginia, Washington, DC, and Florida.
 
 Use phone-first referral instructions and a fax placeholder, per the owner's request. Do not direct providers to send records to an unverified workflow. Patient self-referral is by phone. The existing portal is for established clients, not assumed to accept new patients or provider referrals.
 

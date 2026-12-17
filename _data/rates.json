@@ -1,0 +1,29 @@
+{
+  "currency": "USD",
+  "en": {
+    "paymentPolicy": "Grey Wellness participates with select insurance plans in Maryland. Please contact the practice to confirm current participation and active coverage. Verification of benefits does not guarantee payment. Services in Virginia, Washington, DC, and Florida are private pay.",
+    "consultation": "Free consultation",
+    "evaluation": "New client evaluation",
+    "individual": "Individual psychotherapy",
+    "group": "Group therapy",
+    "perSession": "Per session",
+    "rate": "Rate"
+  },
+  "es": {
+    "paymentPolicy": "Grey Wellness participa en algunos planes de seguro médico en Maryland. Comunícate con Grey Wellness para confirmar que seguimos participando en tu plan y que tu cobertura está activa. La verificación de beneficios no garantiza el pago. Los servicios en Virginia, Washington, DC y Florida son de pago particular.",
+    "consultation": "Consulta gratuita",
+    "evaluation": "Evaluación inicial",
+    "individual": "Psicoterapia individual",
+    "group": "Terapia de grupo",
+    "perSession": "Por sesión",
+    "rate": "Tarifa"
+  },
+  "sessions": [
+    { "type": "consultation", "minutes": 15, "price": 0 },
+    { "type": "evaluation", "minutes": 90, "price": 230 },
+    { "type": "individual", "minutes": 60, "price": 190 },
+    { "type": "individual", "minutes": 45, "price": 160 },
+    { "type": "individual", "minutes": 30, "price": 120 },
+    { "type": "group", "price": 75 }
+  ]
+}

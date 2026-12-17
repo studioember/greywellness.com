@@ -1,56 +1,15 @@
 ---
-title: Terapia para el Insomnio
+title: "Tratamiento del insomnio y las pesadillas"
 title_hidden: true
-meta_title: "TCC-I en Virginia, Maryland, Washington, DC y Florida | Grey Wellness"
-description: "TCC-I virtual para el insomnio en Maryland, Virginia, Washington, DC y Florida con Mónica Grey. Terapia del sueño para personas adultas, en español e inglés."
+meta_title: "Terapia para insomnio y pesadillas (TCC-I y CBT-N) | Grey Wellness"
+description: "TCC-I para el insomnio y CBT-N para las pesadillas recurrentes. Terapia virtual para adultos en español e inglés en Maryland, Virginia, Washington, DC y Florida."
 date: "git Last Modified"
 date_hidden: true
 layout: layouts/base.njk
 hidden_from_nav: true
 no_prose: true
-service_type: "Terapia Cognitivo-Conductual para el Insomnio (TCC-I)"
+sleep_therapy: true
 ---
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "MedicalWebPage",
-      "@id": "{{ site.url }}{{ page.url }}",
-      "url": "{{ site.url }}{{ page.url }}",
-      "name": "Terapia para el Insomnio y TCC-I en Virginia, Maryland, Washington, DC y Florida | Grey Wellness",
-      "description": "TCC-I virtual para personas adultas en todo Maryland, Virginia, Washington, DC y Florida, en español e inglés.",
-      "inLanguage": "es",
-      "about": [
-        {
-          "@type": "MedicalCondition",
-          "name": "Insomnio Crónico",
-          "code": {
-            "@type": "MedicalCode",
-            "code": "F51.01",
-            "codingSystem": "ICD-10"
-          },
-          "possibleTreatment": {
-            "@type": "MedicalTherapy",
-            "name": "Terapia Cognitivo Conductual para el Insomnio (TCC-I)",
-            "recognizingAuthority": {
-              "@type": "Organization",
-              "name": "American Academy of Sleep Medicine"
-            }
-          }
-        }
-      ],
-      "provider": {
-        "@type": "MedicalOrganization",
-        "name": "Grey Wellness",
-        "url": "{{ site.url }}",
-        "telephone": "+1-240-203-8879"
-      }
-    }
-  ]
-}
-</script>
 
 <div class="not-prose care-page">
 
@@ -114,14 +73,14 @@ service_type: "Terapia Cognitivo-Conductual para el Insomnio (TCC-I)"
   <section id="que-es-tcci" class="care-section">
     <h2 class="text-2xl md:text-3xl font-bold text-foreground mb-6">Cómo podemos ayudarte</h2>
     <div class="grid grid-cols-1 gap-5 md:grid-cols-2">
-      <article class="rounded-xl bg-card border border-border px-6 py-5">
+      <article id="cbt-i" class="rounded-xl bg-card border border-border px-6 py-5">
         <p class="text-sm font-semibold text-primary mb-2">Insomnio y COMISA</p>
-        <h3 class="text-xl font-bold text-foreground mb-3">Terapia cognitivo-conductual para el insomnio (TCC-I)</h3>
+        <h3 class="text-xl font-bold text-foreground mb-3">{{ i18n[lang].sleep_treatments['cbt-i'].name }}</h3>
         <p class="text-muted leading-relaxed">La TCC-I te ayuda a reconocer los pensamientos y hábitos que mantienen el insomnio y a practicar cambios que favorecen el sueño. Si también tienes apnea obstructiva del sueño (COMISA), podemos trabajar el insomnio en paralelo con la atención que recibes para la apnea. Quizá empieces a notar cambios en las primeras semanas. El ritmo varía de una persona a otra.</p>
       </article>
-      <article class="rounded-xl bg-card border border-border px-6 py-5">
+      <article id="cbt-n" class="rounded-xl bg-card border border-border px-6 py-5">
         <p class="text-sm font-semibold text-primary mb-2">Pesadillas recurrentes</p>
-        <h3 class="text-xl font-bold text-foreground mb-3">Terapia cognitivo-conductual para las pesadillas (CBT-N)</h3>
+        <h3 class="text-xl font-bold text-foreground mb-3">{{ i18n[lang].sleep_treatments['cbt-n'].name }}</h3>
         <p class="text-muted leading-relaxed">En la terapia para las pesadillas, exploramos qué pudo haberlas iniciado y qué puede estar haciendo que se repitan. Practicamos otras formas de responder a ellas, con el objetivo de que sean menos frecuentes o te causen menos angustia.</p>
         <p class="text-muted leading-relaxed mt-3">Si tus pesadillas están relacionadas con un trauma, Grey Wellness también ofrece <a class="underline" href="{{ '/es/pages/trauma/' | url }}">terapia para el trauma</a>.</p>
       </article>

@@ -19,9 +19,9 @@
     <section>
       <h2>{{ siteText.footer_contact_label }}</h2>
       <a class="footer-icon-link" href="{{ (localeHome ~ 'pages/contact/') | url }}">{{ siteText.footer_send_message }} {{ linkArrow() }}</a>
-      <a href="tel:+12402038879">240-203-8879</a>
+      <a href="tel:{{ site.telephone }}">240-203-8879</a>
       <a href="{{ (localeHome ~ 'for-providers/') | url }}">Fax: 240-627-2513</a>
-      <a href="mailto:contact@greywellness.com">contact@greywellness.com</a>
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
       <a class="footer-icon-link" href="https://monicagrey.clientsecure.me/sign-in">{{ siteText.nav_client_portal }} {{ linkArrow(true) }}</a>
     </section>
     <section>

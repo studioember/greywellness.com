@@ -3,7 +3,8 @@ title: "Session Rates"
 title_hidden: false
 description_hidden: true
 meta_title: "Therapy Rates in Maryland, Virginia, Washington, DC & Florida | Grey Wellness"
-description: "Session rates for bilingual virtual therapy in Maryland, Virginia, Washington, DC, and Florida. View evaluation, individual and group therapy fees, and reduced-fee options."
+eleventyComputed:
+  description: "Virtual therapy fees. {{ rates[lang].paymentPolicy }}"
 date: "git Last Modified"
 date_hidden: true
 permalink: /en/rates/
@@ -15,17 +16,7 @@ templateEngineOverride: njk,md
 
 ## Session fees
 
-<div class="not-prose rate-list text-foreground my-6">
-<p class="text-right text-sm text-muted mb-2">Rate</p>
-<dl>
-<div class="flex items-center justify-between gap-6 border-b border-border py-5"><dt class="font-medium"><a href="#contact-form" class="text-primary underline">Free consultation</a><span class="block mt-1 text-sm font-normal text-muted">15 min</span></dt><dd class="shrink-0 text-xl font-semibold">$0</dd></div>
-<div class="flex items-center justify-between gap-6 border-b border-border py-5"><dt class="font-medium">New client evaluation<span class="block mt-1 text-sm font-normal text-muted">90 min</span></dt><dd class="shrink-0 text-xl font-semibold">$230</dd></div>
-<div class="flex items-center justify-between gap-6 border-b border-border py-5"><dt class="font-medium">Individual psychotherapy<span class="block mt-1 text-sm font-normal text-muted">60 min</span></dt><dd class="shrink-0 text-xl font-semibold">$190</dd></div>
-<div class="flex items-center justify-between gap-6 border-b border-border py-5"><dt class="font-medium">Individual psychotherapy<span class="block mt-1 text-sm font-normal text-muted">45 min</span></dt><dd class="shrink-0 text-xl font-semibold">$160</dd></div>
-<div class="flex items-center justify-between gap-6 border-b border-border py-5"><dt class="font-medium">Individual psychotherapy<span class="block mt-1 text-sm font-normal text-muted">30 min</span></dt><dd class="shrink-0 text-xl font-semibold">$120</dd></div>
-<div class="flex items-center justify-between gap-6 border-b border-border py-5"><dt class="font-medium"><a href="/en/pages/groups/" class="text-primary underline">Group therapy</a><span class="block mt-1 text-sm font-normal text-muted">Per session</span></dt><dd class="shrink-0 text-xl font-semibold">$75</dd></div>
-</dl>
-</div>
+{% include 'components/session-rates.njk' %}
 
 ## Reduced-fee options
 

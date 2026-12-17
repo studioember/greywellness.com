@@ -8,11 +8,8 @@
         "title": "Insurance & Coverage",
         "questions": [
           {
-            "question": "Do you accept insurance in Maryland, Virginia, or Washington, DC?",
-            "paragraphs": [
-              "We accept Carelon Behavioral Health, CareFirst BlueCross BlueShield, Oscar (Optum), United Healthcare (Optum), Oxford (Optum), Cigna, and Aetna for Maryland clients only. Contact us to confirm whether your specific plan is accepted.",
-              "Virginia and Washington, DC sessions are self-pay (private pay). We do not accept or bill insurance for sessions in Virginia or Washington, DC."
-            ],
+            "question": "Do you accept insurance in Maryland, Virginia, Florida, or Washington, DC?",
+            "paymentPolicy": true,
             "resources": [
               {
                 "path": "/rates/",
@@ -44,7 +41,7 @@
           {
             "question": "What treatment approaches do you use?",
             "paragraphs": [
-              "We offer Cognitive Behavioral Therapy for Insomnia (CBT-I), Cognitive Behavioral Therapy (CBT), trauma-informed care including Cognitive Processing Therapy (CPT), mindfulness-based approaches, and feminist therapy. We choose approaches together based on your concerns, goals, and circumstances."
+              "We offer cognitive behavioral therapy (CBT), including CBT-I for insomnia and CBT-N for recurring nightmares. We also offer trauma-informed care including Cognitive Processing Therapy (CPT), mindfulness-based approaches, and feminist therapy. We choose approaches together based on your concerns, goals, and circumstances."
             ],
             "resources": [
               {
@@ -66,6 +63,18 @@
               {
                 "url": "https://aasm.org/new-guideline-supports-behavioral-psychological-treatments-for-insomnia/",
                 "label": "AASM guidance on CBT-I"
+              }
+            ]
+          },
+          {
+            "question": "Do you treat recurring nightmares?",
+            "paragraphs": [
+              "Yes. Grey Wellness offers Cognitive Behavioral Therapy for Nightmares (CBT-N) for adults in English and Spanish. We explore what may be keeping the nightmares going. One option is to imagine a less distressing version of the dream and practice it while you’re awake. If you also have insomnia, we can work on both."
+            ],
+            "resources": [
+              {
+                "path": "/pages/sleep/#cbt-n",
+                "label": "Learn about nightmare treatment"
               }
             ]
           }
@@ -118,11 +127,8 @@
         "title": "Seguros y cobertura",
         "questions": [
           {
-            "question": "¿Aceptan seguros en Maryland, Virginia o Washington, DC?",
-            "paragraphs": [
-              "Aceptamos Carelon Behavioral Health, CareFirst BlueCross BlueShield, Oscar (Optum), United Healthcare (Optum), Oxford (Optum), Cigna y Aetna únicamente para clientes en Maryland. Contáctanos para confirmar si aceptamos tu plan específico.",
-              "Las sesiones en Virginia y Washington, DC son de pago particular. No aceptamos ni facturamos seguros para las sesiones en Virginia o Washington, DC."
-            ],
+            "question": "¿Aceptan seguros en Maryland, Virginia, Florida o Washington, DC?",
+            "paymentPolicy": true,
             "resources": [
               {
                 "path": "/rates/",
@@ -154,7 +160,7 @@
           {
             "question": "¿Qué enfoques de tratamiento utilizan?",
             "paragraphs": [
-              "Ofrecemos Terapia Cognitivo-Conductual para el Insomnio (TCC-I), Terapia Cognitivo-Conductual (TCC), atención informada en trauma que incluye Terapia de Procesamiento Cognitivo (CPT), enfoques basados en mindfulness y terapia feminista. Elegimos los enfoques en conjunto según tus necesidades, metas y circunstancias."
+              "Ofrecemos terapia cognitivo-conductual (TCC), incluida la TCC-I para el insomnio y la CBT-N para las pesadillas recurrentes. También ofrecemos atención informada en trauma que incluye terapia de procesamiento cognitivo (CPT), enfoques basados en mindfulness y terapia feminista. Elegimos los enfoques en conjunto según tus necesidades, metas y circunstancias."
             ],
             "resources": [
               {
@@ -176,6 +182,18 @@
               {
                 "url": "https://aasm.org/new-guideline-supports-behavioral-psychological-treatments-for-insomnia/",
                 "label": "Guía de la AASM sobre TCC-I (en inglés)"
+              }
+            ]
+          },
+          {
+            "question": "¿Ofrecen tratamiento para las pesadillas recurrentes?",
+            "paragraphs": [
+              "Sí. En Grey Wellness ofrecemos terapia cognitivo-conductual para las pesadillas (CBT-N) a personas adultas en español e inglés. Exploramos qué puede hacer que las pesadillas se repitan. Una opción es imaginar una versión del sueño que te cause menos angustia y ensayarla durante el día. Si también tienes insomnio, podemos trabajar en ambas dificultades."
+            ],
+            "resources": [
+              {
+                "path": "/pages/sleep/#cbt-n",
+                "label": "Conoce el tratamiento para las pesadillas"
               }
             ]
           }

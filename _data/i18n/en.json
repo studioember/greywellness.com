@@ -84,11 +84,26 @@
   "home_cta_heading": "Something brought you here today.",
   "home_cta_subtitle": "Curiosity, exhaustion, courage, or maybe all three. Whatever it was, we're glad you're here. You don't have to have it all figured out to reach out.",
   "home_cta_schedule": "Email us for a free consultation",
+  "counseling_degree": "M.S. in Mental Health Counseling",
+  "counselor_certification": "National Certified Counselor",
+  "consultation_label": "Free 15-minute consultation",
   "home_schema_offer_catalog": "Therapy Services",
-  "home_schema_cbti_name": "Cognitive Behavioral Therapy for Insomnia (CBT-I)",
-  "home_schema_cbti_desc": "Gold-standard, evidence-based treatment to retrain your mind and body for deeper, more restorative sleep—often in 6–8 weeks.",
-  "home_schema_anxiety_name": "Anxiety & Stress Therapy",
-  "home_schema_anxiety_desc": "Therapy for adults whose anxiety, trauma, or stress is making sleep harder.",
+  "sleep_treatments": {
+    "cbt-i": {
+      "name": "Cognitive Behavioral Therapy for Insomnia (CBT-I)",
+      "condition": "Chronic insomnia",
+      "description": "CBT-I addresses thoughts and habits that can keep insomnia going."
+    },
+    "cbt-n": {
+      "name": "Cognitive Behavioral Therapy for Nightmares (CBT-N)",
+      "condition": "Recurring nightmares",
+      "description": "CBT-N aims to reduce how often nightmares occur or how distressing they feel."
+    }
+  },
+  "home_schema_anxiety_name": "Anxiety Therapy",
+  "home_schema_anxiety_desc": "Therapy for adults dealing with worry, anxiety or stress.",
+  "home_schema_trauma_name": "Trauma Therapy",
+  "home_schema_trauma_desc": "Trauma-informed therapy for adults exploring how past experiences affect daily life and sleep.",
   "home_schema_job_title": "Licensed Therapist",
   "service_availability": "Virtual therapy for adults throughout Maryland, Virginia, Washington, DC, and Florida, in English and Spanish.",
   "service_availability_link": "View session rates",
@@ -101,7 +116,7 @@
     "faq_questions": [
       {
         "question": "Can I use my insurance for therapy?",
-        "answer": "We accept some insurance plans for clients in Maryland. If you’re in Virginia or Washington, DC, sessions are self-pay. Get in touch if you’d like us to confirm whether we accept your plan."
+        "paymentPolicy": true
       },
       {
         "question": "Can I meet with my therapist from home?",
@@ -125,7 +140,7 @@
     "services_heading": "Sleep, culture,",
     "services_heading_em": "and mental health",
     "services_intro": "Everyone counts on you to organize, plan, and make things happen. By bedtime, it’s hard to set it all down long enough to fall asleep. The next day, you’re exhausted and anxious, and people may notice your short fuse before they notice how much you’re carrying. At Grey Wellness, we take your sleep seriously. We also make room to talk about how your culture and family shaped what you expect of yourself, how you care for others, and what it feels like to ask for help.",
-    "sleep": "When your mind won’t slow down or nightmares keep waking you, getting rest can feel out of reach. We help you work through recurring nightmares and change patterns that keep you awake. We also work with adults who have both insomnia and obstructive sleep apnea (COMISA).",
+    "sleep": "When your mind won’t slow down or nightmares keep waking you, getting rest can feel out of reach. We offer cognitive behavioral therapy for insomnia (CBT-I) and recurring nightmares (CBT-N). We also work with adults who have both insomnia and obstructive sleep apnea (COMISA).",
     "anxiety": "Everyone counts on you. Who do you count on? When you’re used to keeping things running, staying alert can feel safer than letting go. You might feel guilty after setting a boundary or feel a rush of panic at the thought of speaking up. In therapy, we can look at where those expectations come from, how they follow you into the night, and what would make them easier to live with.",
     "trauma": "You may have gotten good at putting on a brave face, even when you feel close to falling apart. What happened in the past can shape how you see yourself and how safe it feels to trust others or your own judgment. You might carry guilt about what happened, hesitate to talk about it, or see it again in nightmares when you close your eyes. At Grey Wellness, we go at your pace and help you have more say in what feels safe and right for you now.",
     "culture_heading": "Culture",

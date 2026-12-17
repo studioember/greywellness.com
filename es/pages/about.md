@@ -2,7 +2,7 @@
 title: Quién Soy
 title_hidden: true
 meta_title: "Quién Soy | Mónica Grey, MS, LCPC, NCC | Terapeuta TCC-I | Grey Wellness"
-description: "Conoce a Mónica Grey, terapeuta bilingüe de TCC-I, ansiedad y trauma para personas adultas en Maryland, Virginia, Washington, DC y Florida. Atención virtual en español e inglés."
+description: "Conoce a Mónica Grey, terapeuta bilingüe que trata el insomnio, las pesadillas recurrentes, la ansiedad y el trauma en Maryland, Virginia, Washington, DC y Florida."
 date: "git Last Modified"
 date_hidden: true
 layout: layouts/base.njk
@@ -20,7 +20,7 @@ templateEngineOverride: njk,md
       <h1 class="profile-heading mb-3">Mónica Grey</h1>
       <p class="profile-credentials">MS, LCPC, NCC</p>
       <p class="chapter-lead mt-5">Terapeuta. Viajera. Mamá gatuna.</p>
-      <p class="chapter-lead mt-4">Terapia virtual bilingüe en español e inglés para personas adultas que navegan el insomnio, el trauma, la ansiedad y la vida entre culturas en Virginia, Maryland, Washington, DC y Florida.</p>
+      <p class="chapter-lead mt-4">Terapia virtual bilingüe en español e inglés para personas adultas que viven entre culturas o enfrentan insomnio, pesadillas recurrentes, trauma o ansiedad en Virginia, Maryland, Washington, DC y Florida.</p>
       <a href="{{ '/es/pages/contact/' | url }}" class="mt-6 horizon-button">Reserva una Consulta Gratuita</a>
     </div>
     <picture class="profile-portrait">

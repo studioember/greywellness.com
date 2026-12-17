@@ -1,0 +1,52 @@
+{% set labels = rates[lang] %}
+{% macro duration(session) %}{{ (session.minutes ~ ' min') if session.minutes else labels.perSession }}{% endmacro %}
+{% macro rowId(session) %}{{ session.type }}{% if session.minutes %}-{{ session.minutes }}{% endif %}{% endmacro %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalOrganization",
+  "@id": "{{ site.url }}/#practice",
+  "name": {{ site.name | dump | safe }},
+  "description": {{ labels.paymentPolicy | dump | safe }},
+  "makesOffer": [
+    {% for session in rates.sessions -%}
+    {% set name = labels[session.type] ~ ' (' ~ duration(session) ~ ')' %}
+    {
+      "@type": "Offer",
+      "name": {{ name | dump | safe }},
+      "url": "{{ site.url }}{{ page.url }}#{{ rowId(session) }}",
+      "price": {{ session.price }},
+      "priceCurrency": "{{ rates.currency }}",
+      "itemOffered": {
+        "@type": "Service",
+        "name": {{ name | dump | safe }},
+        "serviceType": {{ labels[session.type] | dump | safe }},
+        "provider": { "@id": "{{ site.url }}/#practice" }
+      }
+    }{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ]
+}
+</script>
+
+<p>{{ labels.paymentPolicy }} <a href="{{ ('/' ~ lang ~ '/pages/faq/#insurance') | url }}">{{ 'Seguros y cobertura' if lang == 'es' else 'Insurance and coverage' }}</a></p>
+
+<div class="not-prose rate-list text-foreground my-6">
+<p class="text-right text-sm text-muted mb-2">{{ labels.rate }}</p>
+<dl>
+{% for session in rates.sessions -%}
+<div id="{{ rowId(session) }}" class="flex items-center justify-between gap-6 border-b border-border py-5">
+<dt class="font-medium">
+{% if session.type == 'consultation' -%}
+<a href="#contact-form" class="text-primary underline">{{ labels.consultation }}</a>
+{% elif session.type == 'group' -%}
+<a href="{{ ('/' ~ lang ~ '/pages/groups/') | url }}" class="text-primary underline">{{ labels.group }}</a>
+{% else -%}
+{{ labels[session.type] }}
+{% endif -%}
+<span class="block mt-1 text-sm font-normal text-muted">{{ duration(session) }}</span></dt>
+<dd class="shrink-0 text-xl font-semibold">${{ session.price }}</dd>
+</div>
+{% endfor -%}
+</dl>
+</div>

@@ -9,9 +9,9 @@
     "clinician": "Mónica Grey, MS, LCPC, NCC.",
     "eligibility": [
       "Adults seeking Cognitive Behavioral Therapy for Insomnia (CBT-I), Cognitive Behavioral Therapy for Nightmares (CBT-N), Cognitive Behavioral Therapy (CBT) for anxiety, or trauma-informed care, including Cognitive Processing Therapy (CPT) when appropriate.",
-      "Virtual sessions in English and Spanish. Patients must be physically located in Maryland, Virginia, Washington, DC, or Florida at the time of the session.",
-      "Grey Wellness is a private-pay practice. Mónica can provide a superbill on request."
+      "Virtual sessions in English and Spanish. Patients must be physically located in Maryland, Virginia, Washington, DC, or Florida at the time of the session."
     ],
+    "superbill": "A superbill is available on request.",
     "bio": "About Mónica",
     "rates": "View session rates",
     "patient_heading": "Patient-initiated contact",
@@ -58,9 +58,9 @@
     "clinician": "Mónica Grey, MS, LCPC, NCC.",
     "eligibility": [
       "Personas adultas que buscan terapia cognitivo-conductual para el insomnio (TCC-I), terapia cognitivo-conductual para las pesadillas (CBT-N), terapia cognitivo-conductual (TCC) para la ansiedad o atención informada en trauma, incluida la terapia de procesamiento cognitivo (TPC) cuando corresponda.",
-      "Sesiones virtuales en español e inglés. La persona debe encontrarse físicamente en Maryland, Virginia, Washington, DC o Florida al momento de la sesión.",
-      "Grey Wellness es una práctica de pago particular. Mónica puede proporcionar una factura detallada (superbill) a solicitud de la persona."
+      "Sesiones virtuales en español e inglés. La persona debe encontrarse físicamente en Maryland, Virginia, Washington, DC o Florida al momento de la sesión."
     ],
+    "superbill": "Se ofrece una factura detallada (superbill) a solicitud de la persona.",
     "bio": "Conozca a Mónica",
     "rates": "Ver tarifas de las sesiones",
     "patient_heading": "Contacto iniciado por la persona",

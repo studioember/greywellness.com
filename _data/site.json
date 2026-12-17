@@ -1,8 +1,10 @@
 {
   "name": "Grey Wellness",
   "url": "https://greywellness.com",
-  "description": "Bilingual virtual therapy for adults experiencing insomnia, anxiety, and trauma throughout Maryland, Virginia, Washington, DC, and Florida. Sessions in English and Spanish.",
+  "description": "Bilingual virtual therapy for adults experiencing insomnia, recurring nightmares, anxiety, and trauma throughout Maryland, Virginia, Washington, DC, and Florida. Sessions in English and Spanish.",
   "author": "Mónica Grey, MS, LCPC, NCC",
+  "telephone": "+12402038879",
+  "email": "contact@greywellness.com",
   "locale": "en_US",
   "languages": [
     "en",

@@ -84,11 +84,26 @@
   "home_cta_heading": "Algo te trajo aquí hoy.",
   "home_cta_subtitle": "Curiosidad, agotamiento, valentía, o quizás las tres cosas. Sea lo que sea, nos alegra que estés aquí. No tienes que tenerlo todo resuelto para comunicarte.",
   "home_cta_schedule": "Escríbenos para una consulta gratuita",
+  "counseling_degree": "Maestría en Consejería de Salud Mental",
+  "counselor_certification": "Consejera Certificada por la Junta Nacional",
+  "consultation_label": "Consulta gratuita de 15 minutos",
   "home_schema_offer_catalog": "Servicios de Terapia",
-  "home_schema_cbti_name": "Terapia Cognitivo-Conductual para el Insomnio (TCC-I)",
-  "home_schema_cbti_desc": "Tratamiento de referencia basado en evidencia para reentrena tu mente y cuerpo hacia un sueño más profundo y reparador, a menudo en 6–8 semanas.",
-  "home_schema_anxiety_name": "Terapia para la Ansiedad y el Estrés",
-  "home_schema_anxiety_desc": "Terapia para adultos cuya ansiedad, trauma o estrés dificulta el sueño.",
+  "sleep_treatments": {
+    "cbt-i": {
+      "name": "Terapia cognitivo-conductual para el insomnio (TCC-I)",
+      "condition": "Insomnio crónico",
+      "description": "La TCC-I aborda los pensamientos y hábitos que pueden mantener el insomnio."
+    },
+    "cbt-n": {
+      "name": "Terapia cognitivo-conductual para las pesadillas (CBT-N)",
+      "condition": "Pesadillas recurrentes",
+      "description": "El objetivo de la CBT-N es reducir la frecuencia de las pesadillas o la angustia que causan."
+    }
+  },
+  "home_schema_anxiety_name": "Terapia para la ansiedad",
+  "home_schema_anxiety_desc": "Terapia para personas adultas que viven con preocupación, ansiedad o estrés.",
+  "home_schema_trauma_name": "Terapia para el trauma",
+  "home_schema_trauma_desc": "Terapia informada en trauma para explorar cómo las experiencias pasadas afectan la vida diaria y el sueño.",
   "home_schema_job_title": "Terapeuta Licenciada",
   "service_availability": "Terapia virtual para personas adultas en todo Maryland, Virginia, Washington, DC y Florida, en español e inglés.",
   "service_availability_link": "Consulta las tarifas de las sesiones",
@@ -101,7 +116,7 @@
     "faq_questions": [
       {
         "question": "¿Puedo usar mi seguro para pagar la terapia?",
-        "answer": "Aceptamos algunos planes de seguro para personas en Maryland. Si estás en Virginia o Washington, DC, las sesiones son de pago particular. Contáctanos si quieres confirmar si aceptamos tu plan."
+        "paymentPolicy": true
       },
       {
         "question": "¿Puedo tener mis sesiones de terapia desde casa?",
@@ -125,7 +140,7 @@
     "services_heading": "Sueño, cultura",
     "services_heading_em": "y salud mental",
     "services_intro": "Todo el mundo cuenta contigo para organizar, planear y hacer que las cosas salgan adelante. Cuando llega la hora de acostarte, te cuesta dejar a un lado todo lo pendiente para poder dormir. Al día siguiente, sientes cansancio y ansiedad, y puede que los demás noten tu irritación antes de darse cuenta de cuánto llevas encima. En Grey Wellness nos tomamos en serio tu descanso. También hablamos de cómo tu cultura y tu familia han influido en lo que te exiges, en cómo cuidas a los demás y en lo que sientes al pedir ayuda.",
-    "sleep": "Cuando la mente sigue activa o las pesadillas interrumpen tu sueño, descansar puede parecer difícil. Te ayudamos a trabajar con las pesadillas recurrentes y a cambiar los patrones que interfieren con tu descanso. También atendemos a personas adultas con insomnio y apnea obstructiva del sueño (COMISA).",
+    "sleep": "Cuando la mente sigue activa o las pesadillas interrumpen tu sueño, descansar puede parecer difícil. Ofrecemos terapia cognitivo-conductual para el insomnio (TCC-I) y las pesadillas recurrentes (CBT-N). También atendemos a personas adultas con insomnio y apnea obstructiva del sueño (COMISA).",
     "anxiety": "Todo el mundo cuenta contigo. ¿Con quién cuentas tú? Cuando sueles encargarte de que todo funcione, mantenerte en alerta puede darte más seguridad que bajar la guardia. Quizá sientes culpa después de poner un límite, o te invade el pánico al pensar en decir lo que piensas. En terapia podemos explorar de dónde vienen esas expectativas, cómo te acompañan hasta la noche y qué te ayudaría a manejarlas.",
     "trauma": "Quizá te has acostumbrado a mostrar que puedes con todo, incluso cuando por dentro sientes que estás a punto de desmoronarte. Lo que pasó puede influir en cómo te ves y en cuánto te cuesta confiar en otras personas o en tu propio criterio. Tal vez sientes culpa por lo ocurrido, te cuesta hablar de ello o vuelve en forma de pesadillas al cerrar los ojos. En Grey Wellness vamos a tu ritmo y te acompañamos para que puedas decidir qué te da seguridad y qué necesitas ahora.",
     "culture_heading": "Cultura",

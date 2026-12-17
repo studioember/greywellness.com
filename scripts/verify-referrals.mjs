@@ -28,7 +28,7 @@ for (const lang of ['en', 'es']) {
   assert.match(html, /href="https:\/\/greywellness\.com">https:\/\/greywellness\.com<\/a>/);
   assert.match(html, /assets\/css\/referrals\.css/);
   assert.match(html, /hosting|alojamiento/);
-  assert.match(html, /private-pay|pago particular/);
+  assert.match(html, /private pay|pago particular/);
   assert.match(html, /No referral fees|No hay pagos por referidos/);
   const home = await readFile(`${root}/${lang}/index.html`, 'utf8');
   assert.match(home, new RegExp(`href="/${lang}/for-providers/"`), 'Discoverable from footer');
