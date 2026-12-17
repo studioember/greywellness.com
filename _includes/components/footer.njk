@@ -30,7 +30,7 @@
       <a href="{{ (localeHome ~ '#specialties') | url }}">{{ siteText.footer_services }}</a>
       <a href="{{ (localeHome ~ 'locations/') | url }}">{{ siteText.nav_locations }}</a>
       <a href="{{ (localeHome ~ 'pages/faq/') | url }}">{{ siteText.nav_faq }}</a>
-      <a href="{{ (localeHome ~ 'for-providers/') | url }}">{{ 'Para profesionales' if siteLang == 'es' else 'For Providers' }}</a>
+      <a href="{{ (localeHome ~ 'for-providers/') | url }}">{{ referrals[siteLang].nav }}</a>
     </section>
     <section>
       <h2>{{ 'Recursos' if siteLang == 'es' else 'Resources' }}</h2>

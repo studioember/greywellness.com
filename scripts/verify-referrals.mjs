@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 const root = 'output/site';
+const locations = JSON.parse(await readFile('_data/locations.json', 'utf8'));
 for (const lang of ['en', 'es']) {
   const html = await readFile(`${root}/${lang}/for-providers/index.html`, 'utf8');
   assert.doesNotMatch(html, /googletagmanager|google-analytics|gtag\(|dataLayer|facebook\.net|verified-seal\.js|fonts\.googleapis|fonts\.gstatic/i, `${lang}: no tracking or remote font resources`);
@@ -30,7 +31,23 @@ for (const lang of ['en', 'es']) {
   assert.match(html, /hosting|alojamiento/);
   assert.match(html, /private pay|pago particular/);
   assert.match(html, /No referral fees|No hay pagos por referidos/);
+  const guide = `/${lang}/for-providers/`;
+  assert.ok(html.includes(`href="${guide}" aria-current="page"`), 'Current guide marked in menu');
+  assert.match(html, /Primary care|Atención primaria/);
+  assert.match(html, /Sleep medicine|Medicina del sueño/);
+  assert.match(html, /Psychiatry and psychotherapy|Psiquiatría y psicoterapia/);
+  const routes = ['pages/sleep', 'pages/trauma', 'pages/anxiety', ...locations.map(area => 'locations/' + area.slug)];
+  for (const route of routes) {
+    const page = await readFile(`${root}/${lang}/${route}/index.html`, 'utf8');
+    const main = page.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
+    const link = main?.indexOf(`href="${guide}"`);
+    assert.ok(link >= 0 && link < main.indexOf('id="contact-form"'), `Missing referral link before patient form on ${lang}/${route}`);
+  }
+  for (const file of ['llms.txt', 'llms-full.txt']) {
+    assert.ok((await readFile(`${root}/${file}`, 'utf8')).includes('https://greywellness.com' + guide), file);
+  }
   const home = await readFile(`${root}/${lang}/index.html`, 'utf8');
+  assert.ok(home.match(/<nav\b[\s\S]*?<\/nav>/)?.[0].includes(`href="${guide}"`), 'Guide in main menu');
   assert.match(home, new RegExp(`href="/${lang}/for-providers/"`), 'Discoverable from footer');
   assert.match(home, new RegExp(`href="/${lang}/for-providers/"[^>]*>Fax: 240-627-2513</a>`), 'Footer fax links to the matching referral page');
   assert.match(await readFile(`${root}/sitemap.xml`, 'utf8'), new RegExp(`https://greywellness.com/${lang}/for-providers/`));

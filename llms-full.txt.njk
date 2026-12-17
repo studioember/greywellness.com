@@ -12,6 +12,7 @@ Grey Wellness provides virtual therapy for adults physically located in Maryland
 - Practice overview: {{ site.url }}/llms.txt
 - Therapist biography: {{ site.url }}/en/pages/about/
 {% for language in site.languages -%}
+- {{ referrals[language].guide }}: {{ site.url }}/{{ language }}/for-providers/
 {% for anchor, treatment in i18n[language].sleep_treatments -%}
 - {{ treatment.name }}: {{ site.url }}/{{ language }}/pages/sleep/#{{ anchor }}
 {% endfor -%}

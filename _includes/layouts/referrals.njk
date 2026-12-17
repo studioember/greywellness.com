@@ -9,10 +9,17 @@
     <p class="referral-intro referral-screen-only">{{ _r.intro }}</p>
     <div class="referral-print-controls">
       <a class="referral-button" href="{{ _r.form_path | url }}" download>{{ _r.form_download }}</a>
-      <p>{{ _r.form_help }}</p>
+      <p>{{ _r.form_help }} <a href="tel:{{ site.telephone }}">{{ _r.call }}</a></p>
     </div>
     <p class="referral-print-url">{{ site.url }}/{{ _lang }}/for-providers/</p>
   </header>
+  <section class="referral-screen-only referral-clinical">
+    <h2>{{ _r.examples_heading }}</h2>
+    {% for example in _r.examples %}
+    <h3>{{ example.specialty }}</h3>
+    <p>{{ example.text }}</p>
+    {% endfor %}
+  </section>
   <section class="referral-clinical">
     <h2>{{ _r.clinician_heading }}</h2>
     <p><strong>{{ _r.clinician }}</strong></p>
