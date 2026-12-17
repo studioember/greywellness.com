@@ -10,6 +10,28 @@
 
 Run `yarn build` to verify the generated profiles, contacts, fees, treatment links, and breadcrumbs along with the existing sitemap and form checks.
 
+## Service area guides
+
+The English and Spanish directories at `/en/locations/` and `/es/locations/` use `_data/locations.json`. Each community has one guide per language, including a distinct question, an explanation, an outside resource and a way to request a consultation directly. The place in `spatialCoverage` describes the page. The service retains the practice’s full virtual coverage. Never add a street address or local business listing for a virtual service area.
+
+### How the first communities were selected
+
+Using the [2020–2024 Census ACS five-year files](https://www.census.gov/programs-surveys/acs/data/summary-file.2024.html), join population (B01003) and median household income (B19013) by GEO_ID for Census places (summary level 160). Within each state, take the three highest estimates among places with at least 15,000 residents. This editorial cutoff balances reach and income. The estimates have sampling error and cannot measure search demand or an individual's ability to pay.
+
+| State | Selected places and estimated median household income in 2024 dollars |
+| --- | --- |
+| Maryland | Potomac $236,675, Bethesda $192,237, North Potomac $186,514 |
+| Virginia | Great Falls, McLean and Wolf Trap all at the $250,000+ reporting ceiling |
+| Florida | Pinecrest $206,417, Parkland $198,669, Lake Butler (Orange County) $182,500 |
+
+Travilah, Maryland also reaches the reporting ceiling but has fewer than 15,000 residents. Germantown addresses the specific sleep therapy search that prompted the review. Washington, DC has one citywide page covering cross-border visits, including a Northwest DC example.
+
+### When to expand
+
+After deployment, inspect both languages of a sample of guides in Search Console. Check indexing and Google's chosen canonical. Compare non-brand queries, impressions and clicks for the directories, guides and original treatment pages over comparable periods. Check whether new queries bring additional visits or simply shift clicks between pages.
+
+Expand only if local questions warrant a separate, useful answer. Review resource links and both translations. Keep overlapping topics on the same page and avoid city-by-service combinations or pages that differ only in a place name. See [Google's doorway abuse guidance](https://developers.google.com/search/docs/essentials/spam-policies#doorway-abuse). The build checks for repeated copy, but editorial review is still necessary.
+
 ## Earlier review
 
 Reviewed October 30, 2026. This is a source and generated-output audit, not a measurement of search rankings or AI citations.
@@ -27,7 +49,7 @@ Reviewed October 30, 2026. This is a source and generated-output audit, not a me
 
 ## Verification
 
-`yarn test:seo` checks 56 generated content pages (55 indexable): canonical URLs, nonempty titles/descriptions, one H1, Open Graph URLs/images, parseable JSON-LD, DC in all service-area schemas, local navigation/image targets, unique and reciprocal language links, exact sitemap coverage, sitemap/head alternate agreement, known translated route pairs, robots sitemap reference, and AI context links. Run after a clean production build to avoid testing obsolete generated files.
+`yarn test:seo` checks generated content pages for canonical URLs, nonempty titles/descriptions, one H1, Open Graph URLs/images, parseable JSON-LD, DC in all service-area schemas, local navigation/image targets, unique and reciprocal language links, exact sitemap coverage, sitemap/head alternate agreement, known translated route pairs, robots sitemap reference, and AI context links. It also verifies blog links, directory coverage, service area content, consultation forms and payment wording. Run after a clean production build to avoid testing obsolete generated files.
 
 The existing `yarn test:forms` can also run with `FORMS_STRICT=1` to verify live Google Form schemas without submitting data. The deployment workflow already builds Eleventy and runs the build checks before upload.
 

@@ -4,7 +4,7 @@
 {
   "@context": "https://schema.org",
   "@graph": [
-    {% if sleep_therapy or therapy_name %}
+    {% if sleep_therapy or therapy_name or area %}
     {
       "@type": "MedicalWebPage",
       "@id": {{ _page_url | dump | safe }},
@@ -13,7 +13,10 @@
       "description": {{ _page_desc | dump | safe }},
       "inLanguage": {{ siteLang | dump | safe }},
       "provider": { "@id": "{{ site.url }}/#practice" },
-      {% if therapy_name %}
+      {% if area %}
+      "mainEntity": { "@id": "{{ _page_url }}#service" },
+      "spatialCoverage": { "@type": "Place", "name": {{ area.name | dump | safe }} }
+      {% elif therapy_name %}
       "mainEntity": { "@id": "{{ _page_url }}#service" },
       "about": { "@type": "MedicalTherapy", "name": {{ therapy_name | dump | safe }} }
       {% else %}

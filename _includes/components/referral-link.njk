@@ -1,0 +1,5 @@
+{% set guide = referrals[lang] %}
+<aside class="flex flex-wrap items-center justify-between gap-4 border-y border-border py-5">
+  <p class="font-semibold">{{ guide.audience }}</p>
+  <a class="font-semibold text-primary underline underline-offset-4" href="{{ ('/' ~ lang ~ '/for-providers/') | url }}">{{ guide.treatment_links[page.fileSlug] or guide.guide }} <span aria-hidden="true">→</span></a>
+</aside>

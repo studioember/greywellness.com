@@ -6,6 +6,7 @@
 
 {% block footer %}
 <footer class="landing-footer">
+  <p><a href="{{ (localeHome ~ 'for-providers/') | url }}">{{ referrals[siteLang].guide }}</a></p>
   <p>© Grey Wellness LLC. {{ siteText.footer_rights }}</p>
   {% if siteLang == 'es' %}
   <p>Si estás en crisis o tienes una emergencia psiquiátrica, llama o envía un mensaje de texto al <a href="tel:988">988</a> o acude a la sala de emergencias más cercana.</p>

@@ -36,23 +36,7 @@ No hay presión para tomar una decisión en la llamada. Genuinamente te animo a 
   </p>
 
 <div id="contact-form" class="not-prose {{ consultationLayout.panel }}">
-{% from 'macros/google-form.njk' import googleForm %}
-{% set contactFields = [
-  { label: "Nombre", placeholder: "Su nombre completo", type: "text", entry: "entry.1227396429", required: true },
-  { label: "Teléfono", placeholder: "(555) 555-5555", type: "tel", entry: "entry.1797015219", required: true },
-  { label: "Correo electrónico", placeholder: "usted@ejemplo.com", type: "email", entry: "entry.530090678", required: true },
-  { label: "Mejor hora para contactarle", placeholder: "ej. mañanas entre semana", type: "text", entry: "entry.653282957", required: false },
-  { label: "Idioma preferido", placeholder: "Seleccione uno", type: "select", entry: "entry.1926704313", required: false, default: "Español", options: [{ value: "Español", label: "Español" }, { value: "English", label: "English" }] },
-  { label: "¿Cómo se enteró de nosotros?", placeholder: "Seleccione uno", type: "select", entry: "entry.384378261", required: false, options: [{ value: "Google search/Busqueda de Google", label: "Búsqueda de Google" }, { value: "Ad/Aviso publicitario", label: "Anuncio" }, { value: "Instagram", label: "Instagram" }, { value: "Facebook", label: "Facebook" }, { value: "Friend / Amigx", label: "Amigx" }, { value: "Doc Referral / Referido", label: "Referido por un doctor" }, { value: "Other", label: "Otro" }] }
-] %}
-{{ googleForm(
-  formResponseId="1FAIpQLSch3XOLgnmjGqzqAhU-N6z-JEa6gAB-QYBP7JQFpcoTLmAi7g",
-  fields=contactFields,
-  uid="contact-es",
-  submitLabel="Enviar Mensaje",
-  successTitle="¡Mensaje enviado!",
-  successBody="Gracias por escribir. Me pondré en contacto contigo en 1–2 días hábiles."
-) }}
+{% include 'components/consultation-form-es.njk' %}
 </div>
 </div>
 </div>

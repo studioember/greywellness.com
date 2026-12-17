@@ -5,6 +5,8 @@
   {% if category and page.url.startsWith(localeHome ~ 'blog/posts/') %}
     {% set _ = trail.push([category, localeHome ~ 'blog/category/' ~ (category | slugify) ~ '/']) %}
   {% endif %}
+{% elif page.url.startsWith(localeHome ~ 'locations/') and page.url != localeHome ~ 'locations/' %}
+  {% set _ = trail.push([siteText.nav_locations, localeHome ~ 'locations/']) %}
 {% elif page.url.startsWith(localeHome ~ 'free-tools/') and page.url != localeHome ~ 'free-tools/' %}
   {% set _ = trail.push([siteText.nav_tools, localeHome ~ 'free-tools/']) %}
 {% elif page.url.startsWith(localeHome ~ 'pages/groups/') and page.url != localeHome ~ 'pages/groups/' %}

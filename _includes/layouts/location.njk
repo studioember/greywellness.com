@@ -1,0 +1,77 @@
+{% extends 'layouts/base.njk' %}
+{% block content %}
+{% set es = siteLang == 'es' %}
+{% set copy = area[siteLang] %}
+{% set fees = rates[siteLang] %}
+<div class="care-page">
+  <header class="chapter-hero horizon-hero has-photo hero-{{ area.topic }}">
+    <img src="{{ ('/assets/img/services/' ~ area.topic ~ '.jpg') | url }}" alt="" fetchpriority="high">
+    <div class="relative max-w-2xl">
+      <div class="chapter-meta">
+        <a class="chapter-kicker" href="{{ (localeHome ~ 'locations/') | url }}">← {{ siteText.nav_locations }}</a>
+        <span class="chapter-label">{{ 'Solo en línea · Español e inglés' if es else 'Virtual only · English & Spanish' }}</span>
+      </div>
+      <h1 class="mb-6">{{ title }}</h1>
+      <p class="chapter-lead mb-8">{{ copy.lead }}</p>
+      <div class="hero-actions">
+        <a class="horizon-button" href="#contact-form">{{ 'Solicita una consulta gratuita' if es else 'Request a free consultation' }}</a>
+        <a class="horizon-link" href="tel:{{ site.telephone }}">240-203-8879</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="care-section grid gap-10 md:grid-cols-2">
+    <div>
+      <h2 class="text-2xl md:text-3xl mb-4">{{ copy.question }}</h2>
+      <p class="leading-relaxed">{{ copy.answer }}</p>
+    </div>
+    <aside class="dawn-callout">
+      <h2 class="text-2xl md:text-3xl mb-4">{{ copy.resource }}</h2>
+      <p class="mb-4 leading-relaxed">{{ copy.local }}</p>
+      <a class="font-semibold text-primary underline underline-offset-4" href="{{ area.url }}" rel="noreferrer">{{ area.source }} ↗</a>
+    </aside>
+  </section>
+
+  <section class="grid gap-10 md:grid-cols-2 mb-12">
+    <div class="prose reading-copy">
+      <h2>{{ 'Opciones de terapia' if es else 'Therapy options' }}</h2>
+      <p><a href="{{ (localeHome ~ 'pages/about/') | url }}">{{ site.author }}</a>
+        {% if es %}ofrece terapia individual por video para personas adultas. Durante cada sesión debes estar en Maryland, Virginia, Washington, DC o Florida.
+        {% else %}offers individual therapy for adults by video. You must be in Maryland, Virginia, Washington, DC, or Florida during each session.{% endif %}</p>
+      <ul>
+        <li><a href="{{ (localeHome ~ 'pages/sleep/#cbt-i') | url }}">{{ 'TCC-I para el insomnio' if es else 'CBT-I for insomnia' }}</a></li>
+        <li><a href="{{ (localeHome ~ 'pages/sleep/#cbt-n') | url }}">{{ 'CBT-N para las pesadillas recurrentes' if es else 'CBT-N for recurring nightmares' }}</a></li>
+        <li><a href="{{ (localeHome ~ 'pages/trauma/') | url }}">{{ 'Terapia de procesamiento cognitivo para el trauma' if es else 'Cognitive processing therapy for trauma' }}</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="text-2xl md:text-3xl mb-4">{{ 'Tarifas y seguro médico' if es else 'Fees and insurance' }}</h2>
+      <dl class="mb-4">
+        {% for session in rates.sessions %}
+        {% if session.type == 'evaluation' or session.type == 'individual' %}
+        <div class="flex justify-between gap-4 border-b border-border py-3">
+          <dt>{{ fees[session.type] }} · {{ session.minutes }} min</dt>
+          <dd>${{ session.price }}</dd>
+        </div>
+        {% endif %}
+        {% endfor %}
+      </dl>
+      <p class="leading-relaxed mb-4">{{ fees.paymentPolicy }}</p>
+      <a class="font-semibold text-primary underline underline-offset-4" href="{{ (localeHome ~ 'rates/') | url }}">{{ siteText.service_availability_link }} →</a>
+    </div>
+  </section>
+
+  {% include 'components/referral-link.njk' %}
+
+  <section id="contact-form" class="mt-12 {{ consultationLayout.grid }}">
+    <div class="min-w-0">
+      <h2 class="text-2xl md:text-3xl mb-4">{{ 'Consulta gratuita de 15 minutos' if es else 'Free 15-minute consultation' }}</h2>
+      <p class="leading-relaxed">{{ copy.prompt }}</p>
+      <p class="mt-4 text-muted">{{ 'Para concertar la llamada, deja tus datos de contacto. Evita incluir información clínica. Te responderemos en 1–2 días hábiles.' if es else 'Leave your contact details to arrange a call. Please keep clinical details for the conversation. Expect a response within 1–2 business days.' }}</p>
+    </div>
+    <div class="{{ consultationLayout.panel }}">
+      {% include 'components/consultation-form-' ~ siteLang ~ '.njk' %}
+    </div>
+  </section>
+</div>
+{% endblock %}

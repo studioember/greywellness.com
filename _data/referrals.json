@@ -1,10 +1,24 @@
 {
   "en": {
+    "nav": "For Providers",
+    "audience": "For healthcare professionals",
+    "guide": "Patient referral guide and form",
+    "treatment_links": {
+      "sleep": "How to refer a patient for CBT-I or CBT-N",
+      "anxiety": "How to refer a patient for anxiety therapy",
+      "trauma": "How to refer a patient for trauma therapy"
+    },
     "eyebrow": "Grey Wellness · For healthcare professionals",
-    "intro": "Refer adults for bilingual virtual therapy focused on insomnia, recurring nightmares, anxiety, and trauma. We welcome appropriate referrals from primary care clinicians, sleep specialists, psychiatrists, therapists, and other healthcare professionals.",
+    "intro": "Refer adults for virtual therapy in English or Spanish for insomnia, recurring nightmares, anxiety or trauma. Patients can also call Grey Wellness directly without a referral.",
+    "examples_heading": "What can I refer a patient for?",
+    "examples": [
+      { "specialty": "Primary care", "text": "If a patient reports difficulty falling or staying asleep, you can ask about CBT-I for insomnia. If recurring nightmares are the main concern, ask about CBT-N." },
+      { "specialty": "Sleep medicine", "text": "If a patient receiving care for sleep apnea also struggles with insomnia, you can refer them for CBT-I while your team continues to manage the apnea. Grey Wellness does not perform sleep studies." },
+      { "specialty": "Psychiatry and psychotherapy", "text": "You can request focused sleep treatment for a patient already in therapy, or ask about therapy for anxiety or trauma. Discuss which concern the patient wants to address first." }
+    ],
     "form_path": "/assets/downloads/grey-wellness-provider-referral.pdf",
     "form_download": "Download referral form (PDF)",
-    "form_help": "Fill it in on your computer or print a blank copy, then fax the completed form.",
+    "form_help": "Complete the form digitally or on paper. Before faxing it, call to confirm availability and how to send it.",
     "clinician_heading": "Clinical care & eligibility",
     "clinician": "Mónica Grey, MS, LCPC, NCC.",
     "eligibility": [
@@ -49,11 +63,25 @@
     "provider_print": "Discuss the referral with the patient. Call before sending identifying or clinical information to confirm availability, recipient, and the appropriate transfer channel and authorizations."
   },
   "es": {
+    "nav": "Para profesionales",
+    "audience": "Para profesionales de la salud",
+    "guide": "Guía y formulario de referido",
+    "treatment_links": {
+      "sleep": "Cómo referir a una persona para TCC-I o CBT-N",
+      "anxiety": "Cómo referir a una persona para tratar la ansiedad",
+      "trauma": "Cómo referir a una persona para tratar el trauma"
+    },
     "eyebrow": "Grey Wellness · Para profesionales de la salud",
-    "intro": "Refiera a personas adultas para terapia virtual bilingüe enfocada en el insomnio, las pesadillas recurrentes, la ansiedad y el trauma. Recibimos referidos de atención primaria, medicina del sueño, psiquiatría, psicoterapia y otros profesionales de la salud.",
+    "intro": "Refiera a personas adultas para terapia virtual en español o inglés por insomnio, pesadillas recurrentes, ansiedad o trauma. También pueden llamar directamente a Grey Wellness sin un referido.",
+    "examples_heading": "¿Por qué motivos puedo referir a alguien?",
+    "examples": [
+      { "specialty": "Atención primaria", "text": "Si la persona tiene dificultad para conciliar el sueño o seguir durmiendo, puede consultar sobre la TCC-I para el insomnio. Si lo que más le preocupa son las pesadillas recurrentes, pregunte por la CBT-N." },
+      { "specialty": "Medicina del sueño", "text": "Si la persona ya recibe atención por apnea del sueño y también tiene insomnio, puede referirla para TCC-I mientras su equipo continúa tratando la apnea. Grey Wellness no realiza estudios del sueño." },
+      { "specialty": "Psiquiatría y psicoterapia", "text": "Puede solicitar tratamiento centrado en el sueño para alguien que ya recibe psicoterapia o preguntar por la terapia para la ansiedad o el trauma. Converse con la persona sobre qué le gustaría abordar primero." }
+    ],
     "form_path": "/assets/downloads/grey-wellness-formulario-de-referido.pdf",
     "form_download": "Descargar formulario de referido (PDF)",
-    "form_help": "Complételo en su computadora o imprima una copia en blanco y envíe el formulario por fax.",
+    "form_help": "Complete el formulario en su computadora o en papel. Antes de enviarlo por fax, llame para confirmar la disponibilidad y la forma de envío.",
     "clinician_heading": "Atención clínica y requisitos",
     "clinician": "Mónica Grey, MS, LCPC, NCC.",
     "eligibility": [

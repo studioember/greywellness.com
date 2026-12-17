@@ -121,7 +121,7 @@ therapy_name: "Cognitive Processing Therapy (CPT)"
     </div>
   </section>
 
-  <hr class="border-border" />
+  {% include 'components/referral-link.njk' %}
 
   <!-- Contact Form -->
   <div id="contact-form" class="not-prose mt-12 {{ consultationLayout.grid }}">
@@ -129,6 +129,7 @@ therapy_name: "Cognitive Processing Therapy (CPT)"
       <p class="mb-3 text-xs font-bold uppercase tracking-widest text-primary">You've survived it. Now let's heal it.</p>
       <h2 class="text-2xl md:text-3xl font-bold text-foreground mb-4">You deserve more than just getting through.</h2>
       <p class="leading-relaxed text-muted">The free consultation is 15 minutes. Fill out the form and we'll be in touch within 1–2 business days.</p>
+      <a class="mt-4 inline-block font-semibold text-primary underline underline-offset-4" href="{{ '/en/locations/' | url }}">See where we offer virtual therapy →</a>
     </div>
     <div class="{{ consultationLayout.panel }}">
       {% from 'macros/google-form.njk' import googleForm %}

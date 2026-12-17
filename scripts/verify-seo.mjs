@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 const root = 'output/site';
 const origin = 'https://greywellness.com';
 const rateData = JSON.parse(await readFile('_data/rates.json', 'utf8'));
+const locations = JSON.parse(await readFile('_data/locations.json', 'utf8'));
 async function walk(dir) {
   const files = await readdir(dir, { withFileTypes: true });
   return (await Promise.all(files.map(f => f.isDirectory() ? walk(join(dir, f.name)) : join(dir, f.name)))).flat();
@@ -59,7 +60,9 @@ for (const path of (await walk(root)).filter(p => p.endsWith('.html'))) {
       fragments.push({ from: url, to: origin + path.replace(/index\.html$/, ''), id: decodeURIComponent(resolved.hash.slice(1)) });
     }
   }
-  pages.set(url, { alternates, lang, noindex, ids, schemas, meta });
+  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? '';
+  const mainLinks = new Set(tags(main, 'a').map(a => a.href));
+  pages.set(url, { alternates, lang, noindex, ids, schemas, meta, mainLinks, main });
 }
 for (const { from, to, id } of fragments) {
   assert.ok(pages.get(to)?.ids.has(id), `Missing fragment ${to}#${id} linked from ${from}`);
@@ -80,6 +83,12 @@ for (const [url, { alternates, lang, schemas, noindex }] of pages) {
     assert.equal(trail[1].item, home + 'blog/');
     assert.equal(trail[2].name, article.articleSection);
     assert.equal(article.publisher['@id'], origin + '/#practice');
+    if (['Insomnia', 'Insomnio', 'Trauma', 'Anxiety', 'Ansiedad'].includes(article.articleSection)) {
+      const { mainLinks } = pages.get(url);
+      assert.ok(mainLinks.has(`/${lang}/locations/`), url);
+      assert.ok(mainLinks.has(`/${lang}/pages/sleep/`), url);
+      if (article.articleSection === 'Trauma') assert.ok(mainLinks.has(`/${lang}/pages/trauma/`), url);
+    }
     if (article.author.name === 'Mónica Grey') {
       assert.equal(article.author['@id'], origin + '/#monica-grey');
       assert.equal(article.author.url, home + 'pages/about/');
@@ -187,6 +196,31 @@ for (const [lang, other] of [['en', 'es'], ['es', 'en']]) {
   assert.ok(faq.mainEntity.some(q => q.acceptedAnswer.text === policy), `FAQ payment policy: ${lang}`);
   assert.equal(rates.schemas.find(s => s.makesOffer).description, policy);
   assert.ok(rates.meta.find(t => t.name === 'description').content.includes(policy));
+  const directory = base + 'locations/';
+  const index = pages.get(directory);
+  assert.equal(index?.noindex, false, directory);
+  assert.ok(index.main.includes(policy), directory);
+  for (const field of ['lead', 'question', 'answer', 'local']) {
+    const unique = new Set(locations.map(area => area[lang][field].replaceAll(area.name.split(',')[0], '')));
+    assert.equal(unique.size, locations.length, `Repeated location ${field} in ${lang}`);
+  }
+  for (const area of locations) {
+    const url = directory + area.slug + '/';
+    const page = pages.get(url);
+    assert.ok(index.mainLinks.has(new URL(url).pathname), `Missing directory link: ${url}`);
+    assert.equal(page?.noindex, false, url);
+    assert.equal(page.alternates.find(a => a.hreflang === other)?.href, url.replace(`/${lang}/`, `/${other}/`));
+    assert.equal(page.schemas.find(s => s['@type'] === 'BreadcrumbList').itemListElement[1].item, directory);
+    const medical = page.schemas.find(s => s['@type'] === 'MedicalWebPage');
+    assert.equal(medical.spatialCoverage.name, area.name);
+    assert.equal(medical.mainEntity['@id'], page.schemas.find(s => s['@type'] === 'Service')['@id']);
+    assert.equal(page.meta.find(t => t.name === 'description').content, area[lang].lead);
+    for (const text of [area.name, area[lang].question, area[lang].answer, area[lang].local, policy]) {
+      assert.ok(text && page.main.includes(text), `Missing location content: ${url}`);
+    }
+    assert.ok(page.mainLinks.has(area.url) && page.mainLinks.has('#contact-form'), url);
+    assert.ok(page.ids.has(`gf-contact-${lang}-form`), `Missing consultation form: ${url}`);
+  }
   for (const path of ['', 'pages/faq/', 'rates/', 'for-providers/']) {
     const html = await readFile(`${root}/${lang}/${path}index.html`, 'utf8');
     const body = html.split('</head>')[1].replace(/<script\b[\s\S]*?<\/script>/g, '');

@@ -1,0 +1,314 @@
+[
+  {
+    "slug": "bethesda-md",
+    "name": "Bethesda, MD",
+    "state": "Maryland",
+    "topic": "sleep",
+    "source": "NHLBI",
+    "url": "https://www.nhlbi.nih.gov/resources/sleep-diary",
+    "en": {
+      "focus": "Insomnia therapy",
+      "lead": "Lying awake at 3 a.m. in Bethesda? Work with Mónica Grey on insomnia through online cognitive behavioral therapy (CBT-I) in English or Spanish.",
+      "question": "What happens when I wake up hours before my alarm?",
+      "answer": "The first thing to explore is what those hours look like. Maybe you check the clock, calculate how little sleep is left and start planning how to get through the day. In CBT-I, you and Mónica can look at what you do when you wake up and choose a different response to try between visits.",
+      "resource": "A diary for your next visit",
+      "local": "If you already see a clinician in Bethesda, a record of your nights can help you describe the same pattern at both appointments. The National Heart, Lung, and Blood Institute offers a printable sleep diary you can take along.",
+      "prompt": "You can start with the time you usually wake up, what you do next and how you feel the following afternoon."
+    },
+    "es": {
+      "focus": "Terapia para el insomnio",
+      "lead": "¿Te despiertas a las tres de la mañana en Bethesda? Mónica Grey ofrece terapia cognitivo-conductual para el insomnio (TCC-I) en línea, en español e inglés.",
+      "question": "¿Qué pasa si me despierto horas antes de que suene la alarma?",
+      "answer": "Podemos empezar por lo que ocurre en esas horas. Tal vez miras el reloj, calculas cuánto te queda para dormir y empiezas a pensar en cómo vas a pasar el día. En la TCC-I puedes explorar con Mónica qué haces al despertar y elegir otra forma de responder que puedas ensayar entre sesiones.",
+      "resource": "Un diario para tu próxima cita",
+      "local": "Si ya recibes atención médica en Bethesda, un registro de tus noches puede ayudarte a explicar el mismo patrón en ambas consultas. El Instituto Nacional del Corazón, los Pulmones y la Sangre ofrece un diario de sueño que puedes imprimir y llevar a tu cita.",
+      "prompt": "Puedes contar a qué hora sueles despertarte, qué haces después y cómo te sientes la tarde siguiente."
+    }
+  },
+  {
+    "slug": "germantown-md",
+    "name": "Germantown, MD",
+    "state": "Maryland",
+    "topic": "sleep",
+    "source": "Comprehensive Sleep Care Center · Germantown",
+    "url": "https://comprehensivesleepcare.com/locations/sleep-center-germantown-md/",
+    "en": {
+      "focus": "Sleep therapy",
+      "lead": "Grey Wellness offers online sleep therapy for adults in Germantown, Maryland. Explore CBT-I for insomnia and CBT-N for recurring nightmares in English or Spanish.",
+      "question": "Do I need a sleep study or sleep therapy?",
+      "answer": "A sleep study measures what happens in your body while you sleep. At Grey Wellness, we work on what happens when you try to sleep, from worrying about another sleepless night to dreading a recurring dream. If you already receive care for sleep apnea, we can focus on the insomnia that still affects you.",
+      "resource": "Sleep testing in Germantown",
+      "local": "Grey Wellness does not perform sleep studies. If your medical provider recommends testing, Comprehensive Sleep Care Center lists a Germantown location on Middlebrook Road. Ask the center directly about testing and insurance.",
+      "prompt": "If you already use a CPAP machine, you can describe what still makes it hard to fall asleep or get back to sleep."
+    },
+    "es": {
+      "focus": "Terapia del sueño",
+      "lead": "Grey Wellness ofrece terapia del sueño en línea para personas adultas en Germantown, Maryland. Conoce la TCC-I para el insomnio y la CBT-N para las pesadillas recurrentes.",
+      "question": "¿Necesito un estudio del sueño o terapia del sueño?",
+      "answer": "Un estudio del sueño mide lo que ocurre en el cuerpo mientras duermes. En Grey Wellness trabajamos con lo que te pasa cuando intentas dormir, desde la preocupación por otra noche en vela hasta el temor a que se repita una pesadilla. Si ya recibes atención por apnea del sueño, podemos abordar el insomnio que persiste.",
+      "resource": "Estudios del sueño en Germantown",
+      "local": "Grey Wellness no realiza estudios del sueño. Si tu equipo médico recomienda un estudio, Comprehensive Sleep Care Center cuenta con una sede en Middlebrook Road, en Germantown. Consulta directamente con el centro sobre los estudios y el seguro.",
+      "prompt": "Si ya usas un equipo de CPAP, puedes contar qué te sigue dificultando conciliar el sueño o volver a dormir."
+    }
+  },
+  {
+    "slug": "north-potomac-md",
+    "name": "North Potomac, MD",
+    "state": "Maryland",
+    "topic": "sleep",
+    "source": "Mental Health Association of Maryland",
+    "url": "https://www.mhamd.org/what-we-do/outreach-and-education/healthy-new-moms/get-help/support-groups/",
+    "en": {
+      "focus": "Sleep therapy for parents",
+      "lead": "When the baby sleeps and you’re still wide awake, finding time for your own care can feel hard. Get virtual insomnia support in North Potomac, in English or Spanish.",
+      "question": "How can I work on sleep when my nights are unpredictable?",
+      "answer": "It helps to separate two experiences. Some nights you have to get up to care for your baby. Other nights you have a chance to sleep and find yourself listening for every sound. In a session, you can map out where those windows of rest actually exist and talk about what keeps you on alert.",
+      "resource": "Postpartum groups in Montgomery County",
+      "local": "If you live in North Potomac and want to talk with others after having a baby, Healthy New Moms lists support groups in Olney and Silver Spring. Contact the group to ask about current meeting times, language and registration.",
+      "prompt": "Bring one example of a night when you had a chance to rest but could not switch off. You do not need a complete sleep log."
+    },
+    "es": {
+      "focus": "Terapia del sueño para madres y padres",
+      "lead": "¿Tu bebé duerme pero tú sigues en vela? Recibe apoyo virtual para el insomnio en North Potomac, en español o inglés, con Mónica Grey.",
+      "question": "¿Cómo puedo trabajar en mi sueño si cada noche es distinta?",
+      "answer": "Conviene distinguir dos experiencias. Algunas noches tienes que levantarte para atender a tu bebé. Otras veces tienes la oportunidad de dormir y te descubres pendiente de cada sonido. En sesión podemos identificar en qué momentos realmente puedes descansar y explorar qué te mantiene en alerta.",
+      "resource": "Grupos de posparto en el condado de Montgomery",
+      "local": "Si vives en North Potomac y quieres compartir tu experiencia después de tener un bebé, Healthy New Moms incluye grupos de apoyo en Olney y Silver Spring. Consulta directamente con cada grupo sobre los horarios, el idioma y la inscripción.",
+      "prompt": "Puedes compartir el ejemplo de una noche en que tuviste la oportunidad de descansar y te costó desconectarte. No necesitas llevar un registro completo."
+    }
+  },
+  {
+    "slug": "potomac-md",
+    "name": "Potomac, MD",
+    "state": "Maryland",
+    "topic": "sleep",
+    "source": "Maryland Department of Aging",
+    "url": "https://aging.maryland.gov/programs-and-services/caregivers",
+    "en": {
+      "focus": "Sleep and anxiety therapy",
+      "lead": "Caring for someone overnight can make it hard to rest even when you have help. Explore virtual sleep and anxiety therapy for adults in Potomac, Maryland.",
+      "question": "How do we plan around nights when someone needs me?",
+      "answer": "Start with what you can and cannot change. You may need to hear a call for help at night, or you may have a stretch of time when someone else takes over. We can look at how worry carries over into those quieter hours and plan around the responsibilities you actually have.",
+      "resource": "Support for Maryland caregivers",
+      "local": "If a lack of time off is the biggest barrier to rest, the Maryland Department of Aging explains who can use its family caregiver programs and how to find local support in Montgomery County.",
+      "prompt": "Think about which hours you are responsible for care and what happens on nights when you have a break."
+    },
+    "es": {
+      "focus": "Terapia para el sueño y la ansiedad",
+      "lead": "Cuidar a alguien de noche puede dificultar el descanso incluso cuando tienes ayuda. Explora la terapia virtual para el sueño y la ansiedad en Potomac, Maryland.",
+      "question": "¿Cómo organizamos las noches en las que alguien me necesita?",
+      "answer": "Podemos empezar por distinguir qué está en tus manos. Quizá necesitas oír si alguien pide ayuda o hay horas en las que otra persona se encarga del cuidado. Podemos explorar qué preocupaciones persisten durante esos momentos de calma y adaptar el plan a tus responsabilidades reales.",
+      "resource": "Apoyo para quienes cuidan en Maryland",
+      "local": "Si lo que más te falta es tiempo para descansar, el Departamento de Envejecimiento de Maryland explica quién puede acceder a sus programas para familiares que cuidan a otras personas y cómo buscar apoyo en el condado de Montgomery.",
+      "prompt": "Piensa en las horas en las que estás a cargo del cuidado y en lo que ocurre las noches en las que tienes un descanso."
+    }
+  },
+  {
+    "slug": "travilah-md",
+    "name": "Travilah, MD",
+    "state": "Maryland",
+    "topic": "trauma",
+    "source": "CaringMatters",
+    "url": "https://www.caringmatters.org/adult-grief-support",
+    "en": {
+      "focus": "Trauma and sleep therapy",
+      "lead": "If nights feel different after a loss, you can talk about sleep, memories or both. Mónica Grey offers online trauma therapy for adults in Travilah, Maryland.",
+      "question": "Can we start with the part of the night that feels hardest?",
+      "answer": "Yes. A familiar bedtime routine can bring a loss into sharp focus. You might miss a conversation you used to have, or find yourself reliving a frightening moment. There is room to talk about that difference and decide together whether sleep, grief support or trauma therapy is the most useful place to begin.",
+      "resource": "Grief support in Montgomery County",
+      "local": "For people in Travilah looking for a group after a death, CaringMatters in Montgomery County offers adult grief groups. Its site explains the options and how to ask about joining.",
+      "prompt": "You can tell Mónica whether you want individual support, a place to talk with others who have experienced a loss, or help deciding."
+    },
+    "es": {
+      "focus": "Terapia para el trauma y el sueño",
+      "lead": "Si tus noches cambiaron después de una pérdida, puedes hablar del sueño, de los recuerdos o de ambos. Terapia virtual para personas adultas en Travilah, Maryland.",
+      "question": "¿Podemos empezar por el momento más difícil de la noche?",
+      "answer": "Sí. Una rutina familiar antes de dormir puede hacer más presente una pérdida. Quizá echas de menos una conversación que solías tener o vuelves a vivir un momento que te asustó. Podemos hablar de esa diferencia y decidir si empezar por el sueño, buscar apoyo para el duelo o explorar la terapia para el trauma.",
+      "resource": "Apoyo durante el duelo en el condado de Montgomery",
+      "local": "Si vives en Travilah y buscas un grupo tras la muerte de un ser querido, CaringMatters ofrece grupos de duelo para personas adultas en el condado de Montgomery. En su sitio puedes consultar las opciones y cómo participar.",
+      "prompt": "Puedes decirle a Mónica si buscas apoyo individual, un espacio para conversar con otras personas en duelo o ayuda para decidir."
+    }
+  },
+  {
+    "slug": "great-falls-va",
+    "name": "Great Falls, VA",
+    "state": "Virginia",
+    "topic": "trauma",
+    "source": "Fairfax County Community Services Board",
+    "url": "https://www.fairfaxcounty.gov/community-services-board/services/non-emergency",
+    "en": {
+      "focus": "Trauma therapy",
+      "lead": "Explore online trauma therapy in Great Falls, Virginia, with Mónica Grey. Choose English or Spanish and start with what you want to change in daily life.",
+      "question": "Do I have to describe what happened on the first call?",
+      "answer": "You decide how much to share. You might want to feel less tense in a conversation, sleep without keeping watch or trust your own decisions again. The consultation is a chance to ask how Mónica works and what a first session might involve. You can leave the details of the experience for another time.",
+      "resource": "Public services in Fairfax County",
+      "local": "If private pay is out of reach in Great Falls, Fairfax County’s Community Services Board explains how to ask about nonemergency assessment and referral services in English or Spanish.",
+      "prompt": "You can ask how to set the pace of therapy and what to do if a conversation starts to feel overwhelming."
+    },
+    "es": {
+      "focus": "Terapia para el trauma",
+      "lead": "Explora la terapia virtual para el trauma en Great Falls, Virginia. Habla con Mónica Grey en español o inglés sobre lo que quieres cambiar en tu vida diaria.",
+      "question": "¿Tengo que contar lo que pasó en la primera llamada?",
+      "answer": "Tú decides cuánto compartir. Quizá quieres sentir menos tensión al conversar, dormir sin estar en guardia o volver a confiar en tus decisiones. La consulta te permite preguntar cómo trabaja Mónica y qué esperar de la primera sesión. Puedes dejar los detalles de la experiencia para otro momento.",
+      "resource": "Servicios públicos en el condado de Fairfax",
+      "local": "Si el pago particular te resulta difícil en Great Falls, la Junta de Servicios Comunitarios del condado de Fairfax explica cómo solicitar una evaluación o un referido en español o inglés para situaciones que no son de emergencia.",
+      "prompt": "Puedes preguntar cómo marcar el ritmo de la terapia y qué hacer si una conversación empieza a abrumarte."
+    }
+  },
+  {
+    "slug": "mclean-va",
+    "name": "McLean, VA",
+    "state": "Virginia",
+    "topic": "sleep",
+    "source": "Inova Sleep Disorders Program",
+    "url": "https://www.inova.org/our-services/sleep-disorders-program/diagnostic-tests",
+    "en": {
+      "focus": "Sleep therapy and CBT-I",
+      "lead": "Still awake for hours after a sleep evaluation? Explore online CBT-I for insomnia in McLean, Virginia, alongside any medical care you already receive.",
+      "question": "What can therapy add after a sleep study?",
+      "answer": "Your sleep report and your experience at home answer different questions. You may know how often your breathing changed during a test and still wonder why you spend an hour worrying in bed. In CBT-I, you can work on those thoughts and the habits that follow them while your medical team manages your test results.",
+      "resource": "Comparing sleep tests",
+      "local": "For McLean residents comparing evaluation options in Northern Virginia, Inova explains the difference between an overnight study and other sleep tests. Your medical provider can help you decide which questions need testing.",
+      "prompt": "If you travel between McLean and DC, mention where you expect to be for video visits so you can plan for privacy and scheduling."
+    },
+    "es": {
+      "focus": "Terapia del sueño y TCC-I",
+      "lead": "¿Sigues en vela durante horas después de una evaluación del sueño? Explora la TCC-I en línea en McLean, Virginia, junto con la atención médica que ya recibes.",
+      "question": "¿Qué puede aportar la terapia después de un estudio del sueño?",
+      "answer": "El informe del estudio y tu experiencia en casa responden a preguntas distintas. Quizá sabes cuántas veces cambió tu respiración durante la prueba y todavía te preguntas por qué pasas una hora en cama con tantas preocupaciones. En la TCC-I puedes trabajar con esos pensamientos y hábitos mientras tu equipo médico se ocupa de los resultados.",
+      "resource": "Cómo comparar estudios del sueño",
+      "local": "Si vives en McLean y estás explorando opciones en el norte de Virginia, Inova explica en qué se diferencia un estudio nocturno de otras pruebas. Tu equipo médico puede orientarte sobre qué conviene evaluar.",
+      "prompt": "Si te desplazas entre McLean y DC, comenta desde dónde te conectarías para poder planificar el horario y la privacidad."
+    }
+  },
+  {
+    "slug": "wolf-trap-va",
+    "name": "Wolf Trap, VA",
+    "state": "Virginia",
+    "topic": "trauma",
+    "source": "Fairfax County Family Caregiver Support Programs",
+    "url": "https://www.fairfaxcounty.gov/familyservices/older-adults/family-caregiver-support-programs/support-services-and-respite",
+    "en": {
+      "focus": "Therapy for nightmares and trauma",
+      "lead": "When a frightening experience comes back in dreams, bedtime can feel unsettling. Find bilingual virtual therapy for recurring nightmares in Wolf Trap, Virginia.",
+      "question": "Can I work on a recurring dream without starting with the whole experience?",
+      "answer": "You can begin with how the dream affects your nights. Perhaps you stay busy until you are exhausted to avoid falling asleep, or wake and check on someone you care for. One option in nightmare therapy is to imagine a less distressing version of the dream while awake. You and Mónica can decide whether that feels right.",
+      "resource": "Finding respite care in Fairfax County",
+      "local": "If you also care for a family member in Wolf Trap, Fairfax County lists respite and support options. Having someone cover a regular stretch of time may help you find privacy for a video appointment.",
+      "prompt": "It is enough to describe what changes before bedtime or the morning after a nightmare."
+    },
+    "es": {
+      "focus": "Terapia para las pesadillas y el trauma",
+      "lead": "Cuando una experiencia difícil vuelve en sueños, acostarte puede inquietarte. Encuentra terapia virtual bilingüe para las pesadillas en Wolf Trap, Virginia.",
+      "question": "¿Puedo trabajar con un sueño recurrente sin contar toda la experiencia?",
+      "answer": "Puedes comenzar por cómo afecta tus noches. Quizá buscas cosas que hacer hasta que te vence el cansancio para evitar dormir o te despiertas para comprobar que alguien está bien. Una opción en la terapia para las pesadillas es imaginar durante el día una versión del sueño que te cause menos angustia. Tú y Mónica pueden decidir si te sirve explorar esa opción.",
+      "resource": "Servicios de relevo en el condado de Fairfax",
+      "local": "Si también cuidas a un familiar en Wolf Trap, el condado de Fairfax ofrece información sobre apoyo y servicios de relevo. Contar con alguien que te sustituya a una hora acordada puede darte privacidad para una videollamada.",
+      "prompt": "Basta con describir qué cambia antes de acostarte o la mañana después de una pesadilla."
+    }
+  },
+  {
+    "slug": "washington-dc",
+    "name": "Washington, DC",
+    "state": "District of Columbia",
+    "topic": "trauma",
+    "source": "DC Department of Behavioral Health",
+    "url": "https://dbh.dc.gov/service/adult-services",
+    "en": {
+      "focus": "Sleep and trauma therapy",
+      "lead": "Online therapy for adults in Washington, DC, including Chevy Chase and Tenleytown. Explore insomnia, nightmares and trauma care in English or Spanish.",
+      "question": "What if I live in DC but spend much of my week in Maryland?",
+      "answer": "For a virtual session, where you physically are during the appointment matters. If you live near Western Avenue or cross the District line for work, discuss your usual location before scheduling. Visits from DC are private pay. For visits from Maryland, confirm participation and active coverage with the practice before assuming your plan applies.",
+      "resource": "Community care in the District",
+      "local": "If you need a community provider in the District, the DC Department of Behavioral Health lists adult services and explains how to get connected, including support for people with limited English proficiency.",
+      "prompt": "You can ask about beginning with recurring dreams or the feeling of being on guard at night, and where you can attend consistently."
+    },
+    "es": {
+      "focus": "Terapia del sueño y del trauma",
+      "lead": "Terapia virtual para personas adultas en Washington, DC, incluidas Chevy Chase y Tenleytown. Atención en español e inglés para insomnio, pesadillas y trauma.",
+      "question": "¿Qué pasa si vivo en DC pero paso gran parte de la semana en Maryland?",
+      "answer": "Para una sesión virtual importa dónde te encuentras físicamente durante la cita. Si vives cerca de Western Avenue o cruzas el límite del Distrito para trabajar, comenta desde dónde te conectarás antes de programarla. Las sesiones desde DC son de pago particular. Para las sesiones desde Maryland, confirma con Grey Wellness la participación en tu plan y la vigencia de tu cobertura.",
+      "resource": "Atención comunitaria en el Distrito",
+      "local": "Si buscas atención comunitaria en el Distrito, el Departamento de Salud Conductual de DC ofrece información sobre servicios para personas adultas, incluido el apoyo para quienes tienen un dominio limitado del inglés.",
+      "prompt": "Puedes preguntar cómo empezar por los sueños recurrentes o la sensación de estar en guardia por la noche y desde dónde podrías conectarte con regularidad."
+    }
+  },
+  {
+    "slug": "lake-butler-orange-county-fl",
+    "name": "Lake Butler, FL (Orange County)",
+    "state": "Florida",
+    "topic": "sleep",
+    "source": "Heart of Florida United Way 211",
+    "url": "https://www.hfuw.org/get-help/211-help/",
+    "en": {
+      "focus": "Insomnia therapy",
+      "lead": "Working changing hours in Orange County? Plan virtual sleep therapy around your week in Lake Butler near Windermere, with sessions in English or Spanish.",
+      "question": "How can I explain my sleep when no two weeks look alike?",
+      "answer": "Try comparing a workday and a day off. When could you actually lie down, when did you sleep and what time did you have to get up? Those differences help us discuss which parts of your schedule are fixed and whether insomnia treatment fits what you are experiencing. Bring your real calendar, even if it changes weekly.",
+      "resource": "Help with daily needs in Central Florida",
+      "local": "This guide covers the Lake Butler community in Orange County, near Windermere. If work hours, childcare or cost are getting in the way of care, Heart of Florida United Way’s 211 service helps Central Florida residents find community resources.",
+      "prompt": "You can ask which parts of a sleep diary are useful when some of your sleep happens during the day."
+    },
+    "es": {
+      "focus": "Terapia para el insomnio",
+      "lead": "¿Tus horarios cambian cada semana? Explora la terapia virtual del sueño en español e inglés en Lake Butler, cerca de Windermere, en el condado de Orange.",
+      "question": "¿Cómo explico mi descanso si cada semana es distinta?",
+      "answer": "Puedes comparar un día laboral con un día libre. ¿Cuándo pudiste acostarte, cuándo dormiste y a qué hora tuviste que levantarte? Esas diferencias nos ayudan a distinguir qué partes de tu horario son fijas y si el tratamiento para el insomnio encaja con lo que vives. Puedes traer tu calendario, aunque cambie cada semana.",
+      "resource": "Apoyo para necesidades cotidianas en el centro de Florida",
+      "local": "Esta guía corresponde a Lake Butler, cerca de Windermere, en el condado de Orange. Si el horario laboral, el cuidado infantil o el costo dificultan el acceso a la atención, el servicio 211 de Heart of Florida United Way te orienta sobre recursos comunitarios en el centro de Florida.",
+      "prompt": "Puedes preguntar qué conviene anotar en un diario de sueño si parte de tu descanso ocurre durante el día."
+    }
+  },
+  {
+    "slug": "parkland-fl",
+    "name": "Parkland, FL",
+    "state": "Florida",
+    "topic": "trauma",
+    "source": "City of Parkland · Mental Wellness Resources",
+    "url": "https://www.cityofparkland.org/1243/Mental-Wellness-Resources",
+    "en": {
+      "focus": "Trauma and sleep therapy",
+      "lead": "If a reminder of the past changes how you sleep, explore virtual trauma therapy and support for nightmares in Parkland, Florida. English and Spanish.",
+      "question": "Why start with the days before a difficult night?",
+      "answer": "A sound, an anniversary or a change in routine may stand out when you look back. Sometimes there is no clear trigger. You can explore what you notice without having to explain why it happens. If guilt or questions about safety keep returning, you can ask how cognitive processing therapy approaches those beliefs.",
+      "resource": "Mental health resources in Parkland",
+      "local": "The City of Parkland maintains a mental wellness resource list. If you are looking for support for several people in your household, you can compare those options with Grey Wellness’ individual therapy for adults.",
+      "prompt": "Consider whether you would like to focus first on what happens after a reminder, on a recurring dream or on both."
+    },
+    "es": {
+      "focus": "Terapia para el trauma y el sueño",
+      "lead": "Si algo te recuerda el pasado y cambia tu descanso, explora la terapia virtual para el trauma y las pesadillas en Parkland, Florida, en español e inglés.",
+      "question": "¿Por qué hablar de los días previos a una noche difícil?",
+      "answer": "Al repasar lo ocurrido quizá recuerdes un sonido, una fecha significativa o un cambio de rutina. A veces no hay un desencadenante claro. Puedes explorar lo que notas sin tener que explicar por qué ocurre. Si vuelven la culpa o las dudas sobre tu seguridad, puedes preguntar cómo se abordan esas creencias en la terapia de procesamiento cognitivo.",
+      "resource": "Recursos de salud mental en Parkland",
+      "local": "La ciudad de Parkland mantiene una lista de recursos de salud mental. Si buscas apoyo para varias personas de tu hogar, puedes comparar esas opciones con la terapia individual para personas adultas de Grey Wellness.",
+      "prompt": "Piensa si te gustaría empezar por lo que ocurre cuando algo te recuerda el pasado, por un sueño recurrente o por ambas cosas."
+    }
+  },
+  {
+    "slug": "pinecrest-fl",
+    "name": "Pinecrest, FL",
+    "state": "Florida",
+    "topic": "trauma",
+    "source": "Thriving Mind South Florida",
+    "url": "https://thrivingmind.org/crisis-support",
+    "en": {
+      "focus": "Bilingual trauma therapy",
+      "lead": "Talk about trauma, anxiety and sleep in the language that feels right to you. Mónica Grey offers online therapy in English and Spanish for adults in Pinecrest, Florida.",
+      "question": "Can I switch languages during a session?",
+      "answer": "Yes. A memory might come to you in Spanish while it feels easier to describe your day in English. You can use both. If a phrase from home stays with you at bedtime, we can explore what it means to you, how it shapes what you expect of yourself and how you would like to respond today.",
+      "resource": "Peer support in Miami-Dade",
+      "local": "If you live in Pinecrest and want to speak with a peer, the NAMI Miami-Dade Warm Line offers support in English and Spanish. Thriving Mind lists its phone number, hours and other languages available.",
+      "prompt": "You can choose the language of your first call and change your preference as you go."
+    },
+    "es": {
+      "focus": "Terapia bilingüe para el trauma",
+      "lead": "Habla del trauma, la ansiedad y el sueño en el idioma que te resulte más cercano. Mónica Grey ofrece terapia virtual en español e inglés en Pinecrest, Florida.",
+      "question": "¿Puedo cambiar de idioma durante la sesión?",
+      "answer": "Sí. Tal vez un recuerdo te viene en español y te resulta más fácil explicar tu día en inglés. Hay espacio para ambos idiomas. Si una frase que escuchabas en casa te ronda al acostarte, podemos explorar qué significa para ti, cómo influye en lo que te exiges y cómo te gustaría responder hoy.",
+      "resource": "Apoyo entre pares en Miami-Dade",
+      "local": "Si vives en Pinecrest y quieres hablar con alguien que haya vivido una experiencia similar, la línea de apoyo de NAMI Miami-Dade ofrece atención en español e inglés. En la página de Thriving Mind puedes consultar el teléfono, los horarios y los demás idiomas disponibles.",
+      "prompt": "Puedes elegir el idioma de la primera llamada y cambiar de preferencia a medida que avancemos."
+    }
+  }
+]
