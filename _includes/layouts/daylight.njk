@@ -22,9 +22,22 @@
       </svg>
     </button>
     <div class="horizon">
-      <a href="#specialties"><span aria-hidden="true">↓</span><span class="horizon-full">{{ home.explore }}</span><span class="horizon-short">{{ home.explore_short }}</span></a>
+      <a href="#about"><span aria-hidden="true">↓</span><span class="horizon-full">{{ home.therapist }}</span><span class="horizon-short">{{ home.explore_short }}</span></a>
       <span class="horizon-full">{{ home.service_area }}</span>
       <span class="horizon-short">{{ home.service_area_short }}</span>
+    </div>
+  </section>
+
+  <section id="about" class="morning">
+    {% include 'components/intro-film.njk' %}
+    <div>
+      <p class="eyebrow">{{ home.therapist }}</p>
+      <h2>Mónica Grey</h2>
+      <p class="credentials">{{ home.credentials }}</p>
+      <p>{{ home.about }}</p>
+      <p>{{ _t.service_availability }}</p>
+      <p class="therapist-identity">{{ home.therapist_identity }}</p>
+      <a href="{{ (localeHome ~ 'pages/about/') | url }}">{{ _t.home_about_cta }} <span aria-hidden="true">↗</span></a>
     </div>
   </section>
 
@@ -52,19 +65,6 @@
         <h3>{{ home.culture_heading }}</h3>
         <p>{{ home.culture }}</p>
       </article>
-    </div>
-  </section>
-
-  <section id="about" class="morning">
-    <img src="{{ '/assets/img/headshot.webp' | url }}" alt="{{ _t.home_portrait_img_alt }}" width="960" height="978" loading="lazy">
-    <div>
-      <p class="eyebrow">{{ home.therapist }}</p>
-      <h2>Mónica Grey</h2>
-      <p class="credentials">{{ home.credentials }}</p>
-      <p>{{ home.about }}</p>
-      <p>{{ _t.service_availability }}</p>
-      <p class="therapist-identity">{{ home.therapist_identity }}</p>
-      <a href="{{ (localeHome ~ 'pages/about/') | url }}">{{ _t.home_about_cta }} <span aria-hidden="true">↗</span></a>
     </div>
   </section>
 

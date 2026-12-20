@@ -22,24 +22,19 @@ no_prose: true
       <p class="chapter-lead mt-4">Bilingual virtual therapy in English and Spanish for adults navigating insomnia, recurring nightmares, trauma, anxiety, and life between cultures in Virginia, Maryland, Washington, DC, and Florida.</p>
       <a href="{{ '/' + (lang | default('en')) + '/pages/contact/' | url }}" class="mt-6 horizon-button">Book a Free Consultation</a>
     </div>
-    <picture class="profile-portrait">
-      <source srcset="{{ '/assets/img/headshot.webp' | url }}" type="image/webp">
-      <img
-        src="{{ '/assets/img/headshot.jpg' | url }}"
-        alt="Mónica Grey, MS, LCPC, NCC"
-        class="w-full h-full object-cover object-top"
-        width="208"
-        height="208"
-      />
-    </picture>
+    {% include 'components/intro-film.njk' %}
   </div>
 
   <hr class="border-border my-2" />
 
   <!-- My Story -->
-  <div class="py-12">
+  <div class="profile-story py-12">
     <p class="text-xs font-bold uppercase tracking-widest text-primary mb-4">My Story</p>
     <h2 class="text-2xl font-bold text-foreground mb-6">The things we carry deserve more than a coping strategy.</h2>
+    <picture class="story-portrait">
+      <source srcset="{{ '/assets/img/headshot.webp' | url }}" type="image/webp">
+      <img src="{{ '/assets/img/headshot.jpg' | url }}" alt="{{ i18n[lang].home_portrait_img_alt }}" width="1500" height="1500" loading="lazy">
+    </picture>
     <div class="space-y-4 text-muted leading-relaxed">
       <p>I am a Latina immigrant, born in Bogota and raised in Barrancabermeja, Colombia. I built my life and career in the United States carrying everything that journey meant. That experience is not just a detail about me. It is at the heart of how I work. I understand what it means to straddle two worlds, to carry expectations that were never spoken out loud, and to spend years being strong before you ever learn it is okay not to be.</p>
       <p>I became a psychotherapist because I believe the things we carry from childhood, from our cultures, and from years of simply surviving deserve real attention, real understanding, and real change. Not just a way to cope, but actual transformation.</p>

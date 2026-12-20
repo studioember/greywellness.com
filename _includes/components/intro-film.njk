@@ -1,0 +1,18 @@
+<figure class="intro-film">
+  <video controls muted playsinline preload="none" width="1280" height="720"
+    aria-label="{{ i18n[lang].daylight_home.intro_title }}" poster="{{ '/assets/video/monica-grey.jpg' | url }}"
+    src="{{ '/assets/video/monica-grey-intro.mp4' | url }}">
+    <track kind="captions" label="English" srclang="en" src="{{ '/assets/video/intro-en.vtt' | url }}"{% if lang == 'en' %} default{% endif %}>
+    <track kind="subtitles" label="Español" srclang="es" src="{{ '/assets/video/intro-es.vtt' | url }}"{% if lang == 'es' %} default{% endif %}>
+  </video>
+  <figcaption>
+    <button type="button" hidden>
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 9h4l5-4v14l-5-4H3zM16 9a5 5 0 0 1 0 6m3-9a9 9 0 0 1 0 12"/>
+      </svg>
+      {{ i18n[lang].daylight_home.intro_listen }}
+    </button>
+    <time datetime="PT24S">0:24</time>
+  </figcaption>
+</figure>
+<script type="module" src="{{ '/assets/js/intro-film.js' | url }}"></script>
