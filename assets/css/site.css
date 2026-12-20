@@ -302,13 +302,21 @@
   gap: clamp(2rem, 7vw, 6rem);
   margin-bottom: clamp(2rem, 5vw, 4rem);
 }
-.profile-portrait {
-  display: block;
-  overflow: hidden;
-  aspect-ratio: 4 / 5;
-  border-radius: 48% 48% .5rem .5rem;
-  background: hsl(var(--surface));
+.intro-film { margin:0; min-width:0; }
+.intro-film video {
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:16/9;
+  background:#302332;
+  border-radius:clamp(14px,1.6vw,28px);
+  box-shadow:0 20px 46px -20px #41243766;
 }
+.intro-film figcaption { display:flex; align-items:center; gap:1rem; margin:10px 4px 0; font-size:.875rem; }
+.intro-film button:not([hidden]) { display:inline-flex; align-items:center; gap:.65rem; min-height:44px; text-align:left; font-weight:700; cursor:pointer; }
+.intro-film button:hover { text-decoration:underline; text-underline-offset:4px; }
+.intro-film svg { width:20px; flex:none; }
+.intro-film time { margin-left:auto; font-variant-numeric:tabular-nums; letter-spacing:.08em; }
 .profile-heading { font-size: clamp(2.8rem, 5.7vw, 5.25rem); line-height: 1.04; }
 
 .care-page > div > h2,
@@ -324,7 +332,6 @@
 
 @media (max-width: 640px) {
   .profile-hero { grid-template-columns: 1fr; }
-  .profile-portrait { width: min(100%, 21rem); }
   .landing-grid { gap: 2.2rem; }
 }
 

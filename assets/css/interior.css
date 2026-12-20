@@ -157,7 +157,7 @@
   .horizon-hero .horizon-link { display: inline-block; padding-block: .65rem; }
 
   .profile-hero {
-    grid-template-columns: minmax(0, 1fr) minmax(12rem, .76fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: clamp(1.65rem, 6vw, 5rem);
   }
   .profile-heading { font-size: clamp(3rem, 7.25vw, 7rem); }
@@ -169,7 +169,33 @@
     letter-spacing: .12em;
     text-transform: uppercase;
   }
-  .profile-hero .profile-portrait { max-height: 33rem; }
+  @media (max-width: 900px) {
+    .profile-hero { grid-template-columns: minmax(0, 1fr); }
+  }
+
+  .story-portrait {
+    display: block;
+    width: min(100%, 22rem);
+    margin: 0 auto 2rem;
+  }
+  .story-portrait img {
+    width: 100%;
+    height: auto;
+    border-radius: 1.5rem;
+  }
+  @media (min-width: 901px) {
+    .profile-story {
+      display: grid;
+      grid-template-columns: 38% minmax(0, 1fr);
+      column-gap: clamp(2rem, 6vw, 5rem);
+      align-items: start;
+    }
+    .story-portrait {
+      grid-area: 1 / 1 / 4 / 2;
+      width: 100%;
+      margin: 0;
+    }
+  }
 
   .article-header .blog-back { margin-bottom: 1.5rem; }
   .article-header .blog-topic { display: block; margin-bottom: .55rem; }
@@ -372,10 +398,9 @@
   }
 
   @media (max-width: 640px) {
-    .profile-hero, .blog-card, .service-directory a, .method-row, .tool-row, .faq-section, .contact-layout {
+    .blog-card, .service-directory a, .method-row, .tool-row, .faq-section, .contact-layout {
       grid-template-columns: minmax(0, 1fr);
     }
-    .profile-hero .profile-portrait { width: min(100%, 21rem); }
     .profile-hero .profile-heading { text-wrap: wrap; }
     .page-header.horizon-hero h1 { font-size: clamp(2.5rem, 10vw, 4rem); }
     .blog-card-copy { gap: .45rem; }

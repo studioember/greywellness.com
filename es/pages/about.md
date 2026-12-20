@@ -23,24 +23,19 @@ templateEngineOverride: njk,md
       <p class="chapter-lead mt-4">Terapia virtual bilingüe en español e inglés para personas adultas que viven entre culturas o enfrentan insomnio, pesadillas recurrentes, trauma o ansiedad en Virginia, Maryland, Washington, DC y Florida.</p>
       <a href="{{ '/es/pages/contact/' | url }}" class="mt-6 horizon-button">Reserva una Consulta Gratuita</a>
     </div>
-    <picture class="profile-portrait">
-      <source srcset="{{ '/assets/img/headshot.webp' | url }}" type="image/webp">
-      <img
-        src="{{ '/assets/img/headshot.jpg' | url }}"
-        alt="Mónica Grey, MS, LCPC, NCC"
-        class="w-full h-full object-cover object-top"
-        width="208"
-        height="208"
-      />
-    </picture>
+    {% include 'components/intro-film.njk' %}
   </div>
 
   <hr class="border-border my-2" />
 
   <!-- Mi Historia -->
-  <div class="py-12">
+  <div class="profile-story py-12">
     <p class="text-xs font-bold uppercase tracking-widest text-primary mb-4">Mi Historia</p>
     <h2 class="text-2xl font-bold text-foreground mb-6">Lo que cargamos merece más que una estrategia de afrontamiento.</h2>
+    <picture class="story-portrait">
+      <source srcset="{{ '/assets/img/headshot.webp' | url }}" type="image/webp">
+      <img src="{{ '/assets/img/headshot.jpg' | url }}" alt="{{ i18n[lang].home_portrait_img_alt }}" width="1500" height="1500" loading="lazy">
+    </picture>
     <div class="space-y-4 text-muted leading-relaxed">
       <p>Soy una inmigrante latina, nacida en Bogotá y criada en Barrancabermeja, Colombia. Construí mi vida y carrera en los Estados Unidos cargando todo lo que ese viaje significó. Esa experiencia no es solo un detalle sobre mí, está en el corazón de cómo trabajo. Entiendo lo que significa estar entre dos mundos, cargar expectativas que nunca se dijeron en voz alta, y pasar años siendo fuerte antes de aprender que está bien no serlo.</p>
       <p>Me convertí en psicoterapeuta porque creo que las cosas que cargamos desde la infancia, desde nuestras culturas, y desde años de simplemente sobrevivir merecen atención real, comprensión real y cambio real. No solo una manera de afrontar, sino una transformación verdadera.</p>
